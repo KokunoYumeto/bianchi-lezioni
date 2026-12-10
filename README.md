@@ -9,7 +9,7 @@ gruppi continui finiti di trasformazioni* (1902–1903) in Italian and English.
 | | PDF | LaTeX |
 | --- | --- | --- |
 | Italian | [PDF](geometria-differenziale/pdf/Bianchi_Geometria_differenziale_I_Italiano.pdf) (356 pages) | [LaTeX](geometria-differenziale/tex/Bianchi_Geometria_differenziale_I_Italiano.tex) |
-| English | [PDF](geometria-differenziale/pdf/Bianchi_Differential_Geometry_I_English.pdf) (356 pages) | [LaTeX](geometria-differenziale/tex/Bianchi_Differential_Geometry_I_English.tex) |
+| English | [PDF](geometria-differenziale/pdf/Bianchi_Differential_Geometry_I_English.pdf) (355 pages) | [LaTeX](geometria-differenziale/tex/Bianchi_Differential_Geometry_I_English.tex) |
 | Simplified Chinese | [PDF](geometria-differenziale/pdf/Bianchi_Differential_Geometry_I_Chinese.pdf) (320 pages) | [LaTeX](geometria-differenziale/tex/zh-hans/tex/Bianchi_Lezioni_geometria_differenziale_Volume_I_zh-Hans.tex) |
 
 **Completeness.** All three readers contain the whole volume: title matter, preface, the fourteen chapters and the

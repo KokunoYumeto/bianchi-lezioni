@@ -8,6 +8,7 @@
 \usepackage{amsmath,amssymb,mathtools}
 \usepackage{microtype}
 \usepackage{graphicx}
+\usepackage{adjustbox}
 \usepackage{tikz}
 \usepackage{enumitem}
 \usepackage{longtable,booktabs,array}
@@ -17,7 +18,7 @@
 \setlength{\headheight}{14pt}
 \sloppy
 \hbadness=10000
-\hfuzz=100pt
+\hfuzz=2pt
 \vfuzz=100pt
 \newcommand{\oldquote}{\par\begingroup\leftskip=1.6em\rightskip=0.8em\noindent}
 \newcommand{\closeoldquote}{\par\endgroup}
@@ -12582,7 +12583,7 @@ essendo $U$ una conveniente funzione di $x_1,x_2,
 i valori dei simboli Riemanniani sono i seguenti, significando $r,k,i,h$ quattro numeri \emph{diversi}, presi nella serie $1,2,
 \ldots,n$:
 \begin{equation}\tag{17}
-\left\{
+\adjustbox{max width=\dimexpr\displaywidth-5em\relax}{$\displaystyle \left\{
 \begin{aligned}
 (rk,ih)&=0,\\
 (rk,kh)&=H_k\left\{\frac{\partial^2H_k}{\partial x_r\partial x_h}
@@ -12595,6 +12596,7 @@ i valori dei simboli Riemanniani sono i seguenti, significando $r,k,i,h$ quattro
  -\frac1{H_r^2}\frac{\partial H_r}{\partial x_r}\frac{\partial H_k}{\partial x_r}\right].
 \end{aligned}
 \right.
+$}
 \end{equation}
 Applicando queste formole alla forma (16) del $ds^2$ per costruire le equazioni (15), abbiamo per determinare $U$ le condizioni
 \begin{equation}\tag{18}
@@ -17772,9 +17774,8 @@ I coefficienti delle due prime forme fondamentali sono legati in primo luogo dal
 \]
 
 o sotto forma equivalente (pag. 120)
-\[
-\tag{VII*}
-\left\{
+\[\tag{VII*}
+\adjustbox{max width=\dimexpr\displaywidth-5em\relax}{$\displaystyle \left\{
 \begin{aligned}
 &\frac{\partial}{\partial v}\left(\frac{D}{\sqrt{EG-F^2}}\right)
 -\frac{\partial}{\partial u}\left(\frac{D'}{\sqrt{EG-F^2}}\right)
@@ -17788,6 +17789,7 @@ o sotto forma equivalente (pag. 120)
 +\Ctwo{11}{1}\frac{D''}{\sqrt{EG-F^2}}=0 .
 \end{aligned}
 \right.
+$}
 \]
 Quanto alla equazione di Gauss, indicando con K la curvatura assoluta della superficie S, essa si scriverà
 \[
@@ -17840,9 +17842,10 @@ Osserviamo poi che la terza forma fondamentale \(E'\,du^2+2F'\,du\,dv+G'\,dv^2\)
 \]
 Per dimostrarlo riprendiamo per un momento la notazione dei doppi indici, e riferendoci ad esempio al caso ellittico (il calcolo pel caso iperbolico essendo del tutto simile) deduciamo dalle seconde delle (E) pag. 485:
 \[
-b'_{rs}=R^2\sum_\nu \frac{\partial \xi_\nu}{\partial u_r}\frac{\partial \xi_\nu}{\partial u_s}
+\adjustbox{max width=\displaywidth}{$\displaystyle b'_{rs}=R^2\sum_\nu \frac{\partial \xi_\nu}{\partial u_r}\frac{\partial \xi_\nu}{\partial u_s}
 =R^2\sum_{\lambda,\mu,\lambda',\mu'}B_{\lambda\mu}\Omega_{\mu r}B_{\lambda'\mu'}\Omega_{\mu' s}R^2\sum_\nu\frac{\partial x_\nu}{\partial u_\lambda}\frac{\partial x_\nu}{\partial u_{\lambda'}}
 =R^2\sum_{\lambda,\mu,\lambda',\mu'} b_{\lambda\lambda'}B_{\lambda\mu}B_{\lambda'\mu'}\Omega_{\mu r}\Omega_{\mu' s}.
+$}
 \]
 Osservando che si ha
 \[
@@ -17861,14 +17864,17 @@ cioè
 \frac{b'_{rs}}{R^2}=\frac{b_{22}\Omega_{1r}\Omega_{1s}-b_{12}(\Omega_{1r}\Omega_{2s}+\Omega_{1s}\Omega_{2r})+b_{11}\Omega_{2r}\Omega_{2s}}{b_{11}b_{22}-b_{12}^2}.
 \]
 Di qui deduciamo appunto:
-\begin{align*}
+\[
+\adjustbox{max width=\displaywidth}{$\displaystyle \begin{aligned}
 -\frac{E'}{R^2}&=\frac{2FDD'-ED'^2-GD^2}{EG-F^2}
 =\frac{E(DD''-D'^2)+D(2FD'-ED''-GD)}{EG-F^2}=kE+HD,\\
 -\frac{F'}{R^2}&=\frac{F(DD''+D'^2)-EDD''-GDD'}{EG-F^2}
 =\frac{F(DD''-D'^2)+D'(2FD'-ED''-GD)}{EG-F^2}=kF+HD',\\
 -\frac{G'}{R^2}&=\frac{2FD'D''-ED''^2-GD'^2}{EG-F^2}
 =\frac{G(DD''-D'^2)+D''(2FD'-ED''-GD)}{EG-F^2}=kG+HD'',
-\end{align*}
+\end{aligned}
+$}
+\]
 il che dimostra la formola (40).
 
 \subsection*{§. 214.\\I sistemi coniugati e le linee assintotiche.}
@@ -18586,7 +18592,7 @@ FINE DEL VOLUME PRIMO.
 \section*{Indice delle materie del primo volume}
 
 \begin{longtable}{@{}p{0.84\linewidth}r@{}}
-\multicolumn{2}{c}{\textsc{Capitolo I. Curve a doppia curvatura.}}\\[0.3em]
+\multicolumn{2}{@{}>{\centering\arraybackslash}p{\linewidth}@{}}{\textsc{Capitolo I. Curve a doppia curvatura.}}\\[0.3em]
 §. 1. Tangente e piano normale & 1\\
 2. Prima curvatura o flessione & 2\\
 3. Piano osculatore & 4\\
@@ -18608,7 +18614,7 @@ FINE DEL VOLUME PRIMO.
 21. Curve a flessione costante ed elica sferica & 42\\
 22--23. Traiettorie ortogonali di un sistema \(\infty^1\) di sfere & 44\\
 24--25. Curve di Bertrand & 50\\[0.5em]
-\multicolumn{2}{c}{\textsc{Capitolo II. Forme differenziali quadratiche.}}\\[0.3em]
+\multicolumn{2}{@{}>{\centering\arraybackslash}p{\linewidth}@{}}{\textsc{Capitolo II. Forme differenziali quadratiche.}}\\[0.3em]
 §. 26. Forme quadratiche algebriche & 54\\
 27. Forme differenziali quadratiche & 58\\
 28. Invarianti e parametri differenziali & 59\\
@@ -18622,7 +18628,7 @@ FINE DEL VOLUME PRIMO.
 36. Caso di illimitata integrabilità & 74\\
 37. Curvatura di una forma binaria & 76\\
 38--39. Forme quadratiche simultanee & 79\\[0.5em]
-\multicolumn{2}{c}{\textsc{Capitolo III. Coordinate curvilinee sulle superficie. — Rappresentazione conforme.}}\\[0.3em]
+\multicolumn{2}{@{}>{\centering\arraybackslash}p{\linewidth}@{}}{\textsc{Capitolo III. Coordinate curvilinee sulle superficie. — Rappresentazione conforme.}}\\[0.3em]
 §. 40. Coordinate curvilinee & 84\\
 41. Elemento lineare ed elemento d'area & 86\\
 42. Angolo di una curva colle linee coordinate & 89\\
@@ -18636,7 +18642,7 @@ FINE DEL VOLUME PRIMO.
 51. Sfera complessa & 106\\
 52. Sistemi doppi ortogonali di circoli nel piano o sulla sfera & 108\\
 53. I movimenti della sfera complessa (Formola di Cayley) & 109\\[0.5em]
-\multicolumn{2}{c}{\textsc{Capitolo IV. Formole fondamentali della teoria delle superficie.}}\\[0.3em]
+\multicolumn{2}{@{}>{\centering\arraybackslash}p{\linewidth}@{}}{\textsc{Capitolo IV. Formole fondamentali della teoria delle superficie.}}\\[0.3em]
 §. 54. Le due forme quadratiche fondamentali di una superficie & 112\\
 55. Equazioni fondamentali & 115\\
 56. Equazioni di Gauss e di Codazzi & 117\\
@@ -18651,7 +18657,7 @@ FINE DEL VOLUME PRIMO.
 66--67. Proprietà dei sistemi coniugati ed esempî & 139\\
 68. Linee e raggi principali di curvatura in coordinate cartesiane & 144\\
 69. Calcolo di parametri differenziali & 145\\[0.5em]
-\multicolumn{2}{c}{\textsc{Capitolo V. Rappresentazione sferica di Gauss. — Coordinate tangenziali.}}\\[0.3em]
+\multicolumn{2}{@{}>{\centering\arraybackslash}p{\linewidth}@{}}{\textsc{Capitolo V. Rappresentazione sferica di Gauss. — Coordinate tangenziali.}}\\[0.3em]
 §. 70. Rappresentazione sferica di Gauss & 148\\
 71. Torsione delle assintotiche e teorema d'Enneper & 150\\
 72. Formole generali di rappresentazione sferica & 152\\
@@ -18666,7 +18672,7 @@ FINE DEL VOLUME PRIMO.
 81. Formole di Weingarten in coordinate tangenziali & 172\\
 82. Proprietà dei sistemi coniugati in coordinate tangenziali & 174\\
 83. Superficie con un sistema di linee di curvatura in piani paralleli & 176\\[0.5em]
-\multicolumn{2}{c}{\textsc{Capitolo VI. Curvatura geodetica. — Linee geodetiche.}}\\[0.3em]
+\multicolumn{2}{@{}>{\centering\arraybackslash}p{\linewidth}@{}}{\textsc{Capitolo VI. Curvatura geodetica. — Linee geodetiche.}}\\[0.3em]
 §. 84. Curvatura tangenziale di una linea & 179\\
 85. Formola di Bonnet per la curvatura tangenziale (geodetica) & 181\\
 86. Forma di Liouville per la curvatura K & 183\\
@@ -18681,7 +18687,7 @@ FINE DEL VOLUME PRIMO.
 95. Geodetiche sulle superficie di rotazione & 207\\
 96. Curvatura totale di un triangolo geodetico (Teorema di Gauss) & 208\\
 97. Sistemi doppi ortogonali di linee a curvatura geodetica costante & 210\\[0.5em]
-\multicolumn{2}{c}{\textsc{Capitolo VII. Superficie applicabili.}}\\[0.3em]
+\multicolumn{2}{@{}>{\centering\arraybackslash}p{\linewidth}@{}}{\textsc{Capitolo VII. Superficie applicabili.}}\\[0.3em]
 §. 98. Superficie flessibili ed inestendibili. — Superficie applicabili & 213\\
 99. Il primo problema dell'applicabilità e la sua risoluzione & 217\\
 100. Caso delle superficie a curvatura costante & 219\\
@@ -18696,7 +18702,7 @@ FINE DEL VOLUME PRIMO.
 110. Indeformabilità di una superficie con una linea rigida & 241\\
 111--112. Deformazione che dà ad una curva assegnata una forma prescritta & 244\\
 113--114. Deformazioni speciali & 249\\[0.5em]
-\multicolumn{2}{c}{\textsc{Capitolo VIII. Deformazione delle superficie rigate.}}\\[0.3em]
+\multicolumn{2}{@{}>{\centering\arraybackslash}p{\linewidth}@{}}{\textsc{Capitolo VIII. Deformazione delle superficie rigate.}}\\[0.3em]
 §. 115. Teorema di Bonnet sulle superficie rigate applicabili & 252\\
 116. Elemento lineare di una rigata & 254\\
 117. Linea di stringimento & 256\\
@@ -18705,7 +18711,7 @@ FINE DEL VOLUME PRIMO.
 120. Metodo di Beltrami & 262\\
 121--122. Deformazioni speciali delle rigate & 264\\
 123. Superficie rigate applicabili sopra superficie di rotazione & 268\\[0.5em]
-\multicolumn{2}{c}{\textsc{Capitolo IX. Superficie evolute e teorema di Weingarten.}}\\[0.3em]
+\multicolumn{2}{@{}>{\centering\arraybackslash}p{\linewidth}@{}}{\textsc{Capitolo IX. Superficie evolute e teorema di Weingarten.}}\\[0.3em]
 §. 124. Le due falde dell'evoluta di una superficie & 271\\
 125--126. Calcolo degli elementi fondamentali dell'evoluta & 273\\
 127. Costruzione di Beltrami pel raggio di curvatura geodetica & 277\\
@@ -18719,7 +18725,7 @@ FINE DEL VOLUME PRIMO.
 135. Classi complete di superficie W & 291\\
 136. Evolventi e complementari delle superficie pseudosferiche & 293\\
 136*. Calcolo dell'elemento lineare della superficie complementare & 295\\[0.5em]
-\multicolumn{2}{c}{\textsc{Capitolo X. Sistemi \(\infty^2\) di raggi o congruenze rettilinee.}}\\[0.3em]
+\multicolumn{2}{@{}>{\centering\arraybackslash}p{\linewidth}@{}}{\textsc{Capitolo X. Sistemi \(\infty^2\) di raggi o congruenze rettilinee.}}\\[0.3em]
 §. 137. Le due forme fondamentali di una congruenza rettilinea & 297\\
 138. Punti limiti e formola di Hamilton & 300\\
 139. Congruenze isotrope di Ribaucour & 302\\
@@ -18735,7 +18741,7 @@ FINE DEL VOLUME PRIMO.
 149. Elementi delle due falde della superficie focale & 321\\
 150. Applicazione alle congruenze pseudosferiche & 323\\
 151. Congruenze di Guichard & 325\\[0.5em]
-\multicolumn{2}{c}{\textsc{Capitolo XI. Spazî a \(n\) dimensioni. — Ipersuperficie e curve di questi spazî.}}\\[0.3em]
+\multicolumn{2}{@{}>{\centering\arraybackslash}p{\linewidth}@{}}{\textsc{Capitolo XI. Spazî a \(n\) dimensioni. — Ipersuperficie e curve di questi spazî.}}\\[0.3em]
 §. 152. Spazio a \(n\) dimensioni definito dal suo \(ds^2\) & 327\\
 153. Metrica angolare & 329\\
 154. Costanti di direzione & 331\\
@@ -18758,7 +18764,7 @@ FINE DEL VOLUME PRIMO.
 171. I sistemi \(n^{\mathrm{pli}}\) ortogonali negli spazî a \(n\) dimensioni & 377\\
 172. Caso degli spazî a tre dimensioni. — Proprietà delle linee di curvatura e teorema di Dupin-Darboux generalizzato & 379\\
 173. Sistemi tripli ortogonali in un \(S_3\) & 383\\[0.5em]
-\multicolumn{2}{c}{\textsc{Capitolo XII. Geometria pseudosferica a due dimensioni.}}\\[0.3em]
+\multicolumn{2}{@{}>{\centering\arraybackslash}p{\linewidth}@{}}{\textsc{Capitolo XII. Geometria pseudosferica a due dimensioni.}}\\[0.3em]
 §. 174. Rappresentazione conforme della superficie pseudosferica sul semipiano & 386\\
 175. Applicabilità o movimenti di prima specie & 389\\
 176. Movimenti di seconda specie & 391\\
@@ -18770,7 +18776,7 @@ FINE DEL VOLUME PRIMO.
 182. L'equazione di Riccati per la ricerca delle geodetiche & 405\\
 183. Le coordinate di Weierstrass nel piano non-euclideo & 407\\
 184. Equazioni a derivate parziali di Weingarten per le coordinate di Weierstrass & 410\\[0.5em]
-\multicolumn{2}{c}{\textsc{Capitolo XIII. Geometria degli spazî a curvatura costante.}}\\[0.3em]
+\multicolumn{2}{@{}>{\centering\arraybackslash}p{\linewidth}@{}}{\textsc{Capitolo XIII. Geometria degli spazî a curvatura costante.}}\\[0.3em]
 §. 185. Equazioni simultanee di Weingarten & 413\\
 186. Forme tipiche del \(ds^2\) per gli spazî di curvatura costante & 415\\
 187. Rappresentazione conforme dello spazio pseudosferico sul semispazio euclideo & 419\\
@@ -18789,7 +18795,7 @@ FINE DEL VOLUME PRIMO.
 200. Le rigate a curvatura nulla e la superficie di Clifford & 453\\
 201. Formole di Frenet in geometria ellittica ed iperbolica & 455\\
 202. Applicazione alle curve di torsione costante & 458\\[0.5em]
-\multicolumn{2}{c}{\textsc{Capitolo XIV. Le ipersuperficie negli spazî di curvatura costante.}}\\[0.3em]
+\multicolumn{2}{@{}>{\centering\arraybackslash}p{\linewidth}@{}}{\textsc{Capitolo XIV. Le ipersuperficie negli spazî di curvatura costante.}}\\[0.3em]
 §. 203. Le ipersuperficie nello spazio euclideo & 461\\
 204. Indeformabilità delle ipersuperficie nello spazio euclideo & 465\\
 205. Le equazioni dell'applicabilità & 468\\

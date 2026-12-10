@@ -8,6 +8,7 @@
 \usepackage{amsmath,amssymb,mathtools}
 \usepackage{microtype}
 \usepackage{graphicx}
+\usepackage{adjustbox}
 \usepackage{tikz}
 \usepackage{enumitem}
 \usepackage{longtable,booktabs,array}
@@ -17,7 +18,7 @@
 \setlength{\headheight}{14pt}
 \sloppy
 \hbadness=10000
-\hfuzz=100pt
+\hfuzz=2pt
 \vfuzz=100pt
 \newcommand{\oldquote}{\par\begingroup\leftskip=1.6em\rightskip=0.8em\noindent}
 \newcommand{\closeoldquote}{\par\endgroup}
@@ -12601,7 +12602,7 @@ where $U$ is a suitable function of $x_1,x_2,
 the values of the Riemannian symbols are the following, where $r,k,i,h$ denote four \emph{distinct} numbers taken in the series $1,2,
 \ldots,n$:
 \begin{equation}\tag{17}
-\left\{
+\adjustbox{max width=\dimexpr\displaywidth-5em\relax}{$\displaystyle \left\{
 \begin{aligned}
 (rk,ih)&=0,\\
 (rk,kh)&=H_k\left\{\frac{\partial^2H_k}{\partial x_r\partial x_h}
@@ -12614,6 +12615,7 @@ the values of the Riemannian symbols are the following, where $r,k,i,h$ denote f
  -\frac1{H_r^2}\frac{\partial H_r}{\partial x_r}\frac{\partial H_k}{\partial x_r}\right].
 \end{aligned}
 \right.
+$}
 \end{equation}
 Applying these formulae to the form (16) of $ds^2$ in order to construct equations (15), we have, to determine $U$, the conditions
 \begin{equation}\tag{18}
@@ -17806,9 +17808,8 @@ The coefficients of the first two fundamental forms are connected first of all b
 \]
 
 or, in the equivalent form (p. 120),
-\[
-\tag{VII*}
-\left\{
+\[\tag{VII*}
+\adjustbox{max width=\dimexpr\displaywidth-5em\relax}{$\displaystyle \left\{
 \begin{aligned}
 &\frac{\partial}{\partial v}\left(\frac{D}{\sqrt{EG-F^2}}\right)
 -\frac{\partial}{\partial u}\left(\frac{D'}{\sqrt{EG-F^2}}\right)
@@ -17821,6 +17822,7 @@ or, in the equivalent form (p. 120),
 -2\Ctwo{12}{1}\frac{D'}{\sqrt{EG-F^2}}
 +\Ctwo{11}{1}\frac{D''}{\sqrt{EG-F^2}}=0 .
 \end{aligned}\right.
+$}
 \]
 As for Gauss's equation, denoting by K the absolute curvature of the surface S, it will be written
 \[
@@ -17874,9 +17876,10 @@ We observe next that the third fundamental form \(E'\,du^2+2F'\,du\,dv+G'\,dv^2\
 \ednote{The source prints \(D'\), rather than \(D''\), as the coefficient of \(dv^2\) in the final quadratic form. The defined second fundamental form and the component verification immediately below require \(D''\).}
 To prove this, let us take up for a moment the notation with double indices, and, referring for example to the elliptic case (the calculation for the hyperbolic case being altogether similar), we deduce from the second formulae (E), p. 485:
 \[
-b'_{rs}=R^2\sum_\nu \frac{\partial \xi_\nu}{\partial u_r}\frac{\partial \xi_\nu}{\partial u_s}
+\adjustbox{max width=\displaywidth}{$\displaystyle b'_{rs}=R^2\sum_\nu \frac{\partial \xi_\nu}{\partial u_r}\frac{\partial \xi_\nu}{\partial u_s}
 =R^2\sum_{\lambda,\mu,\lambda',\mu'}B_{\lambda\mu}\Omega_{\mu r}B_{\lambda'\mu'}\Omega_{\mu' s}R^2\sum_\nu\frac{\partial x_\nu}{\partial u_\lambda}\frac{\partial x_\nu}{\partial u_{\lambda'}}
 =R^2\sum_{\lambda,\mu,\lambda',\mu'} b_{\lambda\lambda'}B_{\lambda\mu}B_{\lambda'\mu'}\Omega_{\mu r}\Omega_{\mu' s}.
+$}
 \]
 Observing that one has
 \[
@@ -17895,14 +17898,17 @@ that is
 \frac{b'_{rs}}{R^2}=\frac{b_{22}\Omega_{1r}\Omega_{1s}-b_{12}(\Omega_{1r}\Omega_{2s}+\Omega_{1s}\Omega_{2r})+b_{11}\Omega_{2r}\Omega_{2s}}{b_{11}b_{22}-b_{12}^2}.
 \]
 From this we deduce precisely
-\begin{align*}
+\[
+\adjustbox{max width=\displaywidth}{$\displaystyle \begin{aligned}
 -\frac{E'}{R^2}&=\frac{2FDD'-ED'^2-GD^2}{EG-F^2}
 =\frac{E(DD''-D'^2)+D(2FD'-ED''-GD)}{EG-F^2}=kE+HD,\\
 -\frac{F'}{R^2}&=\frac{F(DD''+D'^2)-EDD''-GDD'}{EG-F^2}
 =\frac{F(DD''-D'^2)+D'(2FD'-ED''-GD)}{EG-F^2}=kF+HD',\\
 -\frac{G'}{R^2}&=\frac{2FD'D''-ED''^2-GD'^2}{EG-F^2}
 =\frac{G(DD''-D'^2)+D''(2FD'-ED''-GD)}{EG-F^2}=kG+HD'',
-\end{align*}
+\end{aligned}
+$}
+\]
 which proves formula (40).
 
 \subsection*{§. 214.\\Conjugate systems and asymptotic lines.}
@@ -18623,7 +18629,7 @@ END OF THE FIRST VOLUME.
 \section*{Index of the subjects of the first volume}
 
 \begin{longtable}{@{}p{0.84\linewidth}r@{}}
-\multicolumn{2}{c}{\textsc{Chapter I. Curves of double curvature.}}\\[0.3em]
+\multicolumn{2}{@{}>{\centering\arraybackslash}p{\linewidth}@{}}{\textsc{Chapter I. Curves of double curvature.}}\\[0.3em]
 §. 1. Tangent and normal plane & 1\\
 2. First curvature or flexion & 2\\
 3. Osculating plane & 4\\
@@ -18645,7 +18651,7 @@ END OF THE FIRST VOLUME.
 21. Curves of constant flexion and spherical helix & 42\\
 22--23. Orthogonal trajectories of a system \(\infty^1\) of spheres & 44\\
 24--25. Bertrand curves & 50\\[0.5em]
-\multicolumn{2}{c}{\textsc{Chapter II. Quadratic differential forms.}}\\[0.3em]
+\multicolumn{2}{@{}>{\centering\arraybackslash}p{\linewidth}@{}}{\textsc{Chapter II. Quadratic differential forms.}}\\[0.3em]
 §. 26. Algebraic quadratic forms & 54\\
 27. Quadratic differential forms & 58\\
 28. Invariants and differential parameters & 59\\
@@ -18659,7 +18665,7 @@ END OF THE FIRST VOLUME.
 36. Case of unlimited integrability & 74\\
 37. Curvature of a binary form & 76\\
 38--39. Simultaneous quadratic forms & 79\\[0.5em]
-\multicolumn{2}{c}{\textsc{Chapter III. Curvilinear coordinates on surfaces. — Conformal representation.}}\\[0.3em]
+\multicolumn{2}{@{}>{\centering\arraybackslash}p{\linewidth}@{}}{\textsc{Chapter III. Curvilinear coordinates on surfaces. — Conformal representation.}}\\[0.3em]
 §. 40. Curvilinear coordinates & 84\\
 41. Line element and area element & 86\\
 42. Angle of a curve with the coordinate lines & 89\\
@@ -18673,7 +18679,7 @@ END OF THE FIRST VOLUME.
 51. Complex sphere & 106\\
 52. Double orthogonal systems of circles in the plane or on the sphere & 108\\
 53. Motions of the complex sphere (Cayley formula) & 109\\[0.5em]
-\multicolumn{2}{c}{\textsc{Chapter IV. Fundamental formulae of the theory of surfaces.}}\\[0.3em]
+\multicolumn{2}{@{}>{\centering\arraybackslash}p{\linewidth}@{}}{\textsc{Chapter IV. Fundamental formulae of the theory of surfaces.}}\\[0.3em]
 §. 54. The two fundamental quadratic forms of a surface & 112\\
 55. Fundamental equations & 115\\
 56. Equations of Gauss and Codazzi & 117\\
@@ -18688,7 +18694,7 @@ END OF THE FIRST VOLUME.
 66--67. Properties of conjugate systems and examples & 139\\
 68. Principal lines and principal radii of curvature in Cartesian coordinates & 144\\
 69. Calculation of differential parameters & 145\\[0.5em]
-\multicolumn{2}{c}{\textsc{Chapter V. Gauss's spherical representation. — Tangential coordinates.}}\\[0.3em]
+\multicolumn{2}{@{}>{\centering\arraybackslash}p{\linewidth}@{}}{\textsc{Chapter V. Gauss's spherical representation. — Tangential coordinates.}}\\[0.3em]
 §. 70. Gauss's spherical representation & 148\\
 71. Torsion of asymptotic lines and Enneper's theorem & 150\\
 72. General formulae of spherical representation & 152\\
@@ -18703,7 +18709,7 @@ END OF THE FIRST VOLUME.
 81. Weingarten formulae in tangential coordinates & 172\\
 82. Properties of conjugate systems in tangential coordinates & 174\\
 83. Surfaces with a system of lines of curvature in parallel planes & 176\\[0.5em]
-\multicolumn{2}{c}{\textsc{Chapter VI. Geodesic curvature. — Geodesic lines.}}\\[0.3em]
+\multicolumn{2}{@{}>{\centering\arraybackslash}p{\linewidth}@{}}{\textsc{Chapter VI. Geodesic curvature. — Geodesic lines.}}\\[0.3em]
 §. 84. Tangential curvature of a line & 179\\
 85. Bonnet's formula for tangential (geodesic) curvature & 181\\
 86. Liouville form for the curvature K & 183\\
@@ -18718,7 +18724,7 @@ END OF THE FIRST VOLUME.
 95. Geodesics on surfaces of revolution & 207\\
 96. Total curvature of a geodesic triangle (Gauss theorem) & 208\\
 97. Double orthogonal systems of lines of constant geodesic curvature & 210\\[0.5em]
-\multicolumn{2}{c}{\textsc{Chapter VII. Applicable surfaces.}}\\[0.3em]
+\multicolumn{2}{@{}>{\centering\arraybackslash}p{\linewidth}@{}}{\textsc{Chapter VII. Applicable surfaces.}}\\[0.3em]
 §. 98. Flexible and inextensible surfaces. — Applicable surfaces & 213\\
 99. The first problem of applicability and its solution & 217\\
 100. Case of surfaces of constant curvature & 219\\
@@ -18733,7 +18739,7 @@ END OF THE FIRST VOLUME.
 110. Indeformability of a surface with a rigid line & 241\\
 111--112. Deformation giving an assigned curve a prescribed form & 244\\
 113--114. Special deformations & 249\\[0.5em]
-\multicolumn{2}{c}{\textsc{Chapter VIII. Deformation of ruled surfaces.}}\\[0.3em]
+\multicolumn{2}{@{}>{\centering\arraybackslash}p{\linewidth}@{}}{\textsc{Chapter VIII. Deformation of ruled surfaces.}}\\[0.3em]
 §. 115. Bonnet's theorem on applicable ruled surfaces & 252\\
 116. Line element of a ruled surface & 254\\
 117. Line of striction & 256\\
@@ -18742,7 +18748,7 @@ END OF THE FIRST VOLUME.
 120. Beltrami's method & 262\\
 121--122. Special deformations of ruled surfaces & 264\\
 123. Ruled surfaces applicable to surfaces of revolution & 268\\[0.5em]
-\multicolumn{2}{c}{\textsc{Chapter IX. Evolute surfaces and Weingarten's theorem.}}\\[0.3em]
+\multicolumn{2}{@{}>{\centering\arraybackslash}p{\linewidth}@{}}{\textsc{Chapter IX. Evolute surfaces and Weingarten's theorem.}}\\[0.3em]
 §. 124. The two sheets of the evolute of a surface & 271\\
 125--126. Calculation of the fundamental elements of the evolute & 273\\
 127. Beltrami's construction for the geodesic radius of curvature & 277\\
@@ -18756,7 +18762,7 @@ END OF THE FIRST VOLUME.
 135. Complete classes of W-surfaces & 291\\
 136. Involutes and complementaries of pseudospherical surfaces & 293\\
 136*. Calculation of the line element of the complementary surface & 295\\[0.5em]
-\multicolumn{2}{c}{\textsc{Chapter X. Systems \(\infty^2\) of rays or rectilinear congruences.}}\\[0.3em]
+\multicolumn{2}{@{}>{\centering\arraybackslash}p{\linewidth}@{}}{\textsc{Chapter X. Systems \(\infty^2\) of rays or rectilinear congruences.}}\\[0.3em]
 §. 137. The two fundamental forms of a rectilinear congruence & 297\\
 138. Limit points and Hamilton's formula & 300\\
 139. Ribaucour isotropic congruences & 302\\
@@ -18772,7 +18778,7 @@ END OF THE FIRST VOLUME.
 149. Elements of the two sheets of the focal surface & 321\\
 150. Application to pseudospherical congruences & 323\\
 151. Guichard congruences & 325\\[0.5em]
-\multicolumn{2}{c}{\textsc{Chapter XI. \(n\)-dimensional spaces. — Hypersurfaces and curves in these spaces.}}\\[0.3em]
+\multicolumn{2}{@{}>{\centering\arraybackslash}p{\linewidth}@{}}{\textsc{Chapter XI. \(n\)-dimensional spaces. — Hypersurfaces and curves in these spaces.}}\\[0.3em]
 §. 152. Space of \(n\) dimensions defined by its \(ds^2\) & 327\\
 153. Angular metric & 329\\
 154. Direction constants & 331\\
@@ -18795,7 +18801,7 @@ END OF THE FIRST VOLUME.
 171. Orthogonal \(n\)-fold systems in spaces of \(n\) dimensions & 377\\
 172. Case of three-dimensional spaces. — Properties of the lines of curvature and the generalized Dupin-Darboux theorem & 379\\
 173. Triple orthogonal systems in an \(S_3\) & 383\\[0.5em]
-\multicolumn{2}{c}{\textsc{Chapter XII. Pseudospherical geometry in two dimensions.}}\\[0.3em]
+\multicolumn{2}{@{}>{\centering\arraybackslash}p{\linewidth}@{}}{\textsc{Chapter XII. Pseudospherical geometry in two dimensions.}}\\[0.3em]
 §. 174. Conformal representation of the pseudospherical surface on the half-plane & 386\\
 175. Applicability or motions of first kind & 389\\
 176. Motions of second kind & 391\\
@@ -18807,7 +18813,7 @@ END OF THE FIRST VOLUME.
 182. Riccati equation for the determination of geodesics & 405\\
 183. Weierstrass coordinates in the non-Euclidean plane & 407\\
 184. Weingarten partial differential equations for the Weierstrass coordinates & 410\\[0.5em]
-\multicolumn{2}{c}{\textsc{Chapter XIII. Geometry of spaces of constant curvature.}}\\[0.3em]
+\multicolumn{2}{@{}>{\centering\arraybackslash}p{\linewidth}@{}}{\textsc{Chapter XIII. Geometry of spaces of constant curvature.}}\\[0.3em]
 §. 185. Simultaneous equations of Weingarten & 413\\
 186. Typical forms of \(ds^2\) for spaces of constant curvature & 415\\
 187. Conformal representation of pseudospherical space on Euclidean half-space & 419\\
@@ -18826,7 +18832,7 @@ END OF THE FIRST VOLUME.
 200. Zero-curvature ruled surfaces and Clifford's surface & 453\\
 201. Frenet formulae in elliptic and hyperbolic geometry & 455\\
 202. Application to curves of constant torsion & 458\\[0.5em]
-\multicolumn{2}{c}{\textsc{Chapter XIV. Hypersurfaces in spaces of constant curvature.}}\\[0.3em]
+\multicolumn{2}{@{}>{\centering\arraybackslash}p{\linewidth}@{}}{\textsc{Chapter XIV. Hypersurfaces in spaces of constant curvature.}}\\[0.3em]
 §. 203. Hypersurfaces in Euclidean space & 461\\
 204. Indeformability of hypersurfaces in Euclidean space & 465\\
 205. Equations of applicability & 468\\
