@@ -33,7 +33,7 @@ index. Volumes II (1903) and III (1909) are not transcribed.
 
 ## How it was made
 
-Both works were transcribed from the scans, and translated, by AI (OpenAI models in ChatGPT and Codex). The Chinese
+Both works were transcribed from the scans, and translated, by AI (OpenAI models in ChatGPT and Codex, before 24 October 2026, at reasoning effort ultra). The Chinese
 was translated from the Italian, with the English as an aid.
 
 ## Checks
@@ -41,7 +41,7 @@ was translated from the Italian, with the English as an aid.
 - During production the transcription of the *Geometria differenziale* was checked against the scan by AI wherever a
   reading was in doubt, and every page of the finished readers was reviewed visually. This was not a
   character-by-character comparison of every page.
-- On 27 October 2026 Claude Opus 5.5 (Anthropic) compared §112 of the *Geometria differenziale* (printed page 247) in
+- On 27 October 2026 Claude Opus 5.5 (Anthropic) at effort max compared §112 of the *Geometria differenziale* (printed page 247) in
   all three languages, and page 50 (§14) of the *Gruppi continui* in Italian, with the scans. Text and formulas
   agree with the print, and the translations are faithful.
 - Other pages have not had a second check by a different model.
