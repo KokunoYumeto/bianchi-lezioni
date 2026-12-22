@@ -1,0 +1,230 @@
+printed page	the print has	read	note
+11	\(\xi\mu-\eta\nu\)	\(\zeta\mu-\eta\nu\)	derivative of \(\gamma\mu-\beta\nu\)
+20	\(\nu=\frac{\pi}{2}\pm\varepsilon\)	\(\nu=\cos\left(\frac{\pi}{2}\pm\varepsilon\right)=\mp\sen\varepsilon\)	here \(\nu\) stands for the angle itself; in the formula before it is, as in the whole chapter, the direction cosine
+20	§. 4	§. 7	the criterion stands at the end of §. 7
+31	no number	(31)	the text cites this formula as (31)
+44	\(y_1,z_1\) as they stand	\(-y_1,-z_1\)	the quadratures (46) give the second and the third coordinate with the opposite sign; the curve printed is the same one, turned by \(180\)° about the axis \(Ox\)
+45	\(-\frac{i\sigma^2}{2T}+\frac{\sigma^2}{2R}\) and \(+\frac{i}{2T}-\frac{1}{2R}\)	\(-\frac{i\sigma^2}{2RT}+\frac{\sigma^2}{2R^2}\) and \(+\frac{iR}{2T}-\frac{1}{2}\)	with \(\sigma=R\cot\frac{\theta}{2}\,e^{i\varphi}\) the equations (48) give these terms; those printed belong to \(\cot\frac{\theta}{2}\,e^{i\varphi}\)
+46	\(C'\)	\(C\)	the constant of formula (50)
+47	\(\tg\frac{\sigma}{2}\)	\(\tg\frac{\theta}{2}\)	
+47	\(\cos\tau\)	\(\sen\tau\)	from \(\lambda_2=-\cot\tau\)
+57	(5)	(4)	
+58	\(x'_i=f_i(x_1,x_2\ldots x_n)\quad(1=1,2,\ldots n)\)	\(x_i=f_i(x'_1,x'_2\ldots x'_n)\quad(i=1,2,\ldots n)\)	the text and formula (11) take the \(x\) as functions of the \(x'\)
+63	\(\frac{\partial x_l}{\partial'x_t}\)	\(\frac{\partial x_l}{\partial x'_t}\)	
+68	\(\nabla(U,\Delta,U)\)	\(\nabla(U,\Delta_1U)\)	
+70	discontinuo o continuo	continuo o discontinuo	the group is continuous when arbitrary constants enter
+74	(II)	(I)	see pages 70 and 75: the conditions (III) become consequences of (I)
+78	§. 35	§. 36	
+80	e la la sua	e la sua	
+82	\(b_{11}:b_{12}:b_{22}=a_{11}:a_{12}:a_{12}\)	\(b_{11}:b_{12}:b_{22}=a_{11}:a_{12}:a_{22}\)	
+83	\(b'_{12}\,dx_1'^2\)	\(b'_{11}\,dx_1'^2\)	
+89	\(\frac{\partial v}{\partial s}\)	\(\frac{dv}{ds}\)	
+95	\(G\frac{\partial\varphi}{\partial u}\)	\(G\frac{\partial\psi}{\partial u}\)	
+97	\(z=z(z,y)\)	\(z=z(x,y)\)	
+100	\(\text{cos}^{\text{te}}\)	\(\text{cost}^{\text{te}}\)	
+100	\(\text{cos}^{\text{te}}\)	\(\text{cost}^{\text{te}}\)	
+101	\(EN^2-2FMN+GM^2\)	\(\frac{EN^2-2FMN+GM^2}{\sqrt{EG-F^2}}\)	
+102	\(\frac{\partial M_1}{dv}\)	\(\frac{\partial M_1}{\partial v}\)	
+106	(20)	(29)	
+111	\(\alpha_0\tau_2+\beta_0\)	\(\alpha_0\tau_0+\beta_0\)	
+121	\(\frac{\partial u}{\partial x}=R\frac{\partial X}{\partial u}\)	\(\frac{\partial x}{\partial u}=R\frac{\partial X}{\partial u}\)	
+121	\(\frac{\partial y}{\partial u}-R\frac{\partial Y}{\partial u}\)	\(\frac{\partial y}{\partial u}=R\frac{\partial Y}{\partial u}\)	
+121	§. 38	§. 39	the same result is quoted on page 128 as §. 39, page 83
+126	\(\lambda Y=\frac{dy}{ds}-r\frac{dX}{ds}-Y\frac{dr}{ds}\)	\(\lambda Y=\frac{dy}{ds}-r\frac{dY}{ds}-Y\frac{dr}{ds}\)	
+127	\(\frac{\partial x}{\partial u}du+\frac{\partial y}{\partial v}dv\)	\(\frac{\partial y}{\partial u}du+\frac{\partial y}{\partial v}dv\)	
+128	aggiugere	aggiungere	
+129	\((DD''-D'^2)\,r\)	\((DD''-D'^2)\,r^2\)	first term of equation (9)
+140	\(\alpha,\beta,\gamma\), sono	\(\alpha,\beta,\gamma,\delta\) sono	
+144	\((\alpha^2+u)\,\alpha^2+v)\)	\((\alpha^2+u)(\alpha^2+v)\)	
+144	e si avranno	si avranno	
+144	\(z=z(x_1\,y)\)	\(z=z(x,y)\)	
+146	(§. 55)	(§. 63)	the expression of \(H\) is formula (18), page 134
+152	n. 46 c. IV	§. 54, cap. IV	the convention stands on page 112
+153	\(X,Z\)	\(Y,Z\)	
+160	(12)	(10)	\(\varrho\) constant, see also page 161
+161	(16)	(16*)	the linear element of the sphere
+162	\(\sqrt{EG-E^2}\)	\(\sqrt{EG-F^2}\)	last line of the note
+166	\(r_1r_1\)	\(r_1r_2\)	formula (23)
+169	a quelle del §. 66	a quello del §. 66	
+170	identità (a)	the two identities at the head of the note on page 162	they carry no letter in the print; the same reference stands on page 173
+172	dal piano tangente	del piano tangente	
+173	\(\frac{\partial W}{\partial u}\frac{\partial X}{\partial u}\)	\(g\,\frac{\partial W}{\partial u}\frac{\partial X}{\partial u}\)	
+174	(37), (38)	(36), (37)	the number (38) stands again on this page, at the equation of Laplace
+177	\(\psi(v)\)	\(\varphi(v)\)	
+182	\(\sqrt{EG-F^2\,\Delta_1\varphi}\)	\(\sqrt{(EG-F^2)\,\Delta_1\varphi}\)	twice in the last line of the formula
+185	\(\frac{\partial\sqrt G}{\partial v}\)	\(\frac{\partial\sqrt E}{\partial v}\)	
+189	\(d\sqrt E\cos\theta)\)	\(d(\sqrt E\cos\theta)\)	
+192	\(\int_u^{u_1}\)	\(\int_{u_0}^{u_1}\)	
+204	del numero precedente	of this same section	theorem A) stands on page 202
+205	\(2F\,dv\,dv\)	\(2F\,du\,dv\)	
+205	no number at this formula	(22)	pages 206 to 208 cite it as (22)
+207	\(u=\int\frac{du}{r}\)	\(u_1=\int\frac{du}{r}\)	the index has dropped out; page 208 has \(du_1\)
+209	in valori	i valori	
+210	\(\int_0^A\)	\(\int_0^{\widehat A}\)	
+215	in essa	in esso	
+216	calcolarla	calcolarlo	
+218	\(\Delta'_1(\Delta_1K')\)	\(\Delta'_1(\Delta'_1K')\)	
+229	\(u=\sett\cosh\left(\frac1{\sen\alpha}\right)\)	\(u=R\sett\cosh\left(\frac1{\sen\alpha}\right)\)	page 226: the greatest value of \(\cosh\frac uR\) is \(\frac1{\sen\alpha}\)
+235	pseudofera	pseudosfera	
+235	§. 105	§. 104	the theorem stands on page 230
+244	la la	la	
+244	\(\frac{\partial v}{\partial v}\)	\(\frac{\partial z}{\partial v}\)	
+245	(11*)	(16*)	pages 247 and 249 refer to it
+246	\(x_1(u_1\,v)\)	\(x_1(u,v)\)	
+247	(16)	(16*)	
+247	\((\xi\sen\sigma-\lambda\sen\sigma)\)	\((\xi\sen\sigma+\lambda\cos\sigma)\)	
+254	without a number	(3)	pages 257 and 261 refer to formula (3)
+259	without a number	(9)	page 260 refers to formula (9)
+260	sopra ogni generatrice	sopra questa generatrice	
+261	\(p,q,r\)	\(p',q',r'\)	
+273	§. 54	§. 57	formulas (V) stand in §. 57
+274	line	linee	
+274	\(r_1\)	\(r_2\)	the formulas that follow hold for \(r_2=\) constant
+279	evolvente media	evoluta media	
+284	\(-\frac1{(r_1-r_2)\sqrt{eg}}\)	\(-\frac2{(r_1-r_2)\sqrt{eg}}\)	formula (VI), page 78, holds for the form \(2a_{12}\,dx_1\,dx_2\); the factor 2 is missing on page 285 too, and the result does not depend on it
+286	della formola	dalla formola	
+288	\(=m\)	\(=\frac1m\)	§. 121: the torsion is \(\frac1m\)
+290	\(ds'^3\), \(dv_2\)	\(ds'^2\), \(dv^2\)	
+292	without a number	(27)	page 293 refers to formula (27)
+293	\(dv\)	\(dv^2\)	
+293	\(ds_2^2\)	\(ds_1^2\)	formula (19), page 286
+301	\(\cos a_2=\frac1{\sqrt E}\frac{\partial X}{\partial u}\) etc.	\(\cos a_2=-\frac1{\sqrt E}\frac{\partial X}{\partial u}\) etc.	so by (6); without effect on the theorem that follows
+309	\(\frac{\partial X_1}{\partial u}\)	\(\frac{\partial X_1}{\partial v}\)	the second of the two formulas
+309	\(f=\frac{\partial\sqrt{E'}}{\partial v}\)	\(f=-\frac{\partial\sqrt{E'}}{\partial v}\)	only with this sign is the middle term of (B) zero
+309	\((f+f')^2\)	\(\left(\frac{f+f'}2\right)^2\)	
+316	dévéloppables	développables	
+317	\(\frac{\partial x}{\partial v}\)	\(\frac{\partial x}{\partial u}\)	left side of the first formula
+320	(a)	the four formulas at the top of page 319	they carry no letter in the print
+322	\(\frac{\partial x_2}{\partial v}\)	\(\frac{\partial x_1}{\partial v}\)	in the formula for \(D''_1\)
+323	(53)	(35)	the text refers to (35)
+329	\(i=1,2,\ldots,u\)	\(i=1,2,\ldots,n\)	
+331	\(\lambda_n^2\)	\(\lambda_m^2\)	
+334	\(\frac{d^2x_i}{di^2}\)	\(\frac{d^2x_i}{dt^2}\)	in (B)
+334	\(\sum_{i,l}\)	\(\sum_{i,k}\)	under the sign of summation
+337	\(\Delta x'_1\)	\(\Delta_1x'_1\)	
+337	\(\sum_{2,s}\)	\(\sum_{r,s}\)	under the sign of summation
+339	il il	il	the word stands at the end of a line and again at the beginning of the next
+341	\(\frac{\partial}{\partial x_\tau}\Cq{\lambda\tau}{\nu}_{a}\)	\(\frac{\partial}{\partial x_\tau}\Cq{\lambda\mu}{\nu}_{a}\)	in \((\beta)\); printed rightly in the next formula
+341	\(\Cq{ik}{l}_{a}\)	\(\Cq{ik}{\lambda}_{a}\)	
+342	no closing brace	\(\}\) after the round bracket	
+342	\(\xi_\mu^{(2)}\)	\(\xi_\tau^{(2)}\)	last factor, in the note
+342	\((\lambda\mu,\nu\tau)\)	\((\lambda\nu,\mu\tau)\)	in the note
+343	\(\lambda\mu,\mu\tau\)	\(\lambda\nu,\mu\tau\)	under the sign of summation in the denominator
+344	\(n(n+1)\)	\(\frac{n(n+1)}{2}\)	number of the coefficients \(a_{rs}\)
+345	\(X_1+X_1\)	\(X_1+X_2\)	
+345	\(\sum_c\)	\(\sum_i\)	
+347	\(\frac{\partial x_i}{\partial x'_i}\)	\(\frac{\partial x_i}{\partial x'_r}\)	
+350	\(A_{\lambda\mu}\)	\(A_{\lambda t}\)	in the first member
+350	\(\Cb{lt}{\mu}\)	\(\Cb{lt}{\lambda}\)	last factor of \((b^*)\)
+351	\(r\,h,\ i\,k\,l\)	\(r\,k,\ i\,h\,l\)	the five indices
+351	\((rh,ik)\)	\((rk,ih)\)	in the note
+352	(a*)	the formula for \((rk,ih)\) on p. 351, which has no number	
+362	\((n+1)(n+3)\)	\((n+1)(n+2)\)	number of the unknown functions
+362	\(\frac{\partial x_k}{\partial u_i}\)	\(\frac{\partial x_k}{\partial u_\delta}\)	
+362	\((rk,ik)_a\)	\((rk,ih)_a\)	
+362	\(\partial u_\delta\)	\(\partial u_\beta\)	in (J*)
+363	\(M^0\)	\(M_0\)	
+365	no number	\((\alpha)\)	p. 366 refers to these formulae by this number
+368	the determinant without a second member	the determinant \(=0\)	
+369	\(S_{n-h}\)	\(S_h\)	the directions that belong to a root of order \(h\); for \(h=2\) p. 355 has \(S_2\)
+369	\(\sum_{s,s}\); last factor \(\eta_s^{(l)}\)	\(\sum_{r,s}\); \(\eta_s^{(h)}\)	in the note
+370	(36)	another number	the number (36) stands already at the secular equation on p. 368
+372	Codazzi	Gauss	pp. 361 and 362 call (H) and (H*) the equations of Gauss
+373	\((rk,ik)_a\)	\((rk,ih)_a\)	
+373	\(S_{n+1}\)	\(S'_{n+1}\)	
+373	Codazzi	Gauss	p. 361 calls (H) the equations of Gauss
+378	(47)	(42)	
+379	\(\frac{d^2y_\lambda}{dt}\)	\(\frac{d^2y_\lambda}{dt^2}\)	
+379	\(\frac{dy_\lambda}{dl}\)	\(\frac{dy_\lambda}{dt}\)	
+381	no number	\((\gamma)\)	the text refers to the formula by this number
+382	first denominator \(X_2\)	\(X_1\)	in the note
+382	\(ds_2\)	\(ds^2\)	in formula (45)
+388	\emph{obiettivo}	\emph{immagine}	the four points lie on the circle: the image of the end of the arc is meant
+396	\(G\) at the lowest point of Fig. 7	\(C\)	the text calls the centre of the circle \(G\) by the letter \(C\)
+398	\emph{eccesso} (twice)	\emph{difetto}	the sum of the angles is less than two right angles
+401	\emph{tutte e tre i vertici}	\emph{tutti e tre i vertici}	
+402	\emph{inferiore}	\emph{superiore}	the hemisphere on which the interior points were projected, called the upper one just before
+405	§. 172	§. 174	
+416	§. 164	§. 165	
+416	\(U_2\)	\(U^2\)	
+417	\(e^{-\frac{2x_n}{R}}\)	\(e^{-\frac{x_n}{R}}\)	so that (I) results
+420	§. 184	§. 186	formula (8) is on p. 416
+423	\((c_1,c_2,c_{n-1},0)\)	\((c_1,c_2,\ldots c_{n-1},0)\)	
+423	\(\Sigma_{n-2}\)	\(\Sigma_{n-1}\)	
+428	\emph{iperbolico}	\emph{iperbolica}	
+431	\emph{punto}	\emph{punti}	
+434	\(h=\frac Ri\)	\(h=\frac R{2i}\)	the logarithm is \(2i\) times the angle
+439	§. 192	§. 193	
+440	\(\sum_{r,r}\)	\(\sum_{r,s}\)	
+440	\(\frac{d^2\xi_i}{dt}\)	\(\frac{d^2\xi_i}{dt^2}\)	
+440	\(\frac{d^2\xi_i}{dt^1}-\xi^0\frac{d^2\xi_0}{dt_2}\)	\(\frac{d^2\xi_i}{dt^2}-\xi_0\frac{d^2\xi_0}{dt^2}\)	in formula \((\alpha)\)
+440	\((r=1,2,4)\)	\((r=1,2,\ldots n)\)	
+442	\(a_{il}\)	\(a_{ik}\)	
+442	§. 183	§. 185	
+446	\emph{piane}	\emph{piano}	
+446	\((\xi'_4,\xi'_1,\xi'_2,\xi'_3)\)	\((\xi'_0,\xi'_1,\xi'_2,\xi'_3)\)	
+446	(III)')	(III')	
+454	1895	1896	the memoir is in vol. XXIV of the second series; so also on p. 460
+455	\(\Somma(x'_i-x_i)^2\)	\(\Somma(x'_i-\overline{x}_i)^2\)	
+458	\(\sum\xi_i^2-\xi_i^2\)	\(\sum\xi_i^2-\xi_0^2\)	
+458	\(\frac{dx_i}{ds}=\frac{\xi_i}\rho+\frac{x_i}R\)	\(\frac{d\alpha_i}{ds}=\frac{\xi_i}\rho+\frac{x_i}R\)	in formula (49*)
+458	\(S\)	\(S'\)	
+459	(48)	(49)	
+460	1895	1896	as on p. 454
+464	\((\nu=0,2,\ldots n)\)	\((\nu=0,1,2,\ldots n)\)	
+464	\(p_\nu^{(1)},p_\nu^{(2)},\ldots,p_\nu^{(2)}\)	\(p_\nu^{(1)},p_\nu^{(2)},\ldots,p_\nu^{(n)}\)	
+467	Bd XXVII pag. 344	Bd XXVIII pag. 343	
+468	\(\sum_{v,s}\)	\(\sum_{r,s}\)	
+468	(II) di Gauss	(II) di Codazzi	as on p. 462
+469	(I) di Codazzi	(I) di Gauss	
+470	(II) di Codazzi	(I) di Gauss	
+472	\(\Omega_{ks}\,du\)	\(\Omega_{ks}\,du_s\)	
+472	\(-\Omega_{rk}\)	\(-\Omega_{sk}\)	
+472	\(b_{rk}\)	\(b_{sk}\)	
+474	§. 166	§. 168	
+475	\(\frac{\partial X}{\partial u_k}-b'_{kl}X\)	\(\frac{\partial X}{\partial u_l}-b'_{ik}X\)	in formula (A*)
+475	\emph{fon-mentali}	\emph{fondamentali}	at the turn of the page
+477	\(b'_{ii}\)	\(b'_{ik}\)	in formula (8)
+477	§. 200	§. 206	
+479	\(ds^2\)	\(ds'^2\)	
+480	(A)	(A*)	
+481	§. 205	§. 208	
+483	\((r=0,1,2\ldots n)\)	\((r=1,2,\ldots n-1)\)	these formulae are cited below as (24); the number is not printed
+485	\(\frac{\partial\Omega_{\alpha\gamma}}{\partial u_\delta}\)	\(\frac{\partial\Omega_{\alpha\gamma}}{\partial u_\beta}\)	in formula (G)
+485	al 203	al §. 203	
+485	(I*)	(J*)	the number of the formula on p. 362
+486	\(\frac{\partial x_i}{\partial u_r\partial u_s}\)	\(\frac{\partial^2x_i}{\partial u_r\partial u_s}\)	in formula (32)
+487	(E)	(E*)	
+488	\(\sum_\nu\)	\(\sum_{r,s}\)	second sum of formula (35)
+488	\emph{affatta}	\emph{affatto}	
+489	\(\frac{d'x_\nu}{ds}\)	\(\frac{dx'_\nu}{ds}\)	
+490	(35)	(36)	
+492	(VII), o (VII*) di Gauss	(VII), o (VII*) di Codazzi e (VIII) di Gauss	
+493	\(R^2\frac{\partial x_\nu}{\partial u_\lambda}\frac{\partial x_\nu}{\partial u_{\lambda'}}\)	\(R^2\Somma_\nu\frac{\partial x_\nu}{\partial u_\lambda}\frac{\partial x_\nu}{\partial u_{\lambda'}}\)	
+493	\(D''\,du^2\)	\(D''\,dv^2\)	in formula (40)
+493	(§. 215)	(§. 210)	where the existence is proved for hypersurfaces
+493	\(K\)	\(K_0\)	twice in this sentence
+494	\(\delta x_i\)	\(\delta\xi_i\)	
+494	\(b_{1r}\)	\(b_{11}\)	
+494	\(1=\)	\(=1\)	
+494	\(-kE\)	\(=kE\)	
+494	\(-kG\)	\(=kG\)	
+496	\(D'\,dv^2\)	\(D''\,dv^2\)	
+500	\(\sen\left(\frac{w_1}R\right)\)	\(\frac1{\sen\left(\frac{w_1}R\right)}\)	in \(D''_1\); so on p. 511, and so required by (44)
+500	\(\xi_\nu\)	\(\overline\xi_\nu\)	
+500	\emph{cordinate}	\emph{coordinate}	
+500	(42), (43)		these two numbers stand already on p. 499
+501	\(r_1\)	\(\rho_1\)	
+502	\(ds\)	\(ds^2\)	in the note
+504	§. 211	§. 213	
+506	1895	1896	as on p. 454
+507	\(\frac{\partial x_i}{\partial u}\)	\(R\frac{\partial x_i}{\partial u}\)	by §. 215, p. 498, with \(E=1\); the factor \(R\) is missing in the next formulae too, which should be \(x'_i=x_i\cos\left(\frac tR\right)+R\frac{\partial x_i}{\partial u}\sen\left(\frac tR\right)\), \(\frac{\partial x'_i}{\partial v}=\frac{\partial x_i}{\partial v}\cos\left(\frac tR\right)+\frac1R\left[\sen\omega\,\xi-\cos\omega\,x\right]\sen\left(\frac tR\right)\), \(\frac{\partial x'_i}{\partial t}=\frac1R\left[R\frac{\partial x_i}{\partial u}\cos\left(\frac tR\right)-x_i\sen\left(\frac tR\right)\right]\)
+507	\emph{rigata}	\emph{superficie}	the surface is here any surface of zero curvature
+508	\(dt^2+2\frac{\cos(U+V)}R\,dt\,dv+\frac{dv^2}{R^2}\)	\(dt^2+2\cos(U+V)\,dt\,dv+dv^2\)	with the factor \(R\) that is missing since p. 507
+509	\(Bx_2\)	\(Bx_1\)	in the first of formulae (54)
+510	\emph{dalle}	\emph{delle}	
+512	\(D^1:D_1:D''_1\)	\(D_1:D'_1:D''_1\)	
+515	\(\frac zR\)	\(\frac z{R^2}\)	second term of the first formula (59), by (58)
+515	\((1+p^2+q)^2\)	\((1+p^2+q^2)^2\)	in formula (58)
+515	\(\rho^2\)	\(\rho_2\)	in the second formula (59)
+516	\(\frac{dx^2+dy^2+dz^2}{z^2}\)	\(R^2\frac{dx^2+dy^2+dz^2}{z^2}\)	by (55) and (56*)

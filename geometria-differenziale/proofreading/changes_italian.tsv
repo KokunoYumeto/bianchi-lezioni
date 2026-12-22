@@ -1,0 +1,1091 @@
+page of the print	part of the book	text before	text after	reason
+V	front matter	\closeoldquote \oldquote Gli algoritmi	Gli algoritmi	one paragraph in the print
+V	front matter	\oldquote « Il metodo	“\,Il metodo	quotation marks of the print
+V	front matter	notevoli. » \closeoldquote	notevoli\,„.	quotation marks of the print
+V	front matter	(Teubner, Leipzig 1899)	(Teubner.-Leipzig 1899)	as printed
+V	front matter	\section*{PREFAZIONE}	\Folio{III} \section*{PREFAZIONE}	page mark
+III	front matter	forme differenziali quadratiche. Gli algoritmi	forme differenziali \Folio{IV}quadratiche. Gli algoritmi	page mark
+IV	front matter	nozione del parallelismo di Clifford	nozione del parallelismo \Folio{V}di Clifford	page mark
+3	chapter I	\(M=(x,y,z)\)	\(M\equiv(x,y,z)\)	as printed (sign of identity)
+3	chapter I	\(M'=(x',y',z')\)	\(M'\equiv(x',y',z')\)	as printed (sign of identity)
+3	chapter I	che, per \(\Delta s\) convergente a zero	che, per \(\Delta\varepsilon\) convergente a zero	as printed
+4	chapter I	per un \emph{tratto} nulla	\emph{per un tratto} nulla	as printed
+5	chapter I	del \emph{terzo ordine}	del \emph{terzo} ordine	as printed
+11	chapter I	\zeta\mu-\eta\nu	\xi\mu-\eta\nu	as printed
+12	chapter I	Più precisamente la formula precedente	Più precisamente la formola precedente	as printed
+17	chapter I	\emph{variabile complessa sulla sfera}	\emph{variabile complessa} sulla sfera	italics as in the print
+21	chapter I	conosciamo subito due soluzioni	conosciamo subito \emph{due} soluzioni	italics as in the print
+22	chapter I	la superficie stessa si moverà deformandosi	la superficie stessa si muoverà deformandosi	as printed
+24	chapter I	al variare di \(h\) si moveranno	al variare di \(h\) si muoveranno	as printed
+21	chapter I	col vertice nell'origine. \Folio{22}Essa	col vertice nell'origine. \Folio{22}Essa	one paragraph in the print
+23	chapter I	dicesi un'\emph{inviluppata}	dicesi \emph{un'inviluppata}	italics as in the print
+25	chapter I	in funzione di \(x,y,z\), e dalla terza	in funzione di \(x,y,z\) dalla terza	as printed
+31	chapter I	per \(X,Y,Z\), \Folio{32}debbono	per \Folio{32}\(X,Y,Z\), debbono	page mark
+32	chapter I	sia zero l'espressione \[\frac{\rho}{T}+\frac{d}{ds}\left(T\frac{d\rho}{ds}\right).\] Allora	sia zero l'espressione \(\dfrac{\rho}{T}+\dfrac{d}{ds}\left(T\dfrac{d\rho}{ds}\right)\). Allora	in the line, as in the print
+33	chapter I	cioè \(R\) è constante	cioè \(R\) è costante	as printed
+35	chapter I	un punto di queste curve \(C'\)	un punto di una di queste curve \(C'\)	as printed
+36	chapter I	\(\overline{MM'}=-s\)	\(MM'=-s\)	as printed
+36	chapter I	\emph{Trovare tutte le evolute di una curva data C.} Indicando	\emph{Trovare tutte le evolute di una curva data} \(C\). Indicando	one paragraph in the print
+37	chapter I	\[\tau=\int_0^s\frac{ds}{T}.\] Il problema proposto si r	¶ Il problema proposto si risolve adunque	new paragraph in the print
+38	chapter I	\[ds^2=dx'^2+dy'^2+dz'^2=dR^2+R^2dc^2,\]	\[ds'^2=dx'^2+dy'^2+dz'^2=dR^2+R^2dc^2,\]	as printed
+39	chapter I	\[u=-\frac{dv}{ds}=c\sen\sigma	\[u=-\frac{dv}{d\sigma}=c\sen\sigma	as printed
+44	chapter I	y_1&=-\frac{\sen^2\varepsilon}{2}\left\{\frac{\cos\bigl	y_1&=\frac{\sen^2\varepsilon}{2}\left\{\frac{\cos\bigl	as printed
+44	chapter I	\(M'=(x',y',z')\)	\(M'\equiv(x',y',z')\)	as printed (sign of identity)
+46	chapter I	le due costanti arbitrarie contenute in \(C\), si avrà	le due costanti arbitrarie contenute in \(C'\), si avrà	as printed
+46	chapter I	della serie, ed indicando con	della serie, e indicando con	as printed
+47	chapter I	\tg\frac{\theta}{2}\sen\varphi=M	\tg\frac{\sigma}{2}\sen\varphi=M	as printed
+48	chapter I	vengono a subire la trasformazione	vengono a subìre la trasformazione	as printed
+	chapter II	^{1,...,n}	^{1...n} (26 places)	as printed
+	chapter XI	^{1,...,n}	^{1...n} (1 places)	as printed
+50	chapter I	normale principale MM'.	normale principale \(MM'\).	formula
+52	chapter I	\[\lambda'=\pm\lambda\cos\sigma+\alpha\sen\sigma, \qquad \mu'=\pm\mu\cos\sigma+\beta\sen\sigma, \qquad \nu'=\pm\nu\cos\sigma+\gamma\sen\sigma \tag{56**}\]	\[\lambda'=\pm\lambda\cos\sigma\mp\alpha\sen\sigma, \qquad \mu'=\pm\mu\cos\sigma\mp\beta\sen\sigma, \qquad \nu'=\pm\nu\cos\sigma\mp\gamma\sen\sigma \tag{56**}\]	as printed
+51	chapter I	in questi studi come	in questi studî come	as printed
+54	chapter II	s.\textsuperscript{a} 2\textsuperscript{a}, t. XIV	s.\textsuperscript{e} 2\textsuperscript{a}, t. XIV	as printed
+56	chapter II	\(\sum X_rx_r\)	\(\sum_r X_rx_r\)	as printed
+57	chapter II	\oldquote \emph{Se la forma	\emph{Se la forma	no quotation marks in the print
+57	chapter II	colla sostituzione trasposta \(|p_{ri}|\).} \closeoldquote	colla sostituzione trasposta \(|p_{ri}|\).}	no quotation marks in the print
+58	chapter II	\(n\) variabili reali e supporremo	\(n\) variabili \emph{reali} e supporremo	italics as in the print
+58	chapter II	derivate parziali prime e seconde rispetto	derivate parziali \emph{prime e seconde} rispetto	italics as in the print
+58	chapter II	\[x'_i=f_i(x_1,x_2,\ldots x_n)\qquad (i=1,2,\ldots n),\]	\[x'_i=f_i(x_1,x_2\ldots x_n)\qquad (1=1,2,\ldots n),\]	as printed
+59	chapter II	e \Folio{59}la \(f\)	\Folio{59}e la \(f\)	page mark
+59	chapter II	\[\varphi\left(a_{rs},\frac{\partial a_{rs}}{\partial x_i},\frac{\partial^2a_{rs}}{\partial x_i\partial x_k},\ldots\right)\]	\[\varphi\left(a_{rs},\frac{\partial a_{rs}}{\partial x_t},\frac{\partial^2a_{rs}}{\partial x_t\partial x_u}\ldots\right)\]	as printed
+59	chapter II	\[\varphi\left(a'_{rs},\frac{\partial a'_{rs}}{\partial x'_i},\frac{\partial^2a'_{rs}}{\partial x'_i\partial x'_k},\ldots\right)\]	\[\varphi\left(a'_{rs},\frac{\partial a'_{rs}}{\partial x'_t},\frac{\partial^2a'_{rs}}{\partial x'_t\partial x'_u}\ldots\right)\]	as printed
+60	chapter II	\[\begin{aligned} &\varphi\left(a_{rs},\frac{\partial a_{rs}}{\partial x_i},\ldots,U,V,\ldots,\frac{\partial U}{\partial x_i},\frac{\partial V}{\partial x_i},\ldots\right)\\ &\qquad =\varphi\left(a'_{rs},\frac{\partial a'_{rs}}{\partial x'_i},\ldots,U',V',\ldots,\frac{\partial U'}{\partial x'_i},\frac{\partial V'}{\partial x'_i},\ldots\right), \end{aligned}\]	\[\begin{aligned} &\varphi\left(a_{rs},\frac{\partial a_{rs}}{\partial x_t}\ldots U,V,\ldots\frac{\partial U}{\partial x_i},\frac{\partial V}{\partial x_k}\ldots\right)\\ &\qquad =\varphi\left(a'_{rs},\frac{\partial a'_{rs}}{\partial x'_t}\ldots U',V',\ldots\frac{\partial U'}{\partial x'_i},\frac{\partial V'}{\partial x'_k}\ldots\right), \end{aligned}\]	as printed
+59	chapter II	operando un cangiamento qualsiasi delle	operando un cangiamento \emph{qualsiasi} delle	italics as in the print
+60	chapter II	che per un mutamento qualsiasi di variabili si abbia ancora	che per un mutamento \emph{qualsiasi} di variabili si abbia ancora	italics as in the print
+61	chapter II	altrettanti parametri differenziali primi, formati	altrettanti parametri differenziali \emph{primi}, formati	italics as in the print
+63	chapter II	\frac{\partial x_l}{\partial x'_t}	\frac{\partial x_l}{\partial'x_t}	as printed
+63	chapter II	\frac{\partial^2x_k}{\partial x'_r\partial x'_s}\frac{\partial x_i}{\partial x'_t}	\frac{\partial^2x_i}{\partial x'_r\partial x'_s}\frac{\partial x_k}{\partial x'_t}	as printed
+64	chapter II	\left\{\sum_t A'_{\mu t}\Cq{rs}{t}'\right\}	\left(\sum_t A'_{\mu t}\Cq{rs}{t}'\right)	as printed
+64	chapter II	\left\{\sum_l A_{\nu l}\Cq{ik}{l}\right\}	\left(\sum_l A_{\nu l}\Cq{ik}{l}\right)	as printed
+64	chapter II	necessario trattenerci alquanto	necessario trattenersi alquanto	as printed
+64	chapter II	\Cb{ik}{l}	\Cb{ih}{l}	as printed
+66	chapter II	e \Folio{66}aggiungendo	\Folio{66}e aggiungendo	page mark
+67	chapter II	\emph{covariante} alla forma fondamentale \(f\), giacchè	\emph{covariante} alla fondamentale \(f\), giacchè	as printed
+67	chapter II	covariante della U)	covariante della \(U\))	formula
+68	chapter II	tre simboli operatori precedenti	tre simboli operatorii precedenti	as printed
+68	chapter II	\nabla(U,\Delta_1U)	\nabla(U,\Delta,U)	as printed
+69-70	chapter II	\bar x'_i	\overline{x'}_i (3 places)	as printed
+70	chapter II	funzioni incognite \(x_i,p_{rs}\)	funzioni incognite \(x_i,p_{\nu r}\)	as printed
+72	chapter II	t}. \end{aligned}\] \Folio{72}I coefficienti di \(\dfra	¶ I coefficienti di \(\dfrac{\partial x_\n	new paragraph in the print
+74	chapter II	il valore del simbolo cambia solo di segno	il valore del simbolo cangia solo di segno	as printed
+75	chapter II	per una forma differenziale \(f\) a coefficienti costanti i simboli	per una forma differenziale \(f'\) a coefficienti costanti i simboli	as printed
+77	chapter II	Ora scriviamo la prima della (IV)	¶ Ora scriviamo la prima della (IV)	new paragraph in the print
+78	chapter II	Quando siano \(a_{11}=a_{22}=0\), le (IV	¶ Quando siano \(a_{11}=a_{22}=0\), le (IV	new paragraph in the print
+54	chapter II	per la forma \(f\) e la sua trasformata	per la forma \(f\) e la la sua trasformata	as printed
+80	chapter II	\sum_\mu\Cb{il}{\mu}b_{k\mu}	\sum_\mu\Cb{il}{\mu}b_{\mu k}	as printed
+80	chapter II	\(dx'_r\), \(\delta x'_s\), \(D x'_t\)	\(dx'_r\,\delta x'_s\,D x'_t\)	as printed
+81	chapter II	b_{122}	b_{212}	as printed
+82	chapter II	\[\begin{array}{ll} (a)&\alpha\,dx_1+\beta\,dx_2=0\\ (b)&\gamma\,dx_1+\delta\,dx_2=0. \end{array}\]	\[\alpha\,dx_1+\beta\,dx_2=0 \tag{a}\] \[\gamma\,dx_1+\delta\,dx_2=0. \tag{b}\]	as printed
+83	chapter II	nuove variabili \(x'_1,x'_2\), (che sono	nuove variabili \(x'_1,x'_2\) (che sono	as printed
+84	chapter III	questa curva si moverà con	questa curva si muoverà con	as printed
+81		one-letter word before the page mark	after the page mark	page mark
+191		one-letter word before the page mark	after the page mark	page mark
+211		one-letter word before the page mark	after the page mark	page mark
+305		one-letter word before the page mark	after the page mark	page mark
+309		one-letter word before the page mark	after the page mark	page mark
+319		one-letter word before the page mark	after the page mark	page mark
+405		one-letter word before the page mark	after the page mark	page mark
+406		one-letter word before the page mark	after the page mark	page mark
+421		one-letter word before the page mark	after the page mark	page mark
+459		one-letter word before the page mark	after the page mark	page mark
+479		one-letter word before the page mark	after the page mark	page mark
+492		one-letter word before the page mark	after the page mark	page mark
+505		one-letter word before the page mark	after the page mark	page mark
+515		one-letter word before the page mark	after the page mark	page mark
+74-75	chapter II	\bar a'	\overline{a'} (6 places)	as printed
+82	chapter II	\(b_{11}:b_{12}:b_{22}=a_{11}:a_{12}:a_{22}\)	\(b_{11}:b_{12}:b_{22}=a_{11}:a_{12}:a_{12}\)	as printed
+83	chapter II	\varphi'&=b'_{11}\,dx_1'^2	\varphi'&=b'_{12}\,dx_1'^2	as printed
+85	chapter III	questa curva si moverà descrivendo	questa curva si muoverà descrivendo	as printed
+85	chapter III	i valori \(u,v\), delle variabili \(u,v\)	i valori \(u_1,v_1\) delle variabili \(u,v\)	as printed
+87	chapter III	l'espressione data per \(ds^2\) dalla (5)	l'espressione data per \(ds\) dalla (5)	as printed
+87	chapter III	\begin{vmatrix}	\begin{Vmatrix}	as printed
+87	chapter III	\end{vmatrix}	\end{Vmatrix}	as printed
+87	chapter III	di una linea coordinata \(u\), o \(v\), distingueremo	di una linea coordinata \(u\), o \(v\) distingueremo	as printed
+87	chapter III	dv, \qquad ds_v=\sqrt E\,du.\] Se \[\begin{array}{ccc} \	¶ Se \[\begin{array}{ccc} \cos(\widehat{ux	new paragraph in the print
+89	chapter III	di cui deve ruotare nel senso positivo	di cui deve rotare nel senso positivo	as printed
+89	chapter III	\frac{\partial x}{\partial v}\frac{dv}{ds}	\frac{\partial x}{\partial v}\frac{\partial v}{\partial s}	as printed
+90	chapter III	s}\right), \tag{7}\]\Folio{90}Ora, a causa della (5), a	¶ Ora, a causa della (5), abbiamo l'identi	new paragraph in the print
+90	chapter III	F^2}}{\sqrt E}\frac{dv}{ds}.\] L'incertezza del segno si	¶ L'incertezza del segno si toglie	new paragraph in the print
+95	chapter III	ordine \[\Delta_2\varphi=0,\] ¶ cioè: \[\frac{\partial}{\parti	joined	one paragraph in the print
+95	chapter III	u}}{\sqrt{EG-F^2}}\right)=0.\] L'espressione \[-\frac{E\	¶ L'espressione \[-\frac{E	new paragraph in the print
+95	chapter III	&=-\frac{G\dfrac{\partial\psi}{\partial u}	&=-\frac{G\dfrac{\partial\varphi}{\partial u}	as printed
+97	chapter III	Se si sceglie l'origine \(O\)	\par Se si sceglie l'origine \(O\)	new paragraph in the print
+97	chapter III	le quali dànno appunto le direzioni cicliche	le quali danno appunto le direzioni cicliche	as printed
+100	chapter III	cioè noto in un sistema doppio ortogonale isotermo	cioè note in un sistema doppio ortogonale isotermo	as printed
+102	chapter III	punto \(P'\) del piano rappresentativo \(\xi,\eta\), le cui	punto \(P'\) del piano rappresentativo \(\xi\eta\), le cui	as printed
+102	chapter III	taglia le linee \Folio{103}\(v=\text{cost}^{\text{te}}\) sotto lo stesso angolo	taglia le linee \(v=\text{cost}^{\text{te}}\) \Folio{103}sotto lo stesso angolo	page mark
+104	chapter III	la curva \(C'\) imagine analogamente	la curva \(C'\) immagine analogamente	as printed
+104	chapter III	gl'inferiori nel 2	gli inferiori nel 2	as printed
+106	chapter III	2+r^2\,d\omega^2.\]\Folio{106}Cangiando il parametro \(	¶ Cangiando il parametro \(r\) nell'arco	new paragraph in the print
+107	chapter III	ogni circolo della sfera ha per imagine	ogni circolo della sfera ha per immagine	as printed
+107	chapter III	\(m'\) la sua imagine	\(m'\) la sua immagine	as printed
+107	chapter III	il luogo del punto imagine \(m\) è il circolo \(C\) d'intersezione	il luogo del punto immagine \(m\) è il circolo \(c\) d'intersezione	as printed
+108	chapter III	tutti i possibili sistemi doppi ortogonali di circoli (o rette)	tutti i possibili sistemi doppî ortogonali di circoli (o rette)	as printed
+108	chapter III	sistema doppio ortogonale di circoli \((C)\), \((C')\). Ora	sistema doppio ortogonale di circoli \((C)\) \((C')\). Ora	as printed
+100	chapter III	affinchè le linee \(\varphi=\text{cost}^{\text{te}}\), insieme colle traiettorie ortogonali, formino un sistema isotermo è	affinchè le linee \(\varphi=\text{cos}^{\text{te}}\), insieme colle traiettorie ortogonali, formino un sistema isotermo è	as printed
+100	chapter III	Se le linee \(\varphi=\text{cost}^{\text{te}}\) appartengono	Se le linee \(\varphi=\text{cos}^{\text{te}}\) appartengono	as printed
+102	chapter III	-\dfrac{\partial M_1}{\partial v}\right)}{MN_1-M_1N}\,du	-\dfrac{\partial M_1}{dv}\right)}{MN_1-M_1N}\,du	as printed
+106	chapter III	Se scriviamo poi la (29) sotto la forma	Se scriviamo poi la (20) sotto la forma	as printed
+108	chapter III	\emph{A) Due fasci ortogonali	A) \emph{Due fasci ortogonali	as printed
+108	chapter III	\emph{B) \Folio{109}Due sistemi	\Folio{109}B) \emph{Due sistemi	as printed
+109	chapter III	ed è quindi novamente un circolo. Osserviamo inoltre	ed è quindi nuovamente un circolo. \par Osserviamo inoltre	as printed
+109	chapter III	nella figura \((z)\), in rette parallele agli assi coordinati. Ora, poichè	nella figura \((z')\), in rette parallele agli assi coordinati. \par Ora, poichè	as printed
+109	chapter III	(o puramente immaginaria). Dunque	(o puramente immaginaria). \par Dunque	as printed
+111	chapter III	(\alpha_0\tau_0+\beta_0)	(\alpha_0\tau_2+\beta_0)	as printed
+110	chapter III	,d\tau_0}{(\tau\tau_0+1)^2}.\] Perchè la (32) rappresent	¶ Perchè la (32) rappresenti un movimento	new paragraph in the print
+111	chapter III	au_0+\delta_0)=\tau\tau_0+1.\] L'ultima relazione, doven	¶ L'ultima relazione, dovendo verificarsi	new paragraph in the print
+109	chapter III	Ciò posto sia \(z''=f(z)\) una	Ciò posto sia \[z''=f(z)\] una	as printed
+112	chapter IV	Sistemi conjugati	Sistemi coniugati	as printed
+112	chapter IV	Raggi di 1.\({}^{\mathrm a}\) curvatura	Raggi di 1.\textsuperscript{a} curvatura	as printed
+113	chapter IV	nte \(x,X\) in \(y,Y;\ z,Z\).} Osserviamo subito le dive	¶ Osserviamo subito le diverse forme	new paragraph in the print
+115	chapter IV	D'=b_{12},\quad D''=b_{22}.\] Essendo \[a_{rs}=\sum\fra	¶ Essendo \[a_{rs}=\sum	new paragraph in the print
+117	chapter IV	sono costruiti rispetto alla 1.\({}^{\mathrm a}\) forma fondamentale \(f\).	sono costruiti \emph{rispetto alla 1.\textsuperscript{a} forma fondamentale \(f\).}	as printed
+97	chapter III	\(z=z(x,y)\)	\(z=z(z,y)\)	as printed
+121	chapter IV	Ma sostituendo nelle (IV) col ricordare	\par Ma sostituendo nelle (IV) col ricordare	new paragraph in the print
+121	chapter IV	Le (II) pag. 117 danno quindi, ponendo	\par Le (II) pag. 117 danno quindi, ponendo	new paragraph in the print
+121	chapter IV	E inverso, senza alterare la generalità, possiamo	E invero, senza alterare la generalità, possiamo	as printed
+122	chapter IV	\((X_1,Y_1,Z_1)\)	\((X_1Y_1Z_1)\)	as printed
+122	chapter IV	\((X_2,Y_2,Z_2)\)	\((X_2Y_2Z_2)\)	as printed
+122	chapter IV	\((X_3,Y_3,Z_3)\)	\((X_3Y_3Z_3)\)	as printed
+123	chapter IV	\((Y_1,Y_2,Y_3)\)	\((Y_1Y_2Y_3)\)	as printed
+123	chapter IV	\((Z_1,Z_2,Z_3)\)	\((Z_1Z_2Z_3)\)	as printed
+123	chapter IV	aligned} \right.\] \Folio{123}Dalle formole fondamental	¶ Dalle formole fondamentali (I) (II) pag.	new paragraph in the print
+123	chapter IV	G}X_2. \end{aligned}\right.\] Le funzioni incognite \(X	¶ Le funzioni incognite \(X_1,X_2,X_3\) de	new paragraph in the print
+123	chapter IV	end{aligned} \right. \tag{4}\] Al medesimo sistema (4) d	¶ Al medesimo sistema (4) dovranno	new paragraph in the print
+125	chapter IV	\emph{Osservazione.} -- Nel	\emph{Osservazione.} --- Nel	as printed
+125	chapter IV	introdurre come triedro principale p. e. quello formato	introdurre come triedro principale p. e., quello formato	as printed
+125	chapter IV	in generale, una superficie rigata non sviluppabile.	in generale, una superficie \emph{rigata non sviluppabile}.	as printed
+128	chapter IV	una sfera (col centro in O)	una sfera (col centro in \(O\))	as printed
+132	chapter IV	nel punto in considerazione, \(r_1,r_2\) abbiano	nel punto in considerazione \(r_1,r_2\) abbiano	as printed
+132	chapter IV	\(\xi,\eta\)	\(\xi\eta\)	as printed
+132	chapter IV	Abbiamo ora \(r_1,r_2\) segno contrario	Abbiano ora \(r_1,r_2\) segno contrario	as printed
+	chapter II	ordinals set as formulas	\textsuperscript (11 places)	as printed
+	chapter VII	ordinals set as formulas	\textsuperscript (4 places)	as printed
+	chapter VIII	ordinals set as formulas	\textsuperscript (9 places)	as printed
+	chapter XIV	ordinals set as formulas	\textsuperscript (2 places)	as printed
+121	chapter IV	\frac{\partial x}{\partial u}&=R\frac{\partial X}{\partial u}	\frac{\partial u}{\partial x}&=R\frac{\partial X}{\partial u}	as printed
+121	chapter IV	\frac{\partial y}{\partial u}&=R\frac{\partial Y}{\partial u}	\frac{\partial y}{\partial u}&-R\frac{\partial Y}{\partial u}	as printed
+127	chapter IV	\frac{\partial y}{\partial u}du+\frac{\partial y}{\partial v}dv	\frac{\partial x}{\partial u}du+\frac{\partial y}{\partial v}dv	as printed
+128	chapter IV	facile ora aggiungere una semplice	facile ora aggiugere una semplice	as printed
+129	chapter IV	(DD''-D'^2)r^2+	(DD''-D'^2)r+	as printed
+133	chapter IV	È da osservare che, mentre nel 1	È da osservarsi che, mentre nel 1	as printed
+133	chapter IV	più brevemente così. Consideriamo il piano	più brevemente così. \par Consideriamo il piano	new paragraph in the print
+133	chapter IV	Ora se \(DD''-D'^2>0\)	\par Ora se \(DD''-D'^2>0\)	new paragraph in the print
+134	chapter IV	A \Folio{135}complemento	\Folio{135}A complemento	page mark
+135	chapter IV	indi anche \(D\), o D''. Poniamo	indi anche \(D\), o \(D''\). Poniamo	formula
+136	chapter IV	\tg\theta'=-\frac{r_1}{r_2}.\] D'altronde se col simbolo	¶ D'altronde se col simbolo	new paragraph in the print
+136	chapter IV	gli accrescimenti di \Folio{137}\(x,y,z\) spostandosi	gli accrescimenti di \(x,y,z\) \Folio{137}spostandosi	page mark
+138	chapter IV	dei punti iperbolici, imaginarie nella	dei punti iperbolici, immaginarie nella	as printed
+139	chapter IV	n sistema coniugato \((u,v)\). ¶ Allora l'equazione media fra l	joined	one paragraph in the print
+139	chapter IV	delle linee assintotiche, soddisfanno	delle linee assintotiche, soddisfano	as printed
+140	chapter IV	alla equazione (24), cui soddisfanno	alla equazione (24), cui soddisfano	as printed
+141	chapter IV	della medesima specie, cui soddisfanno	della medesima specie, cui soddisfano	as printed
+141	chapter IV	dimostrazione del teorema:\nobreak\ \emph	dimostrazione del teorema: \emph	as printed
+141	chapter IV	sotto la forma più semplice: \[	sotto la forma più semplice: \[	line
+141	chapter IV	1.\textsuperscript{o} \Folio{142}Consideriamo	\Folio{142}1.\textsuperscript{o} Consideriamo	page mark
+142	chapter IV	è il luogo dei punti medî	è il luogo dei punti medii	as printed
+143	chapter IV	\left(\frac{x}{A}\right)^{\!1/m}	\left(\frac{x}{A}\right)^{\frac{1}{m}}	as printed
+143	chapter IV	\left(\frac{y}{B}\right)^{\!1/m}	\left(\frac{y}{B}\right)^{\frac{1}{m}}	as printed
+143	chapter IV	\left(\frac{z}{C}\right)^{\!1/m}	\left(\frac{z}{C}\right)^{\frac{1}{m}}	as printed
+144	chapter IV	\(D\), \(D'\), D'' della seconda	\(D\), \(D'\), \(D''\) della seconda	formula
+138	chapter IV	si ha \[D\,du^2+2D'\,du\,dv+D''\,dv^2=0,\] sarà anche	si ha \(D\,du^2+2D'\,du\,dv+D''\,dv^2=0\), sarà anche	as printed
+144	chapter IV	\[\begin{aligned} H&=\frac{2pqs-(1+p^2)t-(1+q^2)r}{(1+p^2+q^2)^{3/2}},\\ K&=\frac{rt-s^2}{(1+p^2+q^2)^2}. \end{aligned} \tag{\(\delta\)} \tag{\(\delta^*\)}\]	\[H=\frac{2pqs-(1+p^2)t-(1+q^2)r}{(1+p^2+q^2)^{\frac{3}{2}}}, \tag{\(\delta\)}\] \[K=\frac{rt-s^2}{(1+p^2+q^2)^2}. \tag{\(\delta^*\)}\]	each number at its own formula, as printed
+144	chapter IV	\frac{\alpha^2(\alpha^2+u)(\alpha^2+v)}	\frac{\alpha^2(\alpha^2+u)\,\alpha^2+v)}	as printed
+144	chapter IV	\(-\alpha^2\) si avranno tutti	\(-\alpha^2\) e si avranno tutti	as printed
+144	chapter IV	\(z=z(x,y)\)	\(z=z(x_1\,y)\)	as printed
+145	chapter IV	rac{\partial X}{\partial v}.\] Essendo \[\Delta_1\varphi	¶ Essendo \[\Delta_1\varphi	new paragraph in the print
+145	chapter IV	\[\begin{aligned} \Delta_1x&=1-X^2, & \Delta_1y&=1-Y^2, & \Delta_1z&=1-Z^2,\\ \Delta(x,y)&=-XY, & \Delta(x,z)&=-XZ, & \Delta(y,z)&=-YZ. \end{aligned} \tag{28} \tag{29}\]	\[\Delta_1x=1-X^2, \quad \Delta_1y=1-Y^2, \quad \Delta_1z=1-Z^2 \tag{28}\] \[\nabla(x,y)=-XY, \quad \nabla(x,z)=-XZ, \quad \nabla(y,z)=-YZ. \tag{29}\]	each number at its own formula; nabla, as printed
+150	chapter V	e, \Folio{151}poichè	\Folio{151}e, poichè	page mark
+151	chapter V	Segue di qui che \emph{per le direzioni principali	Segue di qui che per \emph{le direzioni principali	as printed
+151	chapter V	riesce parallela alla obbiettiva	riesce parallela alla obiettiva	as printed
+152	chapter V	si ottiene con quadratura.	si ottiene con quadrature.	as printed
+152	chapter V	l'\Folio{153}accento	\Folio{153}l'accento	page mark
+153	chapter V	Per le condizioni d'integrabilità si trova	\par Per le condizioni d'integrabilità si trova	new paragraph in the print
+155	chapter V	}\right. \tag{8}\] \Folio{155}Dalle (1) §. 70 troviamo	¶ Dalle (1) §. 70 troviamo	new paragraph in the print
+156	chapter V	e da questi comunicatomi per lettera	e da questi comunicatemi per lettera	as printed
+	chapter V	\partialD, \logD	\partial D, \log D (16 places)	space in the source
+157	chapter V	\[\begin{aligned} \frac{\partial D}{\partial u}&=\Cb{11}{1}D+\Cb{11}{2}D'+\Cb{11}{1}'D+\Cb{11}{2}'D',\\ \frac{\partial D}{\partial v}&=\Cb{12}{1}D+\Cb{12}{2}D'+\Cb{12}{1}'D+\Cb{12}{2}'D',\\ \frac{\partial D'}{\partial u}&=\Cb{11}{1}D'+\Cb{11}{2}D''+\Cb{12}{1}'D+\Cb{12}{2}'D',\\ \frac{\partial D'}{\partial v}&=\Cb{12}{1}D'+\Cb{12}{2}D''+\Cb{22}{1}'D+\Cb{22}{2}'D',\\ \frac{\partial D'}{\partial u}&=\Cb{12}{1}D+\Cb{12}{2}D'+\Cb{11}{1}'D'+\Cb{11}{2}'D'',\\ \frac{\partial D'}{\partial v}&=\Cb{22}{1}D+\Cb{22}{2}D'+\Cb{12}{1}'D'+\Cb{12}{2}'D'',\\ \frac{\partial D''}{\partial u}&=\Cb{12}{1}D'+\Cb{12}{2}D''+\Cb{12}{1}'D'+\Cb{12}{2}'D'',\\ \frac{\partial D''}{\partial v}&=\Cb{22}{1}D'+\Cb{22}{2}D''+\Cb{22}{1}'D'+\Cb{22}{2}'D''. \end{aligned}\]	\[\begin{aligned} &\left\{\begin{aligned} \frac{\partial D}{\partial u}&=\Cb{11}{1}D+\Cb{11}{2}D'+\Cb{11}{1}'D+\Cb{11}{2}'D',\\ \frac{\partial D}{\partial v}&=\Cb{12}{1}D+\Cb{12}{2}D'+\Cb{12}{1}'D+\Cb{12}{2}'D'\end{aligned}\right.\\ &\left\{\begin{aligned} \frac{\partial D'}{\partial u}&=\Cb{11}{1}D'+\Cb{11}{2}D''+\Cb{12}{1}'D+\Cb{12}{2}'D',\\ \frac{\partial D'}{\partial v}&=\Cb{12}{1}D'+\Cb{12}{2}D''+\Cb{22}{1}'D+\Cb{22}{2}'D'\end{aligned}\right.\\ &\left\{\begin{aligned} \frac{\partial D'}{\partial u}&=\Cb{12}{1}D+\Cb{12}{2}D'+\Cb{11}{1}'D'+\Cb{11}{2}'D'',\\ \frac{\partial D'}{\partial v}&=\Cb{22}{1}D+\Cb{22}{2}D'+\Cb{12}{1}'D'+\Cb{12}{2}'D''\end{aligned}\right.\\ &\left\{\begin{aligned} \frac{\partial D''}{\partial u}&=\Cb{12}{1}D'+\Cb{12}{2}D''+\Cb{12}{1}'D'+\Cb{12}{2}'D'',\\ \frac{\partial D''}{\partial v}&=\Cb{22}{1}D'+\Cb{22}{2}D''+\Cb{22}{1}'D'+\Cb{22}{2}'D''\end{aligned}\right. \end{aligned}\]	braces as printed
+156	chapter V	dalle \Folio{157}formole fondamentali (I) pag. 116	dalle formole fondamentali (I) pag. 116	page mark
+156	chapter V	le formole (a) del testo.}: \[	le formole (a) del testo.}: \Folio{157} \[	page mark
+156	chapter V	Confrontando opportunamente queste	\par Confrontando opportunamente queste	new paragraph in the print
+158	chapter V	\dfrac{f}{\sqrt e\sqrt{eg-f^2}}\dfrac{\partial Y}{\partial u}-	+\dfrac{f}{\sqrt e\sqrt{eg-f^2}}\dfrac{\partial Y}{\partial u}-	as printed
+158	chapter V	\dfrac{f}{\sqrt e\sqrt{eg-f^2}}\dfrac{\partial Z}{\partial u}-	+\dfrac{f}{\sqrt e\sqrt{eg-f^2}}\dfrac{\partial Z}{\partial u}-	as printed
+159	chapter V	essendo \Folio{160} \[	essendo \[	page mark
+159	chapter V	\] segue \[\frac{\partial^2\log e}	\] \Folio{160}segue \[\frac{\partial^2\log e}	page mark
+160	chapter V	nz'altro \[e=g=\frac1{\rho}.\] L'elemento lineare sferic	¶ L'elemento lineare sferico e l'elemento	new paragraph in the print
+161	chapter V	\[\begin{aligned} ds^2&=\rho^2(du^2+2\cos\omega\,du\,dv+dv^2),\\ ds'^2&=du^2-2\cos\omega\,du\,dv+dv^2. \end{aligned} \tag{16} \tag{16*}\]	\[ds^2=\rho^2(du^2+2\cos\omega\,du\,dv+dv^2) \tag{16}\] \[ds'^2=du^2-2\cos\omega\,du\,dv+dv^2. \tag{16*}\]	each number at its own formula
+165	chapter V	dalle (13) si ritorna alle (18)	dalle (18) si ritorna alle (13)	as printed
+165	chapter V	una \emph{conoide retta}	una \emph{conoide} retta	as printed
+165	chapter V	e \(\varphi(0)=\psi(0)\), \(\varphi,\psi\) possono darsi	e \(\varphi(u)\), \(\psi(v)\) possono darsi	as printed
+167	chapter V	end{aligned}\right. \tag{26}\] Il problema di: \emph{cos	¶ Il problema di: \emph{costruire le super	new paragraph in the print
+167	chapter V	alla 2.\textsuperscript{a} \emph{forma fondamentale}	alla \emph{2.\textsuperscript{a} forma fondamentale}	as printed
+	chapter V	\\text\{cost\}\^\{\\mathrm e\}	\\text{cost}^{\\mathrm{te}} (4 places)	as printed
+	chapter VI	\\text\{cost\}\^\{\\mathrm e\}	\\text{cost}^{\\mathrm{te}} (3 places)	as printed
+162	chapter V	&=\frac{E}{\sqrt{EG-F^2}}\frac{\partial x}{\partial v} -\frac{F}{\sqrt{EG-F^2}}\frac{\partial x}{\partial u}. \end{aligned}	&=\frac{E}{\sqrt{EG-E^2}}\frac{\partial x}{\partial v} -\frac{F}{\sqrt{EG-F^2}}\frac{\partial x}{\partial u}. \end{aligned}	as printed
+166	chapter V	r_1r_2=\frac{DD''}{eg-f^2} \tag{23}	r_1r_1=\frac{DD''}{eg-f^2} \tag{23}	as printed
+169	chapter V	che i simboli di Christoffel \(\Cb{rs}{t}\), calcolati	che i simboli di Christoffel \(\Cb{rs}{t}'\), calcolati	as printed
+169	chapter V	affatto analogo a quello del §. 66	affatto analogo a quelle del §. 66	as printed
+170	chapter V	\frac1{\sqrt\rho}\left(\frac{\partial^2\sqrt\rho}{\partial u^2}+\frac{\partial^2\sqrt\rho}{\partial v^2}\right)-(e+g)	\frac1{\sqrt\rho}\left\{\frac{\partial^2\sqrt\rho}{\partial u^2}+\frac{\partial^2\sqrt\rho}{\partial v^2}\right\}-(e+g)	as printed
+172	chapter V	(Festschrift etc. 1884).}	(Festschrift etc. 1884).}.	full stop
+172	chapter V	definirla diamo le coordinate di questo piano	definirla diamo le \emph{coordinate} di questo piano	as printed
+174	chapter V	perchè \[\frac{\sqrt{EG-F^2}}{\sqrt{eg-f^2}}=r_1r_2,\] quando \(W\) sia una soluzione della equazione: \[\Delta_{22}W+W\Delta_2W+W^2=0.\] Questa	perchè \(\dfrac{\sqrt{EG-F^2}}{\sqrt{eg-f^2}}=r_1r_2\), quando \(W\) sia una soluzione della equazione: \(\Delta_{22}W+W\Delta_2W+W^2=0\). Questa	in the line, as printed
+174	chapter V	di Laplace (38). Inversamente si vede subito che: Se le	di Laplace (38).} Inversamente si vede subito che: \emph{Se le	as printed
+176	chapter V	si cambia in un'equazione	si cangia in un'equazione	as printed
+178	chapter V	\Folio{178}Le sue linee di curvatura sono le varie	Le sue linee di curvatura sono \Folio{178}le varie	page mark
+179	chapter VI	{Curvatura geodetica -- Linee geodetiche.}	{Curvatura geodetica -- Linee geodetiche}	as printed
+179	chapter VI	la \emph{curvatura tangenziale o geodetica}	la \emph{curvatura tangenziale} o \emph{geodetica}	as printed
+	chapter V	\Cb{11'}{1}	\Cb{11}{1}' (12 places)	prime outside the braces, as printed
+177	chapter V	y&=\sen v\,\varphi(v)+\cos v\,\varphi'(v)+\sen v\,[	y&=\sen v\,\psi(v)+\cos v\,\varphi'(v)+\sen v\,[	as printed
+186	chapter VI	debbono aver luogo le equazioni caratteristiche:	debbono aver luogo le equazioni \emph{caratteristiche}:	as printed
+187	chapter VI	\[\alpha\frac{du}{ds}+\beta\frac{dv}{ds}=0,\]	\[\alpha\frac{du}{ds}+\beta\frac{dv}{ds}=0, \tag{a}\]	as printed
+187	chapter VI	Da questa identità \((a)\)	\par Da questa identità \((a)\)	new paragraph in the print
+187	chapter VI	segue che, fatta astrazione dalle linee coordinate \(u,v\), per qualunque altra linea l'una delle due equazioni (9): \(\alpha=0\), \(\beta=0\) trae seco	segue che, \emph{fatta astrazione dalle linee coordinate \(u,v\),} per qualunque altra linea l'una delle due equazioni (9): \[\alpha=0, \qquad \beta=0\] trae seco	as printed
+188	chapter VI	ione delle geodetiche risulta: ¶ \emph{Sopra ogni superficie es	joined	one paragraph in the print
+189	chapter VI	2\,ds\,d\sqrt E\cos\theta &	2\,ds\,d\sqrt E\cos\theta) &	as printed
+189	chapter VI	+\frac FE\left(\frac{\partial E}{\partial u}du+\frac{\partial E}{\partial v}dv\right)dv -2	+\frac FE\,dv\left(\frac{\partial E}{\partial u}du+\frac{\partial E}{\partial v}dv\right) -2	as printed
+181	chapter VI	\Delta_2u=-\frac1{\sqrt{EG}}\frac{\partial}{\partial u}\sqrt{\frac GE}	\Delta_2u=\frac1{\sqrt{EG}}\frac{\partial}{\partial u}\sqrt{\frac GE}	as printed
+182	chapter VI	\sqrt{EG-F^2}\,\Delta_1\varphi	\sqrt{EG-F^2\,\Delta_1\varphi} (2 places)	as printed
+185	chapter VI	+\frac1{\rho_v}\frac1{\sqrt{EG}}\frac{\partial\sqrt E}{\partial v},	+\frac1{\rho_v}\frac1{\sqrt{EG}}\frac{\partial\sqrt G}{\partial v},	as printed
+190	chapter VI	\arcMM'=ds_u	\text{arc}\,\overline{MM'}=ds_u	as printed
+192	chapter VI	\[\int_{u_0}^{u_1}du=u_1-u_0,\]	\[\int_u^{u_1}du=u_1-u_0,\]	as printed
+192	chapter VI	Per ciò le traiettorie ortogonali di un sistema \(\infty^1\) di linee geodetiche \Folio{193}diconsi	\Folio{193}Per ciò le traiettorie ortogonali di un sistema \(\infty^1\) di linee geodetiche diconsi	page mark
+194	chapter VI	\Delta_1\theta=1.\]\Folio{194}Abbiamo così l'importante	¶ Abbiamo così l'importante risultato: \em	new paragraph in the print
+197	chapter VI	[\int_{u_0}^{u_1}du=u_1-u_0;\] ¶ per un'altra linea \[v=\varphi	joined	one paragraph in the print
+197	chapter VI	e supera evidentemente \[\int_{u_0}^{u_1}du=u_1-u_0.\]	e supera evidentemente \(\displaystyle\int_{u_0}^{u_1}du=u_1-u_0\).	in the line, as printed
+197	chapter VI	dalla curva base \(C\), e a parametro \(v\) quella dalla curva base \(C'\)	dalla curva \emph{base} \(C\), e a parametro \(v\) quella dalla curva \emph{base} \(C'\)	as printed
+200	chapter VI	Di qui si vede che le direzioni delle linee	\par Di qui si vede che le direzioni delle linee	new paragraph in the print
+200	chapter VI	seguono \Folio{201}in particolare per le torsioni geodetiche \(\frac{1}{T_u},\frac{1}{T_v}\) delle linee coordinate le formole:	seguono in particolare per le torsioni geodetiche \(\frac{1}{T_u},\frac{1}{T_v}\) delle linee coordinate le formole: \Folio{201}	page mark
+201	chapter VI	sul piano normale ad \(L\) in un punto \(P\)	sul piano normale ad \(L\) in punto \(P\)	as printed
+204	chapter VI	una linea \(\theta=\) costante uscente	una linea \(\theta=\text{costante}\) uscente	formula
+204	chapter VI	un integrale primo, con una costante	un integrale primo con una costante	as printed
+205	chapter VI	\[ds^2=\{\alpha(u)+\beta(v)\}\,(du^2+dv^2), \tag{22}\]	\[E\,du^2+2F\,dv\,dv+G\,dv^2\]	as printed
+205	chapter VI	considerate per la prima volta in tutta la generalità	considerata per la prima volta in tutta la generalità	as printed
+205	chapter VI	riducibile alla forma (22), essendo	riducibile alla forma: \[ds^2=\{\alpha(u)+\beta(v)\}(du^2+dv^2),\] essendo	as printed
+205	chapter VI	una funzione della sola \(v\). \Folio{206}Per questa	una funzione della sola \Folio{206}\(v\). Per questa	page mark
+207	chapter VI	con un cambiamento di parametri, si riduce	con un cangiamento di parametri, si riduce	as printed
+207	chapter VI	ottenuti da varî geometri, in particolare dei criterî per	ottenuti da varii geometri, in particolare dei criterii per	as printed
+211	chapter VI	(Cf. la nota pag. 185).}	\par (Cf. la nota pag. 185).}	new paragraph in the print
+212	chapter VI	ambda(du^2+dv^2).\]\Folio{212}Ora si ha \[\frac1{\rho_u	¶ Ora si ha \[\frac1{\rho_u}	new paragraph in the print
+213	chapter VII	Criteri per riconoscere se due superficie date	Criterii per riconoscere se due superficie date	as printed
+214	chapter VII	\ ds'^2	\\ ds'^2	two lines, as printed
+215	chapter VII	non cambia per qualsiasi flessione	non cangia per qualsiasi flessione	as printed
+210	chapter VI	\int_0^{\widehat A}(dv+d\theta)	\int_0^{A}(dv+d\theta)	as printed
+218	chapter VII	dovrà essere uguale al corrispondente parametro	dovrà essere eguale al corrispondente parametro	as printed
+218	chapter VII	le linee \Folio{219}\(K=\) costante (di egual curvatura), insieme colle traiettorie ortogonali	le linee \(K=\text{costante}\) (di egual curvatura), insieme colle traiettorie \Folio{219}ortogonali	page mark
+221	chapter VII	sfera di raggio \(R\); dunque: ¶ \emph{Tutte le superficie a cu	joined	one paragraph in the print
+222	chapter VII	degli archi \(AB\), A'B'	degli archi \(AB\), \(A'B'\)	formula
+223	chapter VII	(Vedi Cap. XIII, §. 182)	(Vedi Cap. XII, §. 182)	as printed
+224	chapter VII	una linea a \emph{curvatura geodetica costante}	una linea \emph{a curvatura geodetica costante}	as printed
+224	chapter VII	più circonstanziato	più circostanziato	as printed
+224	chapter VII	du^2+e^{\frac{2u}{R}}\,dv^2.\] Questa terza forma la dir	¶ Questa terza forma la diremo	new paragraph in the print
+226	chapter VII	text{e}\qquad r=R\cos\alpha.\] Quando \(r=0\), è \(\dfra	¶ Quando \(r=0\), è	new paragraph in the print
+227	chapter VII	Rk'\int_0^\tau	Rk^2\int_0^\tau	as printed
+228	chapter VII	\cosh\frac{u}{R}=\frac{\dn(\tau,k)}{k},	\cosh\frac{u}{R}=\frac{\dn(\tau,k)}{k'},	as printed
+226	chapter VII	incontrano in \(u=0\) l'asse di rotazione sotto l'angolo \(\alpha\); questo punto è un punto conico \Folio{227}della superficie	incontrano in \(u=0\) \Folio{227}l'asse di rotazione sotto l'angolo \(\alpha\); questo punto è un punto conico della superficie	page mark
+227	chapter VII	corrisponde a \(\senh\dfrac{u}{R}=\dfrac{R}{\lambda}\), \Folio{228}e il raggio	corrisponde \Folio{228}a \(\senh\dfrac{u}{R}=\dfrac{R}{\lambda}\), e il raggio	page mark
+228	chapter VII	nella figura 3.\textsuperscript{a};	nella figura 3.\textsuperscript{a});	as printed
+226	chapter VII	figure 1	\Fig{1}	to be drawn after the print
+227	chapter VII	figure 2	\Fig{2}	to be drawn after the print
+228	chapter VII	figure 3	\Fig{3}	to be drawn after the print
+210	chapter VI	\quad Sistemi doppi ortogonali di linee	\quad Sistemi doppî ortogonali di linee	as printed
+229	chapter VII	una porzione di \(S\) attorno a \(P\) per ricoprire	una porzione di \(S\) intorno a \(P\) per ricoprire	as printed
+229	chapter VII	che si applica effettivamente sopra una falda	che si applicherà effettivamente sopra una falda	as printed
+230	chapter VII	applicabilità in sè stesso.	applicabilità in sè stesse.	as printed
+234	chapter VII	figures 4, 5, 6	\Fig{4}, \Fig{5}, \Fig{6}	to be drawn after the print
+235	chapter VII	tagliare dalla pseudosfera la zona	tagliare dalla pseudofera la zona	as printed
+235	chapter VII	I vari punti della curva generatrice	I varii punti della curva generatrice	as printed
+235	chapter VII	e con \Folio{236}\(m\) il rapporto	e con \(m\) \Folio{236}il rapporto	page mark
+237	chapter VII	atura \[r=m\cosh\frac{z}{m}.\] La curva meridiana è adun	¶ La curva meridiana è adunque una catenar	new paragraph in the print
+237	chapter VII	irettrice l'asse di rotazione. La superficie di rotazion	¶ La superficie di rotazione corrispondent	new paragraph in the print
+237	chapter VII	\sqrt{r^2-m^2\cot^2\alpha}}.\] L'equazione del meridiano	¶ L'equazione del meridiano della superfic	new paragraph in the print
+237	chapter VII	^2\alpha}-\frac{z^2}{m^2}=1.\] La superficie di rotazion	¶ La superficie di rotazione è quindi un i	new paragraph in the print
+239	chapter VII	rapporto a \(rt-s^2\), \(r,s,t\).}	rapporto a \[rt-s^2, \qquad r,s,t.\]}	as printed
+240	chapter VII	oluzione, la forma quadratica} ¶ \[\begin{aligned} &E\,du^2+2F\	joined	one paragraph in the print
+240	chapter VII	^2\right\}dv^2 \end{aligned}\] ¶ \emph{avrà la curvatura nulla.	joined	one paragraph in the print
+	chapter I	=\) costante	=\text{costante}\) (1 places)	formula
+	chapter VII	=\) costante	=\text{costante}\) (2 places)	formula
+	chapter VIII	=\) costante	=\text{costante}\) (1 places)	formula
+	chapter IX	=\) costante	=\text{costante}\) (9 places)	formula
+	chapter X	=\) costante	=\text{costante}\) (4 places)	formula
+	chapter XI	=\) costante	=\text{costante}\) (4 places)	formula
+	chapter XIII	=\) costante	=\text{costante}\) (3 places)	formula
+	chapter XIV	=\) costante	=\text{costante}\) (17 places)	formula
+241	chapter VII	Indeformabilità delle superficie con una linea rigida	Indeformabilità della superficie con una linea rigida	as printed
+241	chapter VII	Nell'ipotesi affermativa, sia \(S_1\) una delle forme	\Folio{242}Nell'ipotesi affermativa, sia \(S_1\) una delle forme	page mark
+242	chapter VII	che \(\Gamma\) avrà la medesima \Folio{242}curvatura geodetica	che \(\Gamma\) ha la medesima curvatura geodetica	as printed
+243	chapter VII	_1=D', \quad \text{per }v=0.\] L'eguaglianza \[DD''-D'^2	¶ L'eguaglianza \[DD''-D'^2	new paragraph in the print
+243	chapter VII	(Cf. \textsc{Darboux}, t. III, pag. 252).}	\par (Cf. \textsc{Darboux}, t. III, pag. 252).}	new paragraph in the print
+244	chapter VII	ato rende naturale la domanda: \emph{È possibile deforma	¶ \emph{È possibile deformare una superfic	new paragraph in the print
+244	chapter VII	tale che la curva \(\Gamma\) sia la \(v=0\)	tale che la curva \(\Gamma\) sia la la \(v=0\)	as printed
+244	chapter VII	per maggior chiarezza che il parametro \(u\) sia l'arco di \(\Gamma\) contato da un suo punto fisso, talchè	per maggior chiarezza \emph{che il parametro \(u\) sia l'arco di \(\Gamma\) contato da un suo punto fisso,} talchè	as printed
+245	chapter VII	\left(\frac1{\rho_v}\right)_{v=0}-\frac1{\sqrt G}, \tag{14}	\left(\frac1{\rho_v}\right)_{v=0}\frac1{\sqrt G}, \tag{14}	as printed
+245	chapter VII	ma cambia di forma negli stati intermedi.	ma cangia di forma negli stati intermedii.	as printed
+245	chapter VII	nd{aligned} \right. \tag{16}\] Converrà anche notare i v	¶ Converrà anche notare i valori di	new paragraph in the print
+245	chapter VII	\right.\Sic{p245} \tag{11*}\] Ne risulta che per queste	¶ Ne risulta che per queste tre soluzioni	new paragraph in the print
+246	chapter VII	l^2z}{\partial u\partial v},\] L'equazione a derivate pa	¶ L'equazione a derivate parziali (10), cu	new paragraph in the print
+246	chapter VII	la espressione \[\frac{\partial^2x}{\partial u^2}-\Cb{11}{1}\frac{\partial x}{\partial u}-\Cb{11}{2}\frac{\partial x}{\partial v},\] colle due analoghe	la espressione \(\frac{\partial^2x}{\partial u^2}-\Cb{11}{1}\frac{\partial x}{\partial u}-\Cb{11}{2}\frac{\partial x}{\partial v}\), colle due analoghe	in the line, as printed
+246	chapter VII	\[(\alpha)\qquad \xi\cos\sigma-\lambda\sen\sigma\neq0;\]	\[\xi\cos\sigma-\lambda\sen\sigma\neq0; \tag{\text{$\alpha$}}\]	as printed
+246	chapter VII	(\beta), (\gamma) inside the formulas	numbers of the formulas	as printed
+246	chapter VII	per \(v=0\), troviamo \[\Delta_1x_1	per \(v=0\), troviamo. \[\Delta_1x_1	as printed
+248	chapter VII	\frac1{T_g}-\frac{d\sigma}{du}=-\frac{D'_1}{\sqrt G}	\frac1{T_v}-\frac{d\sigma}{du}=-\frac{D'_1}{\sqrt G}	as printed
+248	chapter VII	\sqrt G}-\frac{d\sigma}{du}.\] Ora, derivando rispetto a	¶ Ora, derivando rispetto ad \(u\) la rela	new paragraph in the print
+248	chapter VII	igned} \tag{\text{$\gamma$}}\] D'altronde facendo \(v=0\	¶ D'altronde facendo \(v=0\) nella formola	new paragraph in the print
+248	chapter VII	arbitrariamente prestabilita \(\Gamma\), \Folio{249}purchè	arbitrariamente prestabilita \Folio{249}\(\Gamma\), purchè	page mark
+250	chapter VII	rac{d\sigma}{du}.\]\Folio{250}Deformando, secondo il te	¶ Deformando, secondo il teorema generale	new paragraph in the print
+250	chapter VII	del cap. \(V\), §. 73	del cap. V, §. 73	chapter number
+252	chapter VIII	Linee di stringimento e teoremi relativi di Bonnet	Linea di stringimento e teoremi relativi di Bonnet	as printed
+244	chapter VII	\zeta&=\cos\sigma\,Z-\sen\sigma\,\frac1{\sqrt G}\frac{\partial z}{\partial v}	\zeta&=\cos\sigma\,Z-\sen\sigma\,\frac1{\sqrt G}\frac{\partial v}{\partial v}	as printed
+246	chapter VII	di quella soluzione \(x_1(u,v)\) della	di quella soluzione \(x_1(u_1\,v)\) della	as printed
+257	chapter VIII	proprietà: 1.\textsuperscript{o} di essere linea geodetica, 2.\textsuperscript{o} di essere la linea di stringimento, 3.\textsuperscript{o} di tagliare	proprietà: 1.\textsuperscript{a} di essere linea geodetica, 2.\textsuperscript{a} di essere la linea di stringimento, 3.\textsuperscript{a} di tagliare	as printed
+258	chapter VIII	\end{vmatrix}. \end{aligned}\] L'equazione differenziale	¶ L'equazione differenziale delle assintot	new paragraph in the print
+259	chapter VIII	A seconda che la rotazione	\Folio{260}A seconda che la rotazione	page mark
+260	chapter VIII	lungo \Folio{260}di questa	lungo di questa	page mark
+261	chapter VIII	\emph{sei funzioni} incognite	\emph{sei} funzioni incognite	as printed
+261	chapter VIII	le cinque equazioni fondamentali	le \emph{cinque} equazioni fondamentali	as printed
+264	chapter VIII	per flessione. (Cf. §. 117).} ¶ \[\begin{aligned} &\left\{\fra	joined	one paragraph in the print
+264	chapter VIII	\quad (o=\pi)	\quad (\text{o}=\pi)	the word o
+	chapter IV	(a) … inside formulas; 回归边	number of the formula (1); 回归棱 (0)	one form
+	chapter VIII	(a) … inside formulas; 回归边	number of the formula (2); 回归棱 (0)	one form
+254	chapter VIII	+(M^2u^2+2Nu+1)\,dv^2. \tag{3}\]	+(M^2u^2+2Nu+1)\,dv^2.\]	as printed
+259	chapter VIII	\tang\Omega=\frac{u-\alpha}{\beta}, \tag{9}\]	\tang\Omega=\frac{u-\alpha}{\beta},\]	as printed
+268	chapter VIII	+\cos^2\theta\,\sigma'^2=M^2-N^2	+\cos^2\theta\cdot\theta'^2=M^2-N^2	as printed
+274	chapter IX	cioè le linee \(v=\text{costante}\) sono geodetiche	cioè le line \(v=\text{costante}\) sono geodetiche	as printed
+274	chapter IX	cioè una superficie canale (§. 13)	cioè una superficie \emph{canale} (§. 13)	as printed
+274	chapter IX	si riduce evidentemente all'asse della superficie canale	si riduce evidentemente all'\emph{asse} della superficie canale	as printed
+271	chapter IX	(Teorema di Weingarten) ---	\emph{(Teorema di Weingarten)} ---	as printed
+	chapter IX	topics of the chapter	\Argo{…}	one form
+	chapter X	topics of the chapter	\Argo{…}	one form
+	chapter XIV	topics of the chapter	\Argo{…}	one form
+271	chapter IX	2(r_2-r_1)=\sen[2(r_1+r_2)]	… 2(r_2+r_1)	as printed
+274	chapter IX	r_2=costante	r_1=costante	as printed
+278	chapter IX	\(d\xi,d\eta,d\zeta\)	\(\delta\xi,\delta\eta,\delta\zeta\)	as printed
+278	chapter IX	{aligned} \right.\]\Folio{278}Ora \(\delta\xi,\delta\et	¶ Ora \(\delta\xi,\delta\eta,\delta\zeta\)	new paragraph in the print
+278	chapter IX	dalla differenza \(r_1-r_2\), dei raggi	dalla differenza \(r_1-r_2\) dei raggi	as printed
+278	chapter IX	si dirà il \emph{piano medio}	si dirà \emph{il piano medio}	as printed
+280	chapter IX	La loro determinazione dipende	\par La loro determinazione dipende	new paragraph in the print
+280	chapter IX	Per esse la (13) diviene	\par Per esse la (13) diviene	new paragraph in the print
+280	chapter IX	primitiva.} È questa	primitiva.}\par È questa	new paragraph in the print
+280	chapter IX	quelle i cui raggi principali di curvatura \(r_1,r_2\) sono legati \Folio{281}fra loro da una relazione	quelle \emph{i cui raggi principali di curvatura \(r_1,r_2\) sono legati \Folio{281}fra loro da una relazione}	as printed
+281	chapter IX	come una \emph{superficie} W.	come \emph{una superficie} \(W\).	as printed
+287	chapter IX	curve evolventi (C) delle	curve evolventi \((C)\) delle	formula
+287	chapter IX	al tratto MP. La	al tratto \(MP\). La	formula
+287	chapter IX	dell'evoluta di \Folio{288}\(\Sigma\) si dirà	dell'evoluta di \(\Sigma\) \Folio{288}si dirà	page mark
+288	chapter IX	\(v=\)cost\textsuperscript{e}	\(v=\text{cost}^{\mathrm{te}}\)	as printed
+290	chapter IX	C*), D*) as formulas; §. 136. *.	C*), D*); §. 136*.	as printed
+288	chapter IX	B) \Folio{289}\emph{Escluse	\Folio{289}B) \emph{Escluse	page mark
+291	chapter IX	beta\theta'(\beta). \tag{24}\] D*) \emph{Se l'elemento l	¶ D*) \emph{Se l'elemento lineare (23)	new paragraph in the print
+293	chapter IX	(giacchè \(ds_1\) si cambia in	(giacchè \(ds_1\) si cangia in	as printed
+294	chapter IX	+C}{R}\right). \end{aligned}\] Il valore di \(C\) nelle	¶ Il valore di \(C\) nelle ultime due form	new paragraph in the print
+297	chapter X	\Argo{Congruenza rettilinea. ---	\Argo{Congruenze rettilinee. ---	as printed
+297	chapter X	Congruenza isotropa di Ribaucour.	Congruenze isotrope di Ribaucour.	as printed
+297	chapter X	(Crelle's Journal 57)	(Crelle's Journal 57\textsuperscript{o})	as printed
+297	chapter X	il punto (o \Folio{298}uno dei punti)	il punto \Folio{298}(o uno dei punti)	page mark
+298	chapter X	l'ascissa del punto \(P\) sul raggio	l'\emph{ascissa} del punto \(P\) sul raggio	as printed
+298	chapter X	le \emph{due forme fondamentali}	le due \emph{forme fondamentali}	as printed
+299	chapter X	in fine con \(\gamma\) il valore	in fine con \(r\) il valore	as printed
+299	chapter X	end{aligned} \right. \tag{6}\] Ora si ha \[dp=\sum \cos	¶ Ora si ha \[dp=\sum	new paragraph in the print
+290	chapter IX	ds'^2=\frac{du^2}{\alpha^2}+\frac{dv^2}{\theta'^2(\alpha)}	ds'^3 … dv_2	as printed
+293	chapter IX	ds_1^2	ds_2^2	as printed
+301	chapter X	\[\cos a_2=-\frac1{\sqrt E}\frac{\partial X}{\partial u},\quad \cos b_2=-\frac1{\sqrt E}\frac{\partial Y}{\partial u},\quad \cos c_2=-\frac1{\sqrt E}\frac{\partial Z}{\partial u},\]	\[\cos a_2=\frac1{\sqrt E}\frac{\partial X}{\partial u},\quad \cos b_2=\frac1{\sqrt E}\frac{\partial Y}{\partial u},\quad \cos c_2=\frac1{\sqrt E}\frac{\partial Z}{\partial u},\]	as printed
+302	chapter X	in un sul punto	in un sol punto	as printed
+303	chapter X	l'\Folio{304}elemento lineare	\Folio{304}l'elemento lineare	page mark
+304	chapter X	Le due superficie \(S_1,S_2\), che si formano	Le due superficie \(S_1,S_2\) che si formano	as printed
+304	chapter X	che soddisfanno a questa equazione	che soddisfano a questa equazione	as printed
+306	chapter X	infinitesimi d'ordine superiore cioè	infinitesimi d'ordine superiore, cioè	as printed
+306	chapter X	Essi sono reali od immaginari, secondo	Essi sono reali od immaginarii, secondo	as printed
+307	chapter X	le due \emph{superficie limiti} luogo dei punti limiti, e in fine le due \emph{superficie focali} luogo \Folio{308}dei fuochi	le due \Folio{308}\emph{superficie limiti} luogo dei punti limiti, e in fine le due \emph{superficie focali} luogo dei fuochi	page mark
+308	chapter X	\qquad \frac{D'^2}{E'G'}=-K,\] Poniamo \[X_1=\frac1{\sqr	¶ Poniamo \[X_1=	new paragraph in the print
+309	chapter X	\frac{\partial X_1}{\partial v}=\frac1{\sqrt{E'}}\frac{\partial\sqrt{G'}}{\partial u}X_2	\frac{\partial X_1}{\partial u}=\frac1{\sqrt{E'}}\frac{\partial\sqrt{G'}}{\partial u}X_2	as printed
+310	chapter X	gli angoli \(\alpha,\beta\) che il raggio	gli angoli \(\alpha,\beta\), che il raggio	as printed
+312	chapter X	del primo problema, che ha sempre	del primo problema che ha sempre	as printed
+312	chapter X	ds^2	ds'^2	as printed
+224	chapter VII	names of the types in roman; ornament under the chapter title	names in italics; no ornament	as printed; one form
+313	chapter X	del cap. \(V\) (pag. 152)	del cap. V (pag. 152)	as printed
+313	chapter X	le condizioni d'integrabilità \Folio{314}per le (22)	le condizioni d'integrabilità per le (22)	page mark
+313	chapter X	Viceversa, se \(r,\varphi\) sono due tali funzioni	\Folio{314}Viceversa, se \(r,\varphi\) sono due tali funzioni	page mark
+316	chapter X	ds^2	ds'^2	as printed
+320	chapter X	rac EG}\Cb{12}{1}\sen\Omega.\] Similmente \[\sum X_2\fra	¶ Similmente \[\sum X_2	new paragraph in the print
+321	chapter X	nd{aligned} \right. \tag{32}\] Indichiamo con \(S_1,S_2\	¶ Indichiamo con \(S_1,S_2\) le due superf	new paragraph in the print
+322	chapter X	\,X_1-\sen\frac\Omega2\,X_2.\] Calcolando \[\begin{array	¶ Calcolando \[\begin{array}	new paragraph in the print
+322	chapter X	the note on (34) stood in the text	note (1) of page 322, with its mark at the end of (34)	as printed
+323	chapter X	Dal §. 130 sappiamo che esistono	Dal §. 130, sappiamo che esistono	as printed
+324	chapter X	\frac{\partial^2\log\sqrt{EG}}{\partial u\partial v}-\frac{\varphi}{r}\sqrt{EG}=-\cos\Omega\sqrt{EG}.	\frac{\partial^2\log\sqrt{EG}}{\partial u\partial v}=\frac{\varphi}{r}\sqrt{EG}=\cos\Omega\sqrt{EG}.	as printed
+324	chapter X	ds^2, no letters (a), (b) in the note; brackets around the squared symbols	ds'^2, (a), (b); no brackets	as printed
+324	chapter X	è ridotto alla forma suddetta, ove la precedente sia soddisfatta	è ridotto alla forma (a), ove la (b) sia soddisfatta	as printed
+324	chapter X	Dunque: \emph{L'elemento lineare sferico, riferito	\par Dunque: \emph{L'elemento lineare sferico, riferito	new paragraph in the print
+324	chapter X	È chiaro inversamente, pel §. 145	\par È chiaro inversamente, pel §. 145	new paragraph in the print
+324	chapter X	In particolare, se la congruenza pseudosferica	\par In particolare, se la congruenza pseudosferica	new paragraph in the print
+317	chapter X	\frac{\partial x}{\partial u}&=\left[\frac{\partial\rho}{\partial u}+2\Cb{12}{2}\rho\right]X-\rho\frac{\partial X}{\partial u}	\frac{\partial x}{\partial v}&=\left[\frac{\partial\rho}{\partial u}+2\Cb{12}{2}\rho\right]X-\rho\frac{\partial X}{\partial u}	as printed
+322	chapter X	D''_1=-\sum\dfrac{\partial\xi_1}{\partial v}\dfrac{\partial x_1}{\partial v}	D''_1=-\sum\dfrac{\partial\xi_1}{\partial v}\dfrac{\partial x_2}{\partial v}	as printed
+316	chapter X	à leurs développables} (Annales	à leurs dévéloppables} (Annales	as printed
+316	chapter X	3.\textsuperscript{a} série	3.\textsuperscript{e} série	as printed
+325	chapter X	}{1}=0, \qquad \Cb{12}{2}=0.\] Ora queste esprimono (§.	¶ Ora queste esprimono (§. 76)	new paragraph in the print
+325	chapter X	}+\rho\cos\Omega=0. \tag{36}\] Ad ogni soluzione \(\rho\	¶ Ad ogni soluzione \(\rho\) di questa equ	new paragraph in the print
+325	chapter X	E=G=1, \qquad F=\cos\Omega,	E=G=1, \qquad\text{indi } F=\cos\Omega,	as printed
+325	chapter X	\Fn{Cf. Guichard l. c.}	\Fn{(Cf. Guichard l. c.).}	as printed
+324	chapter X	fra i raggi principali di curvature	fra i raggi principali di curvatura	as printed
+324	chapter X	A questi ultimi risultati si arriverebbe	\par A questi ultimi risultati si arriverebbe	new paragraph in the print
+324	chapter X	Notevole ancora è il caso	\par Notevole ancora è il caso	new paragraph in the print
+327	chapter XI	Lo spazio \(S_n\), definito dal suo	Lo spazio \(S_n\) definito dal suo	as printed
+327	chapter XI	Sistemi \(n^2\) ortogonali negli spazî	Sistemi \(n^{\text{pli}}\) ortogonali negli spazî	as printed
+328	chapter XI	la varietà si dirà una varietà \(V_m\) a	la varietà si dirà una \emph{varietà} \(V_m\) a	as printed
+328	chapter XI	precisamente di caratteristica \(m\), cioè	precisamente di \emph{caratteristica} \(m\), cioè	as printed
+328	chapter XI	lo \emph{spazio ambiente} stesso	lo spazio \emph{ambiente} stesso	as printed
+328	chapter XI	\emph{definita e positiva}	\emph{definita} e \emph{positiva}	as printed
+329	chapter XI	Definiremo come \emph{distanza} \(ds\)	Definiremo come distanza \(ds\)	as printed
+329	chapter XI	l'\emph{elemento lineare} dello spazio	\emph{l'elemento lineare} dello spazio	as printed
+329	chapter XI	essendo minore dell'unità\Fn{	essendo minore dell'unità,\Fn{	as printed
+329	chapter XI	\eta_i=\frac{\delta x_i}{\delta s}	\eta_k=\frac{\delta x_k}{\delta s}	as printed
+331	chapter XI	essendo \(u_1,u_2,\ldots,u_m\) parametri	essendo \(u_1,u_2,\ldots,u_m\) \(m\) parametri	as printed
+333	chapter XI	l'annullarsi di \Folio{334}\(\delta\int_{t_0}^{t_1}ds\) saranno	l'annullarsi di \(\delta\int_{t_0}^{t_1}ds\) \Folio{334}saranno	page mark
+336	chapter XI	\frac{\partial a_{11}}{\partial x_l}=0	\frac{\partial a_{1l}}{\partial x_1}=0	as printed
+	chapter XI	sums with i=1 … n; letters r, s in §. 155; quotation marks	sums with 1…n above, i, k; italics	as printed
+185	chapter VI	(\Omega=\frac{\pi}{2})	\left(\Omega=\frac{\pi}{2}\right)	as printed
+288	chapter IX	supponiamo che \emph{le geodetiche	supponiamo \emph{che le geodetiche	italics as printed
+335	chapter XI	\Cb{\lambda\mu}{\nu}_{a}	\Cq{\lambda\mu}{\nu}_{a}	as printed
+337	chapter XI	\sum_{r,s=2}^{n}	\sum_{r,s}^{2\ldots n}	as printed
+337	chapter XI	\sum_{r,s}a'_{rs}\,dx'_r\,dx'_s	\sum_{i,k}a'_{ik}\,dx'_i\,dx'_k	as printed
+337	chapter XI	\Delta x'_1	\Delta\text{\Sic{p337a}}x'_1	as printed
+337	chapter XI	\sum_{r,s=2}^{n}	\sum_{2,s}^{2\ldots n}\text{\Sic{p337b}}	as printed
+339	chapter XI	\sum_{i}^{1\ldots n}	\sum_{i=1}^{i=n}	as printed
+340	chapter XI	\sum_{\lambda,\mu,\nu}\Cb{\lambda\mu}{\nu}_{a}	\sum_{\lambda,\mu,\nu}^{1\ldots n}\Cq{\lambda\mu}{\nu}_{a}	as printed
+340	chapter XI	+\sum_{\lambda,\mu}a_{\lambda\mu}	+\sum_{\lambda,\mu}^{1\ldots n}a_{\lambda\mu}	as printed
+340	chapter XI	\Cb{\lambda\mu}{\nu}_{a}	\Cq{\lambda\mu}{\nu}_{a}	as printed
+340	chapter XI	\sum_{\lambda,\mu,\nu}\Cb{\lambda\mu}{\nu}_{a} \frac{\partial x_\lambda}{\partial u_1}\frac{\partial x_\mu}{\partial u_2}\frac{\partial x_\nu}{\partial u_2}	\sum_{\lambda,\tau,\nu}\Cq{\lambda\tau}{\nu} \frac{\partial x_\lambda}{\partial u_1}\frac{\partial x_\tau}{\partial u_2}\frac{\partial x_\nu}{\partial u_2}	as printed
+341	chapter XI	\[\begin{aligned} &\frac{\partial}{\partial u_2}\Cq{11}{2}_{b}- \frac{\partial}{\partial u_1}\Cq{12}{2}_{b} \\ &=\sum_{\lambda,\mu,\nu,\tau}\left\{ \frac{\partial}{\partial x_\tau}\Cb{\lambda\mu}{\nu}_{a}- \frac{\partial}{\partial x_\mu}\Cb{\lambda\tau}{\nu}_{a}\right\} \xi_\lambda^{(1)}\xi_\mu^{(1)}\xi_\nu^{(2)}\xi_\tau^{(2)} \\ &\quad +\sum_{\lambda,\mu,\nu}\Cb{\lambda\mu}{\nu}_{a}\xi_\lambda^{(1)}\xi_\nu^{(2)}\frac{\partial^2x_\mu}{\partial u_1\partial u_2} +\sum_{\lambda,\mu,\nu}\Cb{\lambda\mu}{\nu}_{a}\xi_\lambda^{(1)}\xi_\mu^{(1)}\frac{\partial^2x_\nu}{\partial u_2^2} \\ &\quad +\sum_{\lambda,\mu,\nu}\frac{\partial a_{\lambda\mu}}{\partial x_\nu}\xi_\mu^{(2)}\xi_\nu^{(2)}\frac{\partial^2x_\lambda}{\partial u_1^2} +\sum_{\lambda,\mu}a_{\lambda\mu}\frac{\partial^2x_\lambda}{\partial u_1^2}\frac{\partial^2x_\mu}{\partial u_2^2} \\ &\quad -\sum_{\lambda,\mu,\tau}\Cq{\lambda\tau}{\nu}_{a}\xi_\tau^{(2)}\xi_\nu^{(2)}\frac{\partial^2x_\lambda}{\partial u_1^2} -\sum_{\lambda,\tau,\nu}\Cq{\lambda\tau}{\nu}_{a}\xi_\lambda^{(1)}\xi_\tau^{(2)}\frac{\partial^2x_\nu}{\partial u_1\partial u_2} \\ &\quad -\sum_{\lambda,\mu,\nu}\frac{\partial a_{\lambda\mu}}{\partial x_\nu}\xi_\mu^{(2)}\xi_\nu^{(1)}\frac{\partial^2x_\lambda}{\partial u_1\partial u_2} -\sum_{\lambda,\mu}a_{\lambda\mu}\frac{\partial^2x_\lambda}{\partial u_1\partial u_2}\frac{\partial^2x_\mu}{\partial u_1\partial u_2}. \end{aligned} \tag{\(\beta\)}\]	\[\begin{aligned} &\frac{\partial}{\partial u_2}\Cq{11}{2}_{b}- \frac{\partial}{\partial u_1}\Cq{12}{2}_{b}=\sum_{\lambda,\mu,\nu,\tau}\left\{ \frac{\partial}{\partial x_\tau}\Cq{\lambda\tau}{\nu}_{a}\text{\Sic{p341a}}- \frac{\partial}{\partial x_\mu}\Cq{\lambda\tau}{\nu}\right\} \xi_\lambda^{(1)}\xi_\mu^{(1)}\xi_\nu^{(2)}\xi_\tau^{(2)} \\ &\quad +\sum_{\lambda,\mu,\nu}\Cq{\lambda\mu}{\nu}_{a}\xi_\mu^{(1)}\xi_\nu^{(2)}\frac{\partial^2x_\lambda}{\partial u_1\partial u_2} +\sum_{\lambda,\mu,\nu}\Cq{\lambda\mu}{\nu}_{a}\xi_\lambda^{(1)}\xi_\mu^{(1)}\frac{\partial^2x_\nu}{\partial u_2^2} +\sum_{\lambda,\mu,\nu}\frac{\partial a_{\lambda\mu}}{\partial x_\nu}\xi_\mu^{(2)}\xi_\nu^{(2)}\frac{\partial^2x_\lambda}{\partial u_1^2} \\ &\quad +\sum_{\lambda,\mu}a_{\lambda\mu}\frac{\partial^2x_\lambda}{\partial u_1^2}\frac{\partial^2x_\mu}{\partial u_2^2} -\sum_{\lambda,\tau,\nu}\Cq{\lambda\tau}{\nu}_{a}\xi_\tau^{(2)}\xi_\nu^{(2)}\frac{\partial^2x_\lambda}{\partial u_1^2} -\sum_{\lambda,\tau,\nu}\Cq{\lambda\tau}{\nu}_{a}\xi_\lambda^{(1)}\xi_\tau^{(2)}\frac{\partial^2x_\nu}{\partial u_1\partial u_2} \\ &\quad -\sum_{\lambda,\mu,\nu}\frac{\partial a_{\lambda\mu}}{\partial x_\nu}\xi_\mu^{(2)}\xi_\nu^{(1)}\frac{\partial^2x_\lambda}{\partial u_1\partial u_2} -\sum_{\lambda,\mu}a_{\lambda\mu}\frac{\partial^2x_\lambda}{\partial u_1\partial u_2}\frac{\partial^2x_\mu}{\partial u_1\partial u_2}. \end{aligned} \tag{$\beta$}\]	as printed
+341	chapter XI	\[\sum_{\mu}a_{\lambda\mu}\frac{\partial^2x_\mu}{\partial u_h^2} =-\sum_{\mu}a_{\lambda\mu}\sum_{i,k}\Cb{ik}{\mu}_{a}\xi_i^{(h)}\xi_k^{(h)} =-\sum_{i,k}\Cq{ik}{\lambda}_{a}\xi_i^{(h)}\xi_k^{(h)}\]	\[\sum_{\mu}a_{\lambda\mu}\frac{\partial^2x_\mu}{\partial u_2^2} =-\sum_{\mu}a_{\lambda\mu}\sum_{i,k}\Cb{ik}{\mu}_{a}\xi_i^{(2)}\xi_k^{(2)} =-\sum_{i,k}\Cq{ik}{\lambda}_{a}\xi_i^{(2)}\xi_k^{(2)}\]	as printed
+341	chapter XI	\Cq{ik}{\lambda}_{a}	\Cq{ik}{l}_{a}\text{\Sic{p341b}}	as printed
+341	chapter XI	\[\begin{aligned} &\frac{\partial}{\partial u_2}\Cq{11}{2}_{b}- \frac{\partial}{\partial u_1}\Cq{12}{2}_{b} \\ &=\sum_{\lambda,\mu,\nu,\tau}\left\{ \frac{\partial}{\partial x_\tau}\Cb{\lambda\mu}{\nu}_{a}- \frac{\partial}{\partial x_\mu}\Cb{\lambda\tau}{\nu}_{a}\right\} \xi_\lambda^{(1)}\xi_\mu^{(1)}\xi_\nu^{(2)}\xi_\tau^{(2)} \\ &\quad +\sum_{\lambda,\mu,l}\Cq{\lambda\mu}{l}_{a}\xi_\lambda^{(1)}\xi_\mu^{(1)}\frac{\partial^2x_l}{\partial u_2^2} -\sum_{\lambda,\mu,l}\Cq{\mu\nu}{l}_{a}\xi_\mu^{(1)}\xi_\nu^{(2)}\frac{\partial^2x_l}{\partial u_1\partial u_2}. \end{aligned}\]	\[\begin{aligned} &\frac{\partial}{\partial u_2}\Cq{11}{2}_{b}- \frac{\partial}{\partial u_1}\Cq{12}{2}_{b}=\sum_{\lambda,\mu,\nu,\tau}\left\{ \frac{\partial}{\partial x_\tau}\Cq{\lambda\mu}{\nu}_{a}- \frac{\partial}{\partial x_\mu}\Cq{\lambda\tau}{\nu}_{a}\right\} \xi_\lambda^{(1)}\xi_\mu^{(1)}\xi_\nu^{(2)}\xi_\tau^{(2)} \\ &\quad +\sum_{\lambda,\mu,l}\Cq{\lambda\mu}{l}_{a}\xi_\lambda^{(1)}\xi_\mu^{(1)}\frac{\partial^2x_l}{\partial u_2^2} -\sum_{l,\mu,\nu}\Cq{\mu\nu}{l}\xi_\mu^{(1)}\xi_\nu^{(2)}\frac{\partial^2x_l}{\partial u_1\partial u_2}. \end{aligned}\]	as printed
+341	chapter XI	\Cb{\lambda\tau}{l}_{a}	\Cb{\lambda\tau}{l}	as printed
+342	chapter XI	\[\begin{aligned} (12,12)_b^{(0)}&=\sum_{\lambda,\mu,\nu,\tau}\left\{\frac{\partial}{\partial x_\tau}\Cb{\lambda\mu}{\nu}_{a}-\frac{\partial}{\partial x_\mu}\Cb{\lambda\tau}{\nu}_{a} +\sum_l\left(\Cq{\lambda\mu}{l}_{a}\Cb{\lambda\tau}{l}_{a}-\Cq{\mu\nu}{l}_{a}\Cb{\nu\tau}{l}_{a}\right)\right\} \\ &\qquad\times \xi_\lambda^{(1)}\xi_\mu^{(1)}\xi_\nu^{(2)}\xi_\tau^{(2)}. \end{aligned}\]	\[\begin{aligned} (12,12)_b^{(0)}&=\sum_{\lambda,\mu,\nu,\tau}\left\{\frac{\partial}{\partial x_\tau}\Cq{\lambda\mu}{\nu}_{a}-\frac{\partial}{\partial x_\mu}\Cq{\lambda\tau}{\nu}_{a} +\sum_l\left(\Cq{\mu\nu}{l}\Cb{\lambda\tau}{l}-\Cq{\lambda\mu}{l}\Cb{\nu\tau}{l}\right)\right.\text{\Sic{p342a}} \\ &\qquad\times \xi_\lambda^{(1)}\xi_\mu^{(1)}\xi_\nu^{(2)}\xi_\tau^{(2)} \end{aligned}\]	as printed
+342	chapter XI	(\mu\tau,\lambda\nu)	(\nu\lambda,\tau\mu)	as printed
+342	chapter XI	\[(12,12)_b^{(0)}=\sum_{\lambda,\nu;\mu,\tau}'(\lambda\nu, \mu\tau)_a \begin{vmatrix}\xi_\lambda^{(1)}&\xi_\lambda^{(2)}\\\xi_\nu^{(1)}&\xi_\nu^{(2)}\end{vmatrix} \begin{vmatrix}\xi_\mu^{(1)}&\xi_\mu^{(2)}\\\xi_\tau^{(1)}&\xi_\tau^{(2)}\end{vmatrix},\]	\[(12,12)_b^{(0)}=\sideset{}{'}\sum_{\lambda\nu,\mu\tau}(\lambda\nu, \mu\tau)_a \begin{vmatrix}\xi_\lambda^{(1)}&\xi_\lambda^{(2)}\\\xi_\nu^{(1)}&\xi_\nu^{(2)}\end{vmatrix}\cdot \begin{vmatrix}\xi_\mu^{(1)}&\xi_\mu^{(2)}\\\xi_\tau^{(1)}&\xi_\tau^{(2)}\end{vmatrix},\]	as printed
+342	chapter XI	\sum_{\nu,\tau}a_{\nu\tau}	\sum_{\tau,\nu}a_{\nu\tau}	as printed
+342	chapter XI	\[b_{11}b_{22}-b_{12}^{2}=\sum_{\lambda,\nu,\mu,\tau} (a_{\lambda\mu}a_{\nu\tau}-a_{\lambda\tau}a_{\nu\mu}) \xi_\lambda^{(1)}\xi_\mu^{(1)}\xi_\nu^{(2)}\xi_\tau^{(2)}\]	\[b_{11}b_{22}-b_{12}^{2}=\sum_{\lambda\nu,\mu\tau} (a_{\lambda\mu}a_{\nu\tau}-a_{\lambda\tau}a_{\nu\mu}) \xi_\lambda^{(1)}\xi_\mu^{(1)}\xi_\nu^{(2)}\xi_\mu^{(2)}\text{\Sic{p342b}}\]	as printed
+342	chapter XI	\[b_{11}b_{22}-b_{12}^2=\sum_{\lambda,\nu,\mu,\tau}' \begin{vmatrix}a_{\lambda\mu}&a_{\lambda\tau}\\a_{\nu\mu}&a_{\nu\tau}\end{vmatrix} \begin{vmatrix}\xi_\lambda^{(1)}&\xi_\lambda^{(2)}\\\xi_\nu^{(1)}&\xi_\nu^{(2)}\end{vmatrix} \begin{vmatrix}\xi_\mu^{(1)}&\xi_\mu^{(2)}\\\xi_\tau^{(1)}&\xi_\tau^{(2)}\end{vmatrix}.\]	\[b_{11}b_{22}-b_{12}^2=\sideset{}{'}\sum_{\lambda,\nu,\mu,\tau} \begin{vmatrix}a_{\lambda\mu}&a_{\lambda\tau}\\a_{\nu\mu}&a_{\nu\tau}\end{vmatrix}\cdot \begin{vmatrix}\xi_\lambda^{(1)}&\xi_\lambda^{(2)}\\\xi_\nu^{(1)}&\xi_\nu^{(2)}\end{vmatrix}\cdot \begin{vmatrix}\xi_\mu^{(1)}&\xi_\mu^{(2)}\\\xi_\tau^{(1)}&\xi_\tau^{(2)}\end{vmatrix}.\]	as printed
+343	chapter XI	\[K=\frac{\displaystyle\sum_{\lambda,\nu;\mu,\tau}'(\lambda\nu, \mu\tau)_a \begin{vmatrix}\xi_\lambda^{(1)}&\xi_\lambda^{(2)}\\\xi_\nu^{(1)}&\xi_\nu^{(2)}\end{vmatrix} \begin{vmatrix}\xi_\mu^{(1)}&\xi_\mu^{(2)}\\\xi_\tau^{(1)}&\xi_\tau^{(2)}\end{vmatrix}} {\displaystyle\sum_{\lambda,\nu;\mu,\tau}' \begin{vmatrix}a_{\lambda\mu}&a_{\lambda\tau}\\a_{\nu\mu}&a_{\nu\tau}\end{vmatrix} \begin{vmatrix}\xi_\lambda^{(1)}&\xi_\lambda^{(2)}\\\xi_\nu^{(1)}&\xi_\nu^{(2)}\end{vmatrix} \begin{vmatrix}\xi_\mu^{(1)}&\xi_\mu^{(2)}\\\xi_\tau^{(1)}&\xi_\tau^{(2)}\end{vmatrix}}. \tag{C}\]	\[K=\frac{\displaystyle\sideset{}{'}\sum_{\lambda\nu,\mu\tau}(\lambda\nu, \mu\tau)_a \begin{vmatrix}\xi_\lambda^{(1)}&\xi_\lambda^{(2)}\\\xi_\nu^{(1)}&\xi_\nu^{(2)}\end{vmatrix}\cdot \begin{vmatrix}\xi_\mu^{(1)}&\xi_\mu^{(2)}\\\xi_\tau^{(1)}&\xi_\tau^{(2)}\end{vmatrix}} {\displaystyle\sideset{}{'}\sum_{\lambda\mu,\mu\tau}\text{\Sic{p343}} \begin{vmatrix}a_{\lambda\mu}&a_{\lambda\tau}\\a_{\nu\mu}&a_{\nu\tau}\end{vmatrix}\cdot \begin{vmatrix}\xi_\lambda^{(1)}&\xi_\lambda^{(2)}\\\xi_\nu^{(1)}&\xi_\nu^{(2)}\end{vmatrix}\cdot \begin{vmatrix}\xi_\mu^{(1)}&\xi_\mu^{(2)}\\\xi_\tau^{(1)}&\xi_\tau^{(2)}\end{vmatrix}}. \tag{C}\]	as printed
+343	chapter XI	\sum_{r,s}a_{rs}\xi_r\xi_s	\sum_{i,k}a_{ik}\xi_i\xi_k	as printed
+344	chapter XI	\[\left\{ \begin{aligned} (rk,ih)&=0,\\ (rk,kh)&=H_k\left\{\frac{\partial^2H_k}{\partial x_r\partial x_h} -\frac1{H_r}\frac{\partial H_r}{\partial x_h}\frac{\partial H_k}{\partial x_r} -\frac1{H_h}\frac{\partial H_h}{\partial x_r}\frac{\partial H_k}{\partial x_h}\right\},\\ (rk,kr)&=H_rH_k\left[\frac{\partial}{\partial x_r}\left(\frac1{H_r}\frac{\partial H_k}{\partial x_r}\right) +\frac{\partial}{\partial x_k}\left(\frac1{H_k}\frac{\partial H_r}{\partial x_k}\right) +\sum_{i}^{1\ldots n}\frac1{H_i^2}\frac{\partial H_r}{\partial x_i}\frac{\partial H_k}{\partial x_i} -\frac1{H_k^2}\frac{\partial H_r}{\partial x_k}\frac{\partial H_k}{\partial x_k} -\frac1{H_r^2}\frac{\partial H_r}{\partial x_r}\frac{\partial H_k}{\partial x_r}\right]. \end{aligned} \right. \tag{17}\]	\[\left\{ \begin{aligned} (rk,ih)&=0\\ (rk,kh)&=H_k\left\{\frac{\partial^2H_k}{\partial x_r\partial x_h} -\frac1{H_r}\frac{\partial H_r}{\partial x_h}\frac{\partial H_k}{\partial x_r} -\frac1{H_h}\frac{\partial H_h}{\partial x_r}\frac{\partial H_k}{\partial x_h}\right\}\\ (rk,kr)&=H_rH_k\left[\frac{\partial}{\partial x_r}\left(\frac1{H_r}\frac{\partial H_k}{\partial x_r}\right) +\frac{\partial}{\partial x_k}\left(\frac1{H_k}\frac{\partial H_r}{\partial x_k}\right) +\sum_{i=1}^{i=n}\frac1{H_i^2}\frac{\partial H_r}{\partial x_i}\frac{\partial H_k}{\partial x_i}\right.\\ &\qquad\qquad\left.{}-\frac1{H_r^2}\frac{\partial H_r}{\partial x_r}\frac{\partial H_k}{\partial x_r} -\frac1{H_k^2}\frac{\partial H_r}{\partial x_k}\frac{\partial H_k}{\partial x_k}\right]. \end{aligned} \right. \tag{17}\]	as printed
+345	chapter XI	X_1+X_2+	X_1+X_1\text{\Sic{p345a}}+	as printed
+345	chapter XI	a\sum x_i^2+2\sum b_ix_i	a\sum_i x_i^2+2\sum_c\text{\Sic{p345b}} b_ix_i	as printed
+329	chapter XI	x_i=x_i(t)\quad(i=1,2,\ldots,n	x_i=x_i(t)\quad(i=1,2,\ldots,u\text{\Sic{p329}}	as printed
+331	chapter XI	\lambda_1^2+\lambda_2^2+\cdots+\lambda_m^2	\lambda_1^2+\lambda_2^2+\cdots+\lambda_n^2\text{\Sic{p331}}	as printed
+334	chapter XI	\frac{d^2x_i}{dt^2} +\sum_{\lambda,\mu}\Cq{\lambda\mu}{l}_{a}\frac{dx_\lambda}{dt}\frac{dx_\mu}{dt}=0, \qquad l=(1,2,\ldots,n); \tag{B}	\frac{d^2x_i}{di^2} +\sum_{\lambda,\mu}\Cq{\lambda\mu}{l}_{a}\frac{dx_\lambda}{dt}\frac{dx_\mu}{dt}=0, \qquad l=(1,2,\ldots,n); \tag{B}	as printed
+334	chapter XI	\frac{d^2x_i}{di^2}	\frac{d^2x_i}{di^2}\text{\Sic{p334a}}	as printed
+334	chapter XI	\(\sum_{i,k}a_{ik}\,dx_i\,dx_k\)	\sum_{i,l}	as printed
+342	chapter XI	\[\begin{vmatrix}a_{\lambda\mu}&a_{\lambda\tau}\\a_{\nu\mu}&a_{\nu\tau}\end{vmatrix}\]	\(\begin{vmatrix}a_{\lambda\mu}&a_{\lambda\tau}\\a_{\nu\mu}&a_{\nu\tau}\end{vmatrix}\)	in the running line, as printed
+345	chapter XI	\[\frac{dX_i}{dx_i}=X'_i, \qquad \frac{d^2X_i}{dx_i^2}=X''_i,\]	\(\dfrac{dX_i}{dx_i}=X'_i\), \(\dfrac{d^2X_i}{dx_i^2}=X''_i\),	in the running line, as printed
+347	chapter XI	\[\frac{\partial x_i}{\partial x'_r}=\xi_i^{(r)},\]	\(\dfrac{\partial x_i}{\partial x'_r}=\xi_i^{(r)}\)	in the running line, as printed
+337	chapter XI	necessario che \Folio{338}sia \(\Delta_1U\)	necessario che sia \Folio{338}\(\Delta_1U\)	page mark
+338	chapter XI	si ha subito \Folio{339}la soluzione	si ha subito la soluzione	page mark
+338	chapter XI	\subsection*{§. 157.	\Folio{339} \subsection*{§. 157.	page mark
+339	chapter XI	e quindi \Folio{340}anche \(u_1,u_2\)	e quindi anche \Folio{340}\(u_1,u_2\)	page mark
+339	chapter XI	determinano un fascio di direzioni	determinano un \emph{fascio} di direzioni	italics as printed
+339	chapter XI	che ne dà il \(ds^2\), calcolato	che ne dà il il \(ds^2\), calcolato	as printed
+340	chapter XI	(12,12)_b\)	(12,12)_b^{(0)}\)	as printed
+341	chapter XI	\(\frac{\partial x_\nu}{\partial u_2}\)	\(\frac{\partial x_\tau}{\partial u_2}\)	as printed
+342	chapter XI	lambda<\nu, \qquad \mu<\tau.\] D'altra parte si ha: \[b_	¶ D'altra parte si ha:	new paragraph in the print
+343	chapter XI	\emph{a curvatura di Riemann costante} \(K_0\), quando	\emph{a curvatura di Riemann costante} \(K_0\) quando	as printed
+343	chapter XI	\sum a_{rs}\xi_r\xi_s	\sum_{r,s}a_{rs}\xi_r\xi_s	as printed
+344	chapter XI	a curvatura costante \(K_0\), che fu data	a curvatura costante \(K_0\) che fu data	as printed
+346	chapter XI	geometria independente	geometria indipendente	as printed
+346	chapter XI	parametri arbitrari, in guisa	parametri arbitrarii, in guisa	as printed
+348	chapter XI	dall'origine \((0)\)	dall'origine \((o)\)	as printed
+348	chapter XI	sono i \emph{coseni di direzione} della	sono \emph{i coseni di direzione} della	italics as printed
+347	chapter XI	al Cap. II, §. 36	al Cap. II. §. 36	as printed
+347	chapter XI	\(\frac{\partial x_i}{\partial x'_r}\)	\(\frac{\partial x_i}{\partial x'_i}\)\Sic{p347}	as printed
+349	chapter XI	\frac{\partial A_{\lambda\mu}}{\partial x_i}	\frac{\partial A_{\lambda\mu}}{\partial x_l}	as printed
+349	chapter XI	\[\sum_{\tau}a_{s\tau}A_{\lambda\tau}=\varepsilon_{s\lambda} \quad\left(\varepsilon_{s\lambda}=0\quad\text{per }s\ne\lambda, \quad \varepsilon_{ss}=1\right),\]	\[\sum_{i}a_{si}A_{\lambda i}=\varepsilon_{s\lambda}\quad\left(\begin{aligned}\varepsilon_{s\lambda}&=0\quad \text{per }s\ne\lambda\\ \varepsilon_{ss}&=1\end{aligned}\right),\]	as printed
+349	chapter XI	\[\sum_{\tau}a_{s\tau}\frac{\partial A_{\lambda\tau}}{\partial x_i} =-\sum_{\tau}A_{\lambda\tau}\Cq{s l}{i} -\sum_{\tau}A_{\lambda\tau}\Cq{i l}{s}.\]	\[\sum_{i}a_{si}\frac{\partial A_{\lambda i}}{\partial x_l} =-\sum_{i}A_{\lambda i}\Cq{sl}{i} -\sum_{i}A_{\lambda i}\Cq{il}{s}.\]	as printed
+350	chapter XI	\sum_{\lambda\mu t}A_{\lambda\mu}	\sum_{\lambda\mu t}A_{\lambda\mu}\text{\Sic{p350b}}	as printed
+351	chapter XI	i k l,	i k l,\text{\Sic{p351a}}	as printed
+351	chapter XI	(rh,ik)	(rh,ik)\text{\Sic{p351b}}	as printed
+353	chapter XI	\[\eta_1:\eta_2:\eta_3= \begin{vmatrix}\xi_2^{(1)}&\xi_2^{(2)}\\\xi_3^{(1)}&\xi_3^{(2)}\end{vmatrix}: \begin{vmatrix}\xi_3^{(1)}&\xi_3^{(2)}\\\xi_1^{(1)}&\xi_1^{(2)}\end{vmatrix}: \begin{vmatrix}\xi_1^{(1)}&\xi_1^{(2)}\\\xi_2^{(1)}&\xi_2^{(2)}\end{vmatrix},\]	\[\eta_1:\eta_2:\eta_3= \begin{vmatrix}\xi_2^{(1)}&\xi_3^{(1)}\\\xi_2^{(2)}&\xi_3^{(2)}\end{vmatrix}: \begin{vmatrix}\xi_3^{(1)}&\xi_1^{(1)}\\\xi_3^{(2)}&\xi_1^{(2)}\end{vmatrix}: \begin{vmatrix}\xi_1^{(1)}&\xi_2^{(1)}\\\xi_1^{(2)}&\xi_2^{(2)}\end{vmatrix},\]	as printed
+354	chapter XI	\[K=\frac{\sum_{r,s=1}^{3}b_{rs}\eta_r\eta_s}{\sum_{r,s=1}^{3}A_{rs}\eta_r\eta_s}. \tag{C*}\]	\[K=\frac{\displaystyle\sum_{r,s}^{1\ldots3}b_{rs}\eta_r\eta_s}{\displaystyle\sum_{r,s}A_{rs}\eta_r\eta_s}. \tag{C*}\]	as printed
+358	chapter XI	\Somma_{i,k=0}^{n}	\Somma_{i,k}^{0\ldots n}	as printed
+360	chapter XI	\Somma_{i,k,\lambda}	\Somma_{i,k}	as printed
+360	chapter XI	\[\Cq{ik}{l}_{c}=\Cq{ik}{l}_{b}, \quad \Cq{ik}{0}_{c}=\Omega_{ik}, \quad \Cq{i0}{l}_{c}=-\Omega_{il}, \quad \Cb{ik}{l}_{c}=\Cb{ik}{l}_{b}, \quad \Cb{ik}{0}_{c}=\Omega_{ik}. \tag{b}\]	\[\begin{gathered} \overline{\Cq{ik}{l}}_{c}=\Cq{ik}{l}_{b}, \quad \overline{\Cq{ik}{0}}_{c}=\Omega_{ik}, \quad \overline{\Cq{i0}{l}}_{c}=-\Omega_{il}\\ \overline{\Cb{ik}{l}}_{c}=\Cb{ik}{l}_{b}, \quad \overline{\Cb{ik}{0}}_{c}=\Omega_{ik}. \end{gathered} \tag{b}\]	as printed
+360	chapter XI	\[\begin{aligned} \frac{\partial^2x_\nu}{\partial u_r\partial u_s} &=\sum_l\Cb{rs}{l}_{b}\frac{\partial x_\nu}{\partial u_l}+\Omega_{rs}X_\nu -\Somma_{i,k}\Cb{ik}{\nu}_{a}\frac{\partial x_i}{\partial u_r}\frac{\partial x_k}{\partial u_s},\\[-0.2em] &\hspace{11em} r,s=1,2, \ldots,n,\qquad \nu=0,1,2, \ldots,n, \end{aligned} \tag{F}\]	\[\frac{\partial^2x_\nu}{\partial u_r\partial u_s} =\sum_l\Cb{rs}{l}_{b}\frac{\partial x_\nu}{\partial u_l}+\Omega_{rs}X_\nu -\Somma_{i,k}\Cb{ik}{\nu}_{a}\frac{\partial x_i}{\partial u_r}\frac{\partial x_k}{\partial u_s}\quad\left\{\begin{aligned}r,s&=1,2, \ldots,n\\ \nu&=0,1,2, \ldots,n\end{aligned}\right. \tag{F}\]	as printed
+360	chapter XI	\frac{\partial x_i}{\partial u_s}X_k	\frac{\partial x_k}{\partial u_s}X_i	as printed
+360	chapter XI	\Somma_{r,k,l,h}	\Somma_{r,k,i,h}	as printed
+360	chapter XI	\sum_{l,m}	\Somma_{l,m}	as printed
+349	chapter XI	derivando rapporto a \(x_i\) l'identità	derivando rapporto a \(x_l\) l'identità	as printed
+349	chapter XI	e sommando \Folio{350}da \(s=1\)	e sommando da \(s=1\)	page mark
+349	chapter XI	del simbolo \((rk,ih)\) dà:	del simbolo \((rk,ih)\) \Folio{350}dà:	page mark
+355	chapter XI	Per ciò, \Folio{356}fissato un punto	Per ciò, fissato un punto	page mark
+355	chapter XI	Può darsi in fine il caso ulteriore	\Folio{356}Può darsi in fine il caso ulteriore	page mark
+357	chapter XI	ad \Folio{358}\(n+1\) dimensioni	ad \(n+1\) \Folio{358}dimensioni	page mark
+351	chapter XI	diversi fra loro, che altrimenti	diversi fra loro, chè altrimenti	as printed
+351	chapter XI	i simboli a \emph{cinque indici} mediante	i simboli a \emph{cinque} indici mediante	italics as printed
+352	chapter XI	l'esistenza di tre invarianti differenziali per	l'esistenza di \emph{tre invarianti differenziali} per	italics as printed
+352	chapter XI	in una memoria di Souvórof:	in una memoria di \textsc{Souvorof}:	as printed
+352	chapter XI	(1873). Successivamente Schur	(1873).\par Successivamente Schur	new paragraph in the print
+352	chapter XI	Il nome di curvature principali adottato	Il nome di \emph{curvature principali} adottato	italics as printed
+354	chapter XI	diremo queste orientazioni principali e chiameremo	diremo queste orientazioni \emph{principali} e chiameremo	italics as printed
+360	chapter XI	corrispondenti all'indice zero ed	corrispondenti all'indice \emph{zero} ed	italics as printed
+358	chapter XI	nel secondo da \(1\) a \(n\).} Consideriamo le ipersuper	¶ Consideriamo le ipersuperficie geodetica	new paragraph in the print
+358	chapter XI	\[\overline{c}_{ik}=b_{ik}.\] Per ottenere le formole f	¶ Per ottenere le formole fondamentali che	new paragraph in the print
+360	chapter XI	{ik}. \end{gathered} \tag{b}\] Dalle (a) otteniamo così	¶ Dalle (a) otteniamo così	new paragraph in the print
+350	chapter XI	A_{\mu t}\Cb{lt}{\lambda}	A_{\mu t}\Cb{lt}{\mu}\text{\Sic{p350a}}	as printed
+351	chapter XI	a_{ri}a_{kh}	a_{ri}a_{hk}	as printed
+352	chapter XI	a_{kh}	a_{hk}	as printed
+352	chapter XI	\[(a_{ri}a_{kh}-a_{rh}a_{ik})\frac{\partial K}{\partial x_l} +(a_{rh}a_{il}-a_{rl}a_{hi})\frac{\partial K}{\partial x_i} +(a_{rl}a_{ik}-a_{ri}a_{kl})\frac{\partial K}{\partial x_h}=0.\]	\[(a_{ri}a_{hk}-a_{rh}a_{ik})\frac{\partial K}{\partial x_l} +(a_{rh}a_{lk}-a_{rl}a_{hk})\frac{\partial K}{\partial x_i} +(a_{rl}a_{ik}-a_{ri}a_{kl})\frac{\partial K}{\partial x_h}=0.\]	as printed
+358	chapter XI	\[\overline{\phi}=\phi(0,u_1,u_2, \ldots,u_n),\]	\[\overline{\psi}=\psi(0,u_1,u_2, \ldots,u_n),\]	as printed
+358	chapter XI	\(\phi(u_0,u_1,u_2, \ldots,u_n)\)	\(\psi(u_0,u_1,u_2, \ldots,u_n)\)	as printed
+361	chapter XI	\[\Omega_{\alpha\beta}\Omega_{\delta\gamma}-\Omega_{\alpha\gamma}\Omega_{\beta\delta} =(\alpha\delta, \beta\gamma)_b- \Somma_{r,k,l,h}(rk,ih)_a \frac{\partial x_r}{\partial u_\alpha}\frac{\partial x_k}{\partial u_\delta} \frac{\partial x_i}{\partial u_\beta}\frac{\partial x_h}{\partial u_\gamma}, \tag{H}\]	\[\Omega_{\alpha\beta}\Omega_{\delta\gamma}-\Omega_{\alpha\gamma}\Omega_{\beta\delta} =(\alpha\delta, \beta\gamma)_b- \Somma_{r,k,i,h}(rk,ih)_a \frac{\partial x_r}{\partial u_\alpha}\frac{\partial x_i}{\partial u_\beta}\frac{\partial x_h}{\partial u_\gamma}\frac{\partial x_k}{\partial u_\delta}, \tag{H}\]	as printed
+361	chapter XI	\[\frac{\partial\Omega_{\alpha\beta}}{\partial u_\gamma} -\frac{\partial\Omega_{\alpha\gamma}}{\partial u_\beta} +\sum_t\Cb{\alpha\beta}{t}_{b}\Omega_{t\gamma} -\sum_t\Cb{\alpha\gamma}{t}_{b}\Omega_{\beta t} =\Somma_{r,k,l,h}(rk,ih)_a \frac{\partial x_r}{\partial u_\alpha}\frac{\partial x_i}{\partial u_\beta}\frac{\partial x_h}{\partial u_\gamma}X_k, \tag{J}\]	\[\begin{aligned} &\frac{\partial\Omega_{\alpha\beta}}{\partial u_\gamma} -\frac{\partial\Omega_{\alpha\gamma}}{\partial u_\beta} +\sum_t\Cb{\alpha\beta}{t}_{b}\Omega_{\gamma t} -\sum_t\Cb{\alpha\gamma}{t}_{b}\Omega_{\beta t}=\\ &\qquad\qquad=\Somma_{r,k,i,h}(rk,ih)_a \frac{\partial x_r}{\partial u_\alpha}\frac{\partial x_i}{\partial u_\beta}\frac{\partial x_h}{\partial u_\gamma}X_k \end{aligned} \tag{J}\]	as printed
+361	chapter XI	a_{kh}	a_{hk}	as printed
+361	chapter XI	\Somma_{r,k,l,h}	\Somma_{r,k,i,h}	as printed
+362	chapter XI	\Somma_{r,k,l,h}	\Somma_{r,k,i,h}	as printed
+362	chapter XI	\Somma_{r,k,l,h}	\Somma_{r,k,i,h}	as printed
+362	chapter XI	b_{\gamma\delta}	b_{\delta\gamma}	as printed
+362	chapter XI	\Somma_{i,k,\mu,\nu}	\Somma_{i,k,\mu}	as printed
+362	chapter XI	a_{\mu\nu}	a_{\nu\mu}	as printed
+362	chapter XI	\Cq{k\mu}{i}_{a}	\Cq{k\mu}{i}	as printed
+364	chapter XI	\right] \left[	\right]\cdot \left[	as printed
+365	chapter XI	\[\frac{dx_i}{dt}=\Somma_r\frac{\partial x_i}{\partial u_r}\frac{du_r}{dt},\]	\[\frac{dx_i}{dt}=\sum_l\frac{\partial x_i}{\partial u_l}\frac{du_l}{dt},\]	as printed
+365	chapter XI	\[\frac{d^2x_i}{dt^2}= \Somma_{r,s}\frac{\partial^2x_i}{\partial u_r\partial u_s} \frac{du_r}{dt}\frac{du_s}{dt} +\Somma_r\frac{\partial x_i}{\partial u_r}\frac{d^2u_r}{dt^2}.\]	\[\frac{d^2x_i}{dt^2}= \sum_{r,s}\frac{\partial^2x_i}{\partial u_r\partial u_s} \frac{du_r}{dt}\frac{du_s}{dt} +\sum_l\frac{\partial x_i}{\partial u_l}\frac{d^2u_l}{dt^2}.\]	as printed
+365	chapter XI	\[\begin{aligned} \frac{d^2x_i}{dt^2} &+\Somma_{\lambda,\mu}\Cb{\lambda\mu}{i}_{a} \frac{dx_\lambda}{dt}\frac{dx_\mu}{dt}\\ &=X_i\Somma_{r,s}\Omega_{rs}\frac{du_r}{dt}\frac{du_s}{dt} +\Somma_r\frac{\partial x_i}{\partial u_r} \left[ \frac{d^2u_r}{dt^2} +\Somma_{\lambda,\mu}\Cb{\lambda\mu}{r}_{b} \frac{du_\lambda}{dt}\frac{du_\mu}{dt} \right]. \end{aligned} \tag{\(\sigma\)}\]	\[\begin{aligned} \frac{d^2x_i}{dt^2} +\Somma_{\lambda,\mu}\Cb{\lambda\mu}{i}_{a} \frac{dx_\lambda}{dt}\frac{dx_\mu}{dt}&=X_i\sum_{r,s}\Omega_{rs}\frac{du_r}{dt}\frac{du_s}{dt}\\ &\quad+\sum_l\frac{\partial x_i}{\partial u_l} \left[ \frac{d^2u_l}{dt^2} +\sum_{\lambda,\mu}\Cb{\lambda\mu}{l}_{b} \frac{du_\lambda}{dt}\frac{du_\mu}{dt} \right].\text{\Sic{p365}} \end{aligned}\]	as printed
+366	chapter XI	\[\Somma_r\frac{\partial x_i}{\partial u_r} \left[ \frac{d^2u_r}{dt^2}+\Somma_{\lambda,\mu}\Cb{\lambda\mu}{r}_{b} \frac{du_\lambda}{dt}\frac{du_\mu}{dt} \right]=\frac{\overline{\xi}_i}{\rho_g};\]	\[\sum_l\frac{\partial x_i}{\partial u_l} \left[ \frac{d^2u_l}{dt^2} +\sum_{\lambda,\mu}\Cb{\lambda\mu}{l}_{b} \frac{du_\lambda}{dt}\frac{du_\mu}{dt} \right]=\frac{\overline{\xi}_i}{\rho_g};\]	as printed
+366	chapter XI	\Somma in 17 formulas of pp. 366-371	\sum	sign of summation as printed
+368	chapter XI	\end{vmatrix}=0,	\end{vmatrix}\text{\Sic{p368}},	as printed
+370	chapter XI	\frac{\cos^2\alpha_n}{R_n}.	\frac{\cos^2\alpha_n}{R_n}.\text{\Sic{p370}}	as printed
+368	chapter XI	\(\Somma_{\lambda,\mu}b_{\lambda\mu}\eta_\lambda\eta_\mu\)	\(\sum_{\lambda,\mu}b_{\lambda\mu}\eta_\lambda\eta_\mu\)	as printed
+365	chapter XI	\(\frac{\eta_i}{\rho_g}\)	\(\frac{\eta_l}{\rho_g}\)	as printed
+369	chapter XI	\(S_{h-1}\)	\(S_{n-h}\)	as printed
+361	chapter XI	le \emph{formole di Codazzi generalizzate}:	le \emph{formole di Codazzi} generalizzate:	italics as printed
+361	chapter XI	fondamentali della \(V_n\), e le loro derivate	fondamentali della \(V_n\) e le loro derivate	as printed
+365	chapter XI	rispetto allo spazio ambiente \(S_{n+1}\);	rispetto allo spazio ambiente \(S_{n+1}\)	as printed
+365	chapter XI	la \emph{curvatura geodetica} di \(C\) rispetto all'ipersuperficie;	la \emph{curvatura geodetica} di \(C\) rispetto all'ipersuperficie	as printed
+365	chapter XI	si indicheranno come sopra con \(\xi_i\);	si indicheranno come sopra con \(\xi_i\)	as printed
+365	chapter XI	indicando con \(\eta_i\) le costanti di direzione nello	indicando con \(\eta_l\) le costanti di direzione nello	as printed
+366	chapter XI	le \((\sigma)\) dunque possono scriversi	le \((\alpha)\) dunque possono scriversi	as printed
+366	chapter XI	dagli incrementi \(du_r\)	dagli incrementi \(du_\lambda\)	as printed
+366	chapter XI	deduciamo intanto il teorema: \emph{Una linea geodetica	¶ \emph{Una linea geodetica di un' ipersup	new paragraph in the print
+372	chapter XI	{33}=\frac1{R_3}.\]\Folio{372}Applicando le formole di	¶ Applicando le formole di Codazzi (H*)	new paragraph in the print
+367	chapter XI	rispetto all'ipersuperficie \(V_n\), corrisponda	rispetto all'ipersuperficie \(V_n\) corrisponda	as printed
+370	chapter XI	formano un \(n\)-edro ortogonale.	formano un \(n^{\text{edro}}\) ortogonale.	as printed
+370	chapter XI	da ogni punto \Folio{371}di \(V_n\) esce	da ogni punto di \Folio{371}\(V_n\) esce	page mark
+362	chapter XI	\frac{\partial x_k}{\partial u_\delta}	\frac{\partial x_k}{\partial u_i}\text{\Sic{p362a}}	as printed
+362	chapter XI	(rk,ih)_a	(rk,ik)_a\text{\Sic{p362b}}	as printed
+362	chapter XI	{\partial u_\beta}	{\partial u_\delta}\text{\Sic{p362d}}	as printed
+362	chapter XI	\Omega_{t\gamma}	\Omega_{\gamma t}	as printed
+362	chapter XI	\Cb{\alpha\gamma}{t}_{b}	\Cb{\alpha\gamma}{t}	as printed
+369	chapter XI	\[\sum_{r,s}b_{rs}\eta_r^{(l)}\eta_s^{(h)} =R_l\sum_{r,s}\Omega_{rs}\eta_r^{(l)}\eta_s^{(h)},\]	\[\sum_{s,s}b_{rs}\eta_r^{(l)}\eta_s^{(h)} =R_l\sum_{r,s}\Omega_{rs}\eta_r^{(l)}\eta_s^{(l)},\text{\Sic{p369b}}\]	as printed
+371	chapter XI	\((\eta_s^{(\lambda)})\)	\((\eta_i^{(\lambda)})\)	as printed
+373	chapter XI	\[\frac1{R_1R_2}=\frac{(12,12)_b}{b_{11}b_{22}-b_{12}^2}- \frac{\Somma_{r,h,i,k}\left(\begin{matrix}rk,ik\\a\end{matrix}\right) \frac{\partial x_r}{\partial u_1}\frac{\partial x_h}{\partial u_1} \frac{\partial x_i}{\partial u_2}\frac{\partial x_k}{\partial u_2}} {b_{11}b_{22}-b_{12}^2}.\]	\[\frac1{R_1R_2}=\frac{(12,12)_b}{b_{11}b_{22}-b_{12}^2}- \frac{\displaystyle\Somma_{r,k,i,h}(rk,ik)_a\text{\Sic{p373}}\frac{\partial x_r}{\partial u_1}\frac{\partial x_i}{\partial u_1} \frac{\partial x_h}{\partial u_2}\frac{\partial x_k}{\partial u_2}} {b_{11}b_{22}-b_{12}^2}.\]	as printed
+373	chapter XI	\Somma in 16 formulas of pp. 373-384	\sum	sign of summation as printed
+376	chapter XI	\[x'_1=\frac{x_1}{a\Somma x_i^2},\quad x'_2=\frac{x_2}{a\Somma x_i^2},\ldots,\quad x'_n=\frac{x_n}{a\Somma x_i^2},\]	\[x'_1=\frac{x_1}{a\displaystyle\sum_i x_i^2},\quad x'_2=\frac{x_2}{a\displaystyle\sum_i x_i^2},\ldots,\quad x'_n=\frac{x_n}{a\displaystyle\sum_i x_i^2},\]	as printed
+376	chapter XI	\[ds'^2=\Somma dx_i'^2= \frac{\Somma dx_i^2}{a^2(\Somma x_i^2)^2};\]	\[ds'^2=\sum_i dx_i'^2= \frac{\displaystyle\sum_i dx_i^2}{a^2\left(\displaystyle\sum_i x_i^2\right)^2};\]	as printed
+377	chapter XI	\[\Somma_{r,s}^{1,\ldots,n-1}\Omega_{rs}\,dy_r\,dy_s\]	\[\sum_{i,k}^{1\ldots n-1}\Omega_{ik}\,dy_i\,dy_k\]	as printed
+378	chapter XI	\[\frac1{r_{nn}}=\frac{\Omega_{nn}}{a_{nn}},\]	\[\frac1{r_{nk}}=\frac{\Omega_{kk}}{a_{kk}},\]	as printed
+378	chapter XI	\[\frac1{r_{nn}}=-\frac1{H_nH_n}\frac{\partial H_n}{\partial y_n}.\]	\[\frac1{r_{nk}}=-\frac1{H_nH_k}\frac{\partial H_k}{\partial y_n}.\]	as printed
+379	chapter XI	\frac{d^2y_\lambda}{dt^2}=0	\frac{d^2y_\lambda}{dt}\text{\Sic{p379a}}=0	as printed
+379	chapter XI	\frac{dy_\lambda}{dt}\frac{dy_\mu}{dt}	\frac{dy_\lambda}{dl}\text{\Sic{p379b}}\frac{dy_\mu}{dt}	as printed
+379	chapter XI	\frac1{H_iH_n^2}	\frac1{H_n^2H_i^2}	as printed
+379	chapter XI	\Somma_{i}^{1,\ldots,n-1}	\sum_{i=1}^{i=n-1}	as printed
+379	chapter XI	\Somma_{\lambda}'	\sideset{}{'}\sum_{\lambda}	as printed
+381	chapter XI	\[A_{22}A_{33}\left(\Somma_tA_{2t}\Cb{1t}{3} +\Somma_tA_{3t}\Cb{1t}{2}\right) =A_{23}A_{33}\Somma_tA_{3t}\Cb{1t}{3} +A_{23}A_{22}\Somma_tA_{2t}\Cb{1t}{2}.\]	\[\begin{aligned} &A_{22}A_{33}\left(\sum_tA_{2t}\Cb{1t}{3} +\sum_tA_{3t}\Cb{1t}{2}\right)=\\ &\qquad\qquad=A_{22}A_{23}\sum_tA_{3t}\Cb{1t}{3} +A_{23}A_{33}\sum_tA_{2t}\Cb{1t}{2}. \end{aligned}\]	as printed
+381	chapter XI	(A_{23}A_{13}-A_{33}A_{12})	(A_{22}A_{13}-A_{23}A_{12})	as printed
+381	chapter XI	\right)=0,	\right)=0\text{\Sic{p381}},	as printed
+381	chapter XI	\(\Somma a_{ik}dx_i\,dx_k\)	\(\sum a_{ik}dx_i\,dx_k\)	as printed
+378	chapter XI	\(r_{nn}\)	\(r_{nk}\)	as printed
+377	chapter XI	\[\frac{n(n-1)}2\]	\(\dfrac{n(n-1)}2\)	in the running line, as printed
+373	chapter XI	lineare di \(S'_{n+1}\), perchè	lineare di \(S_{n+1}\)\Sic{p373b}, perchè	as printed
+378	chapter XI	ossia per le (42) da	ossia per le (47)\Sic{p378} da	as printed
+373	chapter XI	\quad Spazi in rappresentazione	\quad Spazî in rappresentazione	as printed
+375	chapter XI	Se fra due spazi qualunque	Se fra due spazî qualunque	as printed
+375	chapter XI	agli spazii euclidei	agli spazî euclidei	as printed
+377	chapter XI	per gli spazii a più	per gli spazî a più	as printed
+375	chapter XI	della \(V_n\), semplicemente ponendo	della \(V_n\) semplicemente ponendo	as printed
+374	chapter XI	_\lambda\,du_\mu.\]\Folio{374}Indicando cogli accenti l	¶ Indicando cogli accenti le quantità	new paragraph in the print
+375	chapter XI	1'^2+dx_2'^2+\cdots+dx_n'^2.\] Il problema è già stato i	¶ Il problema è già stato in sostanza	new paragraph in the print
+380	chapter XI	c1{\sqrt{A_{33}}}\Cb{rs}{3}.\] L'equazione differenziale	¶ L'equazione differenziale delle linee di	new paragraph in the print
+376	chapter XI	\(U\) ha necessariamente per \(n>2\) la forma	\(U\) ha necessariamente \emph{per} \(n>2\) la forma	italics as printed
+376	chapter XI	quindi \(U\) = costante, e	quindi \(U=\text{costante}\), e	as printed
+377	chapter XI	formano un \emph{sistema \(n^{plo}\) ortogonale}	formano \emph{un sistema \(n^{plo}\) ortogonale}	italics as printed
+378	chapter XI	il celebre teorema di Dupin, che	il celebre teorema di \textsc{Dupin}, che	as printed
+378	chapter XI	il risultato: In un sistema \(n^{plo}\) ortogonale	il risultato: \emph{In un sistema \(n^{plo}\) ortogonale}	italics as printed
+378	chapter XI	i raggi principali di curvatura delle ipersuperficie coordinate sono dati dalle formole	\emph{i raggi principali di curvatura delle ipersuperficie coordinate sono dati dalle formole}	italics as printed
+377	chapter XI	Calcolando \Folio{378}quindi le	Calcolando quindi le	page mark
+377	chapter XI	(r,s=1,2,\ldots,n-1)\] e quindi	(r,s=1,2,\ldots,n-1)\] \Folio{378}e quindi	page mark
+380	chapter XI	\(D'\)\Folio{381}altra parte	\Folio{381}D'altra parte	slip of our text
+381	chapter XI	\tag{\(\beta\)}\] \Folio{381}D'altra parte l'angolo \(	¶ D'altra parte l'angolo \(\Omega\)	new paragraph in the print
+381	chapter XI	vale la formola ((\(\alpha^*\)) pag. 349)	vale la formola ((\(a^*\)) pag. 349)	as printed
+381	chapter XI	sistemi \(\infty^1\) di \Folio{382}superficie \(\Sigma,\Sigma'\)	sistemi \(\infty^1\) di superficie \Folio{382}\(\Sigma,\Sigma'\)	page mark
+382	chapter XI	che condizione necessaria è che	che condizione \emph{necessaria} è che	italics as printed
+382	chapter XI	del sistema che vi passa	del sistema che ivi passa	as printed
+383	chapter XI	provare che \Folio{384}esistono	provare che esistono	page mark
+383	chapter XI	sull'esistenza degli integrali delle equazioni a derivate parziali	sull'esistenza degli integrali \Folio{384}delle equazioni a derivate parziali	page mark
+388	chapter XII	\left|	\left(	as printed
+388	chapter XII	\right|	\right)	as printed
+392	chapter XII	\[\gamma\omega^2-(\delta+\alpha)\omega+\beta=0\]	\[\gamma a^2-(\delta+\alpha)a+\beta=0\]	as printed
+390	chapter XII	a\gamma=(\alpha+\delta)^2-4.\] 1.\textsuperscript{o} \((	¶ 1.\textsuperscript{o} \((\alpha+\delta)^	new paragraph in the print
+390	chapter XII	¶ Le radici della (7) sono complesse	Le radici della (7) sono complesse	no new paragraph in the print
+390	chapter XII	¶ Le radici della (7) sono reali e coincid	Le radici della (7) sono reali e coincid	no new paragraph in the print
+390	chapter XII	¶ Le radici della (7) sono reali e distint	Le radici della (7) sono reali e distint	no new paragraph in the print
+396	chapter XII	¶ \Folio{396}rappresentazione conforme, es	\Folio{396}rappresentazione conforme, es	no new paragraph in the print
+386	chapter XII	degli spazi a curvatura	degli spazî a curvatura	as printed
+386	chapter XII	dagli spazi a due	dagli spazî a due	as printed
+386	chapter XII	sia in altri spazii	sia in altri spazî	as printed
+392	chapter XII	iperbolico, avendosi:	iperbolico, avendosi	as printed
+395	chapter XII	Estenderemo infine la	Estenderemo in fine la	as printed
+391	chapter XII	Cf. Klein-Fricke. — \emph{Elliptische Modulfunctionen}, I.\textsuperscript{o} Bd.	Cf. \textsc{Klein-Fricke}. --- \emph{Elliptische Modulfunctionen}, I.\textsuperscript{er} Bd.	as printed
+392	chapter XII	radici della equazione in \(\omega\)	radici della equazione in \(a\)	as printed
+389	chapter XII	\(\omega\) coll'ordinata positiva darà	\(\omega\) \emph{coll'ordinata positiva} darà	italics as printed
+389	chapter XII	conservazione diretta degli angoli	conservazione \emph{diretta} degli angoli	italics as printed
+392	chapter XII	raggi vettori reciproci, ponendo il centro	raggi vettori reciproci, \Folio{393}ponendo il centro	page mark
+393	chapter XII	non corrisponde alcun \Folio{393}punto reale	non corrisponde alcun punto reale	page mark
+393	chapter XII	linee coordinate \Folio{394}\(u,v\) le geodetiche	linee coordinate \(u,v\) \Folio{394}le geodetiche	page mark
+396	chapter XII	il centro di \Folio{397}\(G\) (sopra \(OP\))	il centro di \(G\) (sopra \Folio{397}\(OP\))	page mark
+396	chapter XII	\(oa,ob\)	\(\overline{oa},\overline{ob}\)	as printed
+396	chapter XII	che diconsi parallele alla	che diconsi \emph{parallele} alla	italics as printed
+396	chapter XII	dicesi angolo di parallelismo del	dicesi \emph{angolo di parallelismo} del	italics as printed
+396	chapter XII	\(op\)	\(\overline{op}\)	as printed
+396	chapter XII	\(\delta=op\)	\(\delta=\overline{op}\)	as printed
+396	chapter XII	la minima distanza \(OP\)	la minima distanza \(\overline{OP}\)	as printed
+396	chapter XII	\figseven \figsevena	\Fig{7}, \Fig{7a}	form of the figures
+382	chapter XI	\[\frac{dx_1}{X_1}=	\[\frac{dx_1}{X_2}\text{\Sic{p382b}}=	as printed
+382	chapter XI	\[ds_3^2=a_{11}dx_1^2	\[ds_2\text{\Sic{p382a}}=a_{11}dx_1^2	as printed
+408	chapter XII	\cos\Theta	\cos\theta	as printed
+408	chapter XII	\[\xi_0x_0-\xi_1x_1-\xi_2x_2=0. \tag{20}\]	\[-\xi_0x_0+\xi_1x_1+\xi_2x_2=0. \tag{20}\]	as printed
+408	chapter XII	\cosh d=	\cosh\sigma=	as printed
+408	chapter XII	\cosh d=	\cosh\sigma=	as printed
+408	chapter XII	\[x_0=\cosh u, \qquad x_1=\senh u\cos v, \qquad x_2=\senh u\sen v,\]	\[x'_0=\cosh u', \qquad x'_1=\senh u'\cos v', \qquad x'_2=\senh u'\sen v'\]	as printed
+401	chapter XII	\[\lim\tgh\left(\frac bR\right)=1,\]	\[\lim_{b=\infty}\tgh\left(\frac bR\right)=1\]	as printed
+401	chapter XII	\[\cos A+\cos B\cos C=\sen B\sen C\left(\cosh^2\frac a{2R}+\senh^2\frac a{2R}\right),\]	\[\cos A+\cos B\cos C=\sen B\sen C\left\{\cosh^2\left(\frac a{2R}\right)+\senh^2\left(\frac a{2R}\right)\right\},\]	as printed
+400	chapter XII	\[\frac{\overline{CB'}}{\overline{CA}}=\frac{\sen A'\widehat A B'}{\sen A\widehat B'C}, \qquad \frac{\overline{CB}}{\overline{CA}}=\frac{\sen A'\widehat B B}{\sen B'\widehat A'A},\]	\[\frac{\overline{CB'}}{\overline{CA}}=\frac{\sen A'\widehat A B'}{\sen A\widehat B'C}\] \[\frac{\overline{CB}}{\overline{CA}}=\frac{\sen A'\widehat B'B}{\sen B'\widehat A'A},\]	as printed
+397	chapter XII	B\widehat DE	BDE	as printed
+397	chapter XII	\[OA\cdot OD=1,\\ OB\cdot OE=1,\]	\[OA\cdot OD=1,\qquad OB\cdot OE=1,\]	as printed
+398	chapter XII	\figeight, \fignine	\Fig{8}, \Fig{9}	form of the figures
+398	chapter XII	\Folio{398}	\Folio{398}	page mark
+386	chapter XII	primi studi alla	primi studî alla	as printed
+397	chapter XII	ne risulta per la formola richiesta	ne risulta per la formula richiesta	as printed
+398	chapter XII	\(\alpha=A\widehat{C'}B\)	\(\alpha=AC'B\)	as printed
+398	chapter XII	dimostrare i seguenti teoremi: 1.\textsuperscript{o} Se di un	dimostrare i seguenti teoremi: \par 1.\textsuperscript{o} \emph{Se di un	italics as printed
+398	chapter XII	è un circolo a centro ideale. 2.\textsuperscript{o} Fra i	è un circolo a centro ideale.} \par 2.\textsuperscript{o} \emph{Fra i	italics as printed
+398	chapter XII	alla somma degli altri due. Su questo	alla somma degli altri due.} \par Su questo	italics as printed
+399	chapter XII	le formole di trigonometria pseudosferica. Indicando	le formole di \emph{trigonometria pseudosferica}. Indicando	italics as printed
+400	chapter XII	ft(\frac bR\right)}{\sen B}.\] Il valore comune di quest	¶ Il valore comune di questi rapporti	new paragraph in the print
+400	chapter XII	t B'C\,\sen A'\widehat B'B}.\] Ora avendosi \[A+B+C=\pi-	¶ Ora avendosi	new paragraph in the print
+401	chapter XII	Possiamo vedere a priori la	Possiamo vedere \emph{a priori} la	italics as printed
+402	chapter XII	geodetica è individuata da due	geodetica è \emph{individuata} da due	italics as printed
+402	chapter XII	così detta astratta o non-euclidea, i cui	così detta \emph{astratta} o \emph{non-euclidea}, i cui	italics as printed
+402	chapter XII	che la proiezione centrale della sfera	che la proiezione \emph{centrale} della sfera	italics as printed
+402	chapter XII	dell'emisfero inferiore ortogonalmente sul	dell'emisfero inferiore \emph{ortogonalmente} sul	italics as printed
+402	chapter XII	È questa la rappresentazione di \Folio{403}Beltrami.	È questa la \emph{rappresentazione \Folio{403}di Beltrami}.	italics as printed
+403	chapter XII	rappresentabili geodeticamente sul	rappresentabili \emph{geodeticamente} sul	italics as printed
+405	chapter XII	Nel capitolo VII (§. 101)	Nel capitolo VII, (§. 101)	as printed
+407	chapter XII	così è visibile a priori che	così è visibile \emph{a priori} che	italics as printed
+407	chapter XII	(Cf. Killing, \emph{Nicht-euklidische Raumformen}, Art. 12)	(Cf. \emph{Killing-Nicht-euklidische Raumformen} Art. 12)	as printed
+408	chapter XII	dell'elemento lineare (§. 102).	dell'elemento lineare\Fn{Si osserverà che le coordinate di Weierstrass sono in sostanza pel piano non-euclideo le analoghe delle coordinate \((X,Y,Z)\) sopra la sfera di raggio \(1\): \(X^2+Y^2+Z^2=1\), cioè sulla moltiplicità a due dimensioni di curvatura costante positiva \(K=+1\).}.	note of the print, missing in our text
+408	chapter XII	la distanza geodetica \(d\) fra due punti \(P=(u,v,x_0,x_1,x_2)\), \(P'=(u',v',x'_0,x'_1,x'_2)\).	la distanza geodetica \(\sigma\) fra due punti \(P\equiv(x_0,x_1,x_2)\), \(P'\equiv(x'_0,x'_1,x'_2)\).	as printed
+408	chapter XII	Ponendo, secondo le (18),	Ponendo, secondo le (18)	as printed
+408	chapter XII	deve essere una corda del	deve essere una \emph{corda} del	italics as printed
+408	chapter XII	\(\xi_0,\xi_1,\xi_2\) le coordinate di Weierstrass della retta, o della	\(\xi_0,\xi_1,\xi_2\) \emph{le coordinate di Weierstrass della retta}, o della	italics as printed
+408	chapter XII	\Theta	\theta	as printed
+410	chapter XII	\[\senh\delta=\xi_0x_0-\xi_1x_1-\xi_2x_2. \tag{23}\]	\[\senh\delta=\xi_1x_1+\xi_2x_2-\xi_0x_0. \tag{23}\]	as printed
+410	chapter XII	\[\begin{gathered} \overline x_0=x_0\cosh\delta\pm\xi_0\senh\delta,\qquad \overline x_1=x_1\cosh\delta\pm\xi_1\senh\delta,\\ \overline x_2=x_2\cosh\delta\pm\xi_2\senh\delta. \end{gathered} \tag{22}\]	\[\begin{gathered} \overline x_0=x_0\cosh\sigma\pm\xi_0\senh\sigma,\qquad \overline x_1=x_1\cosh\sigma\pm\xi_1\senh\sigma,\\ \overline x_2=x_2\cosh\sigma\pm\xi_2\senh\sigma. \end{gathered} \tag{22}\]	as printed
+410	chapter XII	\[\overline x_0^2-\overline x_1^2-\overline x_2^2=1,\]	\[\overline x_0^2-\overline x_1^2-\overline x_2^2=\lambda^2-\mu^2=1\]	as printed
+410	chapter XII	\[\overline x_0x_0-\overline x_1x_1-\overline x_2x_2=\cosh\delta;\]	\[\overline x_0x_0-\overline x_1x_1-\overline x_2x_2=\lambda=\cosh\sigma\]	as printed
+410	chapter XII	\[\xi_0x_0-\xi_1x_1-\xi_2x_2=0.\]	\[\xi_1x_1+\xi_2x_2-\xi_0x_0=0.\]	as printed
+410	chapter XII	\[\xi_1\eta_1+\xi_2\eta_2-\xi_0\eta_0=1\]	\[\xi_1\xi'_1+\xi_2\xi'_2-\xi_0\xi'_0=\pm1\]	as printed
+410	chapter XII	\[\xi_1\eta_1+\xi_2\eta_2-\xi_0\eta_0>1\]	\[|\xi_1\xi'_1+\xi_2\xi'_2-\xi_0\xi'_0|>1\]	as printed
+409	chapter XII	\[\xi_1\eta_1+\xi_2\eta_2-\xi_0\eta_0=0,\]	\[\xi_1\xi'_1+\xi_2\xi'_2-\xi_0\xi'_0=0,\]	as printed
+409	chapter XII	\[\cos\Theta=\xi_1\eta_1+\xi_2\eta_2-\xi_0\eta_0. \tag{21}\]	\[\cos\theta=\xi_1\xi'_1+\xi_2\xi'_2-\xi_0\xi'_0. \tag{21}\]	as printed
+409	chapter XII	\[\xi_0\,\delta x_0-\xi_1\,\delta x_1-\xi_2\,\delta x_2=0,\]	\[x_1\,dx_1+x_2\,dx_2-x_0\,dx_0=0\]	as printed
+409	chapter XII	\[dx_0\delta x_0-dx_1\delta x_1-dx_2\delta x_2=0,\]	\[dx_1\delta x_1+dx_2\delta x_2-dx_0\delta x_0=0\]	as printed
+409	chapter XII	\[\xi_0x_0-\xi_1x_1-\xi_2x_2=0,\]	\[\left\{\begin{aligned} &\xi_1\,\delta x_1+\xi_2\,\delta x_2-\xi_0\,\delta x_0=0\\ &\xi_1x_1+\xi_2x_2-\xi_0x_0=0 \end{aligned}\right.\]	as printed
+409	chapter XII	\[\left(\frac{dx_0}{ds}\right)^2-\left(\frac{dx_1}{ds}\right)^2-\left(\frac{dx_2}{ds}\right)^2=1, \quad \left(\frac{\delta x_0}{\delta s}\right)^2-\left(\frac{\delta x_1}{\delta s}\right)^2-\left(\frac{\delta x_2}{\delta s}\right)^2=1.\]	\[\left(\frac{dx_1}{ds}\right)^2+\left(\frac{dx_2}{ds}\right)^2-\left(\frac{dx_0}{ds}\right)^2=1\] \[\left(\frac{\delta x_1}{\delta s}\right)^2+\left(\frac{\delta x_2}{\delta s}\right)^2-\left(\frac{\delta x_0}{\delta s}\right)^2=1.\]	as printed
+409	chapter XII	\[\cos\Theta=\frac{dx_0\delta x_0-dx_1\delta x_1-dx_2\delta x_2}{ds\,\delta s},\]	\[\cos\theta=\frac{dx_1\delta x_1+dx_2\delta x_2-dx_0\delta x_0}{ds\,\delta s}.\]	as printed
+409	chapter XII	\[dx_0\delta x_0-dx_1\delta x_1-dx_2\delta x_2=du\,\delta u+\senh^2u\,dv\,\delta v,\]	\[-dx_0\delta x_0+dx_1\delta x_1+dx_2\delta x_2=du\,\delta u+\senh^2u\,dv\,\delta v.\]	as printed
+409	chapter XII	\[ds^2=dx_0^2-dx_1^2-dx_2^2,\]	\[ds^2=dx_1^2+dx_2^2-dx_0^2,\qquad \delta s^2=\delta x_1^2+\delta x_2^2-\delta x_0^2\]	as printed
+409	chapter XII	e perciò \[\cos\theta=	e per ciò \[\cos\theta=	as printed
+409	chapter XII	con \[\left(\frac{dx_1}{ds}	\[\left(\frac{dx_1}{ds}	as printed
+409	chapter XII	\Theta; (\eta_0,\eta_1,\eta_2)	\theta; (\xi'_0,\xi'_1,\xi'_2)	as printed
+410	chapter XII	soltanto una forma differenziale quadratica \[E	soltanto una forma differenziale quadratica: \[E	as printed
+410	chapter XII	di lunghezza non-euclidea \(=\delta\)	di lunghezza non-euclidea \(=\sigma\)	as printed
+410	chapter XII	\mu\xi_2.\] \(\lambda,\mu\) si determinano	\mu\xi_2\] e \(\lambda,\mu\) si determinano	as printed
+410	chapter XII	sarà \(\lambda=\cosh\delta\), \(\mu=\pm\senh\delta\). Le formole richieste sono adunque le seguenti:	sarà \(\mu=\pm\senh\sigma\). \emph{Le formole richieste sono adunque le seguenti:}	as printed
+411	chapter XII	definite soltanto dalla sua	definita soltanto dalla sua	as printed
+419	chapter XIII	ds_0^2	ds_1^2	as printed
+420	chapter XIII	\[\frac{\partial^2U}{\partial y_r\partial y_s}=0\quad(r\ne s), \qquad \frac{\partial^2U}{\partial y_r^2}=\frac1{y_n}\frac{\partial U}{\partial y_n}+\frac{U}{y_n^2},\]	\[\frac{\partial^2U}{\partial y_r\partial y_s}=0,\quad\text{per }r\ne s; \qquad \frac{\partial^2U}{\partial y_r^2}=\frac1{y_n}\frac{\partial U}{\partial y_n}+\frac{U}{y_n^2},\]	as printed
+418	chapter XIII	\sum c_{ik}\,dx_i dx_k	\sum_{i,k}^{1\ldots n-1}c_{ik}\,dx_i\,dx_k	as printed
+418	chapter XIII	\[U=R\cos\frac{x_n}{R}, \qquad U'=-\sen\frac{x_n}{R}, \qquad C=1,\]	\[U=R\cos\frac{x_n}{R},\quad\text{indi}\quad U'=-\sen\frac{x_n}{R},\quad C=1,\]	as printed
+418	chapter XIII	\[K=\frac1{R^2}.\]	\[K=+\frac1{R^2}.\]	as printed
+418	chapter XIII	\sum_{1}^{n-1}c_{ik}\,dx_i dx_k	\sum_{i,k}^{1\ldots n-1}c_{ik}\,dx_i\,dx_k	as printed
+418	chapter XIII	\sum_{1}^{n-1}c_{ik}\,dx_i dx_k	\sum_{i,k}^{1\ldots n-1}c_{ik}\,dx_i\,dx_k	as printed
+418	chapter XIII	\sum_{1}^{n-1}c_{ik}\,dx_i dx_k	\sum_{i,k}^{1\ldots n-1}c_{ik}\,dx_i\,dx_k	as printed
+417	chapter XIII	\[e^{\frac{x_n}{R}}=\frac{R}{y_n},\]	\[e^{-\frac{2x_n}{R}}\text{\Sic{p417}}=\frac{y_n}{R},\]	as printed
+417	chapter XIII	\sum c_{ik}dx_i dx_k	\sum_{i,k}^{1\ldots n-1}c_{ik}\,dx_i\,dx_k	as printed
+416	chapter XIII	c_{11}	b_{11}	as printed
+416	chapter XIII	\sum c_{ik}\,dx_i\,dx_k	\sum_{i,k}^{1\ldots n-1}b_{ik}\,dx_i\,dx_k	as printed
+416	chapter XIII	\[(ik,rs)=C(c_{ir}c_{ks}-c_{is}c_{kr}). \tag{8}\]	\[(\alpha\delta,\beta\gamma)_b=\frac{KC}{C-KU^2}(b_{\alpha\beta}b_{\delta\gamma}-b_{\alpha\gamma}b_{\beta\delta}). \tag{8}\]	as printed
+416	chapter XIII	\[(ik,rs)=\frac{C}{U^2}(a_{ir}a_{ks}-a_{is}a_{kr}),\]	\[(\alpha\delta,\beta\gamma)_b=\frac{KC}{U'^2}(b_{\alpha\beta}b_{\delta\gamma}-b_{\alpha\gamma}b_{\beta\delta})\]	as printed
+416	chapter XIII	\[(ik,rs)=\left(K+\frac{U'^2}{U^2}\right)(a_{ir}a_{ks}-a_{is}a_{kr}), \tag{8'}\]	\[(\alpha\delta,\beta\gamma)_b=\left(K^2\frac{U^2}{U'^2}+K\right)(b_{\alpha\beta}b_{\delta\gamma}-b_{\alpha\gamma}b_{\beta\delta}),\]	as printed
+416	chapter XIII	\[b_{is}b_{kr}-b_{ir}b_{ks}=(ik,rs)-K(a_{ir}a_{ks}-a_{is}a_{kr}),\]	\[\Omega_{\alpha\beta}\Omega_{\delta\gamma}-\Omega_{\alpha\gamma}\Omega_{\beta\delta}=(\alpha\delta,\beta\gamma)_b-K(b_{\alpha\beta}b_{\delta\gamma}-b_{\alpha\gamma}b_{\beta\delta}),\]	as printed
+416	chapter XIII	\[b_{ik}= -\frac{U'}{U}a_{ik}. \tag{7}\]	\[\Omega_{ik}=K\frac U{U'}b_{ik}. \tag{7}\]	as printed
+416	chapter XIII	\[b_{ik}=-\frac12\frac{\partial a_{ik}}{\partial x_n},\]	\[\Omega_{ik}=-\frac12\frac{\partial b_{ik}}{\partial x_n},\]	as printed
+415	chapter XIII	\[a_{ik}=U^2c_{ik}, \tag{6}\]	\[b_{ik}=U'^2\cdot c_{ik}, \tag{6}\]	as printed
+415	chapter XIII	\[U'=\frac{dU}{dx_n}.\]	\[U'=\frac{dU}{dx_n},\quad U''=\frac{d^2U}{dx_n^2}.\]	as printed
+415	chapter XIII	\[\frac{\partial a_{ik}}{\partial x_n}=\frac{2U'}{U}a_{ik}, \tag{4*}\]	\[\frac{\partial b_{ik}}{\partial x_n}=-2K\frac U{U'}b_{ik}=2b_{ik}\frac{U''}{U'}, \tag{4*}\]	as printed
+415	chapter XIII	\[\Cb{ik}{n}=-\frac12\frac{\partial a_{ik}}{\partial x_n}.\]	\[\Cb{ik}{n}_{b}=\Cq{ik}{n}_{b}=-\frac12\frac{\partial b_{ik}}{\partial x_n}.\]	as printed
+415	chapter XIII	\[a_{rn}=0\ (r\ne n),\qquad a_{nn}=1,\]	\[\begin{gathered} B_{nr}=0\quad \text{per }r\ne n\\ B_{nn}=1, \end{gathered}\]	as printed
+415	chapter XIII	\[ds^2=dx_n^2+\sum_{1}^{n-1}a_{ik}\,dx_i\,dx_k\]	\[ds^2=dx_n^2+\sum_{i,k}^{1\ldots n-1}b_{ik}\,dx_i\,dx_k\]	as printed
+414	chapter XIII	\[\frac{\partial A}{\partial x_1}=0.\]	\[\frac{\partial\Omega}{\partial x_l}=0.\]	as printed
+414	chapter XIII	\[\frac{\partial a^{ik}}{\partial x_1}=-\sum_m a^{im}\Cb{1m}{k}-\sum_m a^{mk}\Cb{1m}{i},\]	\[\frac{\partial A_{ik}}{\partial x_l}=-\sum_tA_{it}\Cb{lt}{k}_{a}-\sum_tA_{kt}\Cb{lt}{i}_{a},\]	as printed
+414	chapter XIII	\[A=\Delta_1(U,V)+KUV= \sum_{i,k}a^{ik}\frac{\partial U}{\partial x_i}\frac{\partial V}{\partial x_k}+KUV\]	\[\Omega=\nabla(U,V)+KUV=\sum_{i,k}A_{ik}\frac{\partial U}{\partial x_i}\frac{\partial V}{\partial x_k}+KUV\]	as printed
+414	chapter XIII	\Delta_1(U,V)	\nabla(U,V)	as printed
+414	chapter XIII	\sum_r\Cb{ik}{r}\frac{\partial U}{\partial x_r}	\sum_l\Cb{ik}{l}_{a}\frac{\partial U}{\partial x_l}	as printed
+414	chapter XIII	\[\begin{cases} \{rk,ih\}=0\quad\text{per }k\ne i,h,\\ \{rk,ik\}=K a_{ri}. \end{cases} \tag{2*}\]	\[\begin{aligned} &\{rk,ih\}=0\quad \text{per }k\ne i,h.\\ &\{rk,ik\}=Ka_{ri}. \end{aligned} \tag{2*}\]	as printed
+413	chapter XIII	\[(rh,ik)=K(a_{ri}a_{hk}-a_{rk}a_{hi}). \tag{2}\]	\[(rk,ih)_a=K(a_{ri}a_{hk}-a_{rh}a_{ki}). \tag{2}\]	as printed
+413	chapter XIII	\[ds^2=\sum_{1}^{n}a_{ik}\,dx_i\,dx_k, \tag{1}\]	\[ds^2=\sum_{i,k}^{1\ldots n}a_{ik}\,dx_i\,dx_k, \tag{1}\]	as printed
+413	chapter XIII	{Geometria degli spazi a curvatura costante}	{Geometria degli spazî a curvatura costante}	as printed
+413	chapter XIII	\(\frac{n(n+1)}2\) modi diversi	\(\infty^{\frac{n(n+1)}2}\) modi diversi	as printed
+414	chapter XIII	che dà tutte le derivate	che dà \emph{tutte} le derivate	italics as printed
+414	chapter XIII	in un punto di \(S_n\), i valori	in un punto di \(S_n\) i valori	as printed
+414	chapter XIII	ad una qualunque \(x_r\), sia \(x_1\), osservando	ad una qualunque \(x\), sia \(x_l\), osservando	as printed
+415	chapter XIII	tante}. \tag{3*}\] \Folio{415}Questa ci dimostra (§. 15	¶ Questa ci dimostra (§. 156)	new paragraph in the print
+415	chapter XIII	essendo le \(c_{ik}\) funzioni soltanto di \(x_1,x_2,\ldots,x_{n-1}\).	\emph{essendo le \(c_{ik}\) funzioni soltanto di \(x_1,x_2,\ldots,x_{n-1}\).}	italics as printed
+416	chapter XIII	se indichiamo con \(b_{ik}\)	se indichiamo con \(\Omega_{ik}\)	as printed
+416	chapter XIII	a curvatura di Riemann costante \(=C\).	a curvatura di Riemann costante \(=\frac{KC}{C-KU_2}\)\Sic{p416b}.	as printed
+416	chapter XIII	le \(c_{ik}\) essendo indipendenti da \(x_n\) e la forma \(\sum c_{ik}dx_i dx_k\) essendo	le \(b_{ik}\) essendo indipendenti da \(x_n\) e la forma \(\sum_{i,k}^{1\ldots n-1}b_{ik}\,dx_i\,dx_k\) essendo	as printed
+416	chapter XIII	con \(c_{11}\) funzione solo di \(x_1\), e cangiando	con \(b_{11}\) funzione solo di \(x_1\) e cangiando	as printed
+416	chapter XIII	si può fare \(c_{11}=1\)	si può fare \(b_{11}=1\)	as printed
+416	chapter XIII	con \Folio{417}\(n-1\) variabili	con \(n-1\) \Folio{417}variabili	page mark
+417	chapter XIII	\(K\) sia negativa;	\(K\) sia negativa	as printed
+417	chapter XIII	dove la forma \(\sum c_{ik}dx_i dx_k\), pel	dove la forma \(\sum_{i,k}c_{ik}\,dx_i\,dx_k\), pel	as printed
+418	chapter XIII	e precisamente \(+\frac1{R^2}\)	e precisamente \(=+\frac1{R^2}\)	as printed
+418	chapter XIII	la forma \(n-1\) variabili \(\sum c_{ik}dx_i dx_k\) avendo	la forma a \(n-1\) variabili \(\sum_{i,k}^{1\ldots n-1}c_{ik}\,dx_i\,dx_k\) avendo	as printed
+419	chapter XIII	ossia la geometria pseudosferica a \(n\) dimensioni, comincieremo	ossia la \emph{geometria pseudosferica a \(n\) dimensioni}, comincieremo	italics as printed
+419	chapter XIII	stabilisce una rappresentazione conforme dello	stabilisce una \emph{rappresentazione conforme} dello	italics as printed
+419	chapter XIII	dell'iperpiano limite \(y_n=0\)	dell'iperpiano \emph{limite} \(y_n=0\)	italics as printed
+431	chapter XIII	M^{1/2}+M^{-1/2}	M^{\frac12}+M^{-\frac12}	as printed
+430	chapter XIII	\sum_{r=1}^{n}	\sum_{r=1}^{r=n}	as printed
+428	chapter XIII	\[d=\log\frac{\zeta'}{\zeta}=2\log\delta.\]	\[d=\log\frac{\zeta}{\zeta'}=2\log\delta.\]	as printed
+427	chapter XIII	\[z'=z+a\]	\[z'=z+\beta\]	as printed
+427	chapter XIII	\[z'=\alpha z \quad(\alpha\delta=1),\]	\[z'=\frac{\alpha}{\delta}z\quad(\alpha\delta=1),\]	as printed
+427	chapter XIII	\[\begin{array}{ll} \text{un movimento ellittico} & \text{per } |j|=|\alpha+\delta|<2,\\ \text{parabolico} & \text{per } |j|=2,\\ \text{iperbolico} & \text{per } |j|>2. \end{array}\]	\[\begin{array}{cll} \text{un movimento}&\text{ellittico}&\text{per }|j|=|\alpha+\delta|<2\\ \text{„}&\text{parabolico}&\text{per }|j|=2\\ \text{„}&\text{iperbolico}&\text{per }|j|>2. \end{array}\]	as printed
+425	chapter XIII	\[\begin{aligned} &A(\alpha\alpha_0\rho^2+\alpha\beta_0z+\alpha_0\beta z_0+\beta\beta_0) +B(\alpha\gamma_0\rho^2+\alpha\delta_0z+\beta\gamma_0z_0+\beta\delta_0)\\ &+B_0(\gamma\alpha_0\rho^2+\gamma\beta_0z+\delta\alpha_0z_0+\delta\beta_0) +C(\gamma\gamma_0\rho^2+\gamma\delta_0z+\gamma_0\delta z_0+\delta\delta_0)=0. \end{aligned}\]	\[\begin{aligned} &A(\alpha\alpha_0\rho^2+\alpha\beta_0z+\alpha_0\beta z_0+\beta\beta_0)+B(\alpha\gamma_0\rho^2+\alpha\delta_0z+\beta\gamma_0z_0+\beta\delta_0)\\ &\quad+B_0(\alpha_0\gamma\rho^2+\alpha_0\delta z_0+\beta_0\gamma z+\beta_0\delta)+C(\gamma\gamma_0\rho^2+\gamma\delta_0z+\gamma_0\delta z_0+\delta\delta_0)=0. \end{aligned}\]	as printed
+425	chapter XIII	C\delta\gamma_0	C\gamma_0\delta	as printed
+425	chapter XIII	Azz_0+Bz+B_0z_0+C=0	Az'z'_0+Bz'+B_0z'_0+C=0	as printed
+424	chapter XIII	\[\Sigma_{n-1},\Sigma_{n-2},\ldots,\Sigma_2\]	\[\Sigma_3,\ \Sigma_4\ldots\Sigma_{n-1}\]	as printed
+423	chapter XIII	\sum_{i=1}^{n-1}	\sum_{i=1}^{i=n-1}	as printed
+421	chapter XIII	dicesi un'orisfera dello	dicesi un'\emph{orisfera} dello	italics as printed
+421	chapter XIII	Secondo quanto si è visto al §. 156 si avranno quindi le equazioni \Folio{422}in termini	\Folio{422}Secondo quanto si è visto al §. 156 si avranno quindi le equazioni in termini	page mark
+423	chapter XIII	essendo \(b_1,b_2,\ldots,b_{n-1}\), \(c_1,c_2,\ldots,c_{n-1}\) costanti arbitrarie e \(b^2=b_1^2+b_2^2+\cdots+b_{n-1}^2\).	\emph{essendo \(b_1,b_2,\ldots,b_{n-1}\); \(c_1,c_2,\ldots,c_{n-1}\) costanti arbitrarie e \(b^2=b_1^2+b_2^2+\cdots+b_{n-1}^2\).}	italics as printed
+423	chapter XIII	dal punto \((c_1,c_2,\ldots,c_{n-1},0)\) di questo	dal punto \((c_1,c_2,c_{n-1},0)\)\Sic{p423a} di questo	as printed
+423	chapter XIII	Se tagliamo l'ipersfera \(\Sigma_{n-1}\) con	Se tagliamo l'ipersfera \(\Sigma_{n-2}\)\Sic{p423b} con	as printed
+423	chapter XIII	sull'iperpiano secante e	sull'iperpiano segante e	as printed
+424	chapter XIII	rappresentano altrettante varietà geodetiche, cioè	rappresentano altrettante \emph{varietà geodetiche}, cioè	italics as printed
+424	chapter XIII	movimenti con \(\frac{n(n+1)}2\) parametri	movimenti con \(n\frac{(n+1)}2\) parametri	as printed
+424	chapter XIII	lineari a coefficienti reali sopra	lineari a \emph{coefficienti reali} sopra	italics as printed
+424	chapter XIII	essa sarà dunque un'affinità circolare di Möbius	essa sarà dunque \emph{un'affinità circolare} di Möbius	italics as printed
+425	chapter XIII	\(P=(\xi,\eta,\zeta)\)	\(P\equiv(\xi,\eta,\zeta)\)	as printed
+426	chapter XIII	cioè la sostituzione (15) unimodulare, calcolando	cioè la sostituzione (15) \emph{unimodulare}, calcolando	italics as printed
+426	chapter XIII	la quale strisci sopra sè stessa	la quale striscï sopra sè stessa	as printed
+427	chapter XIII	nel quale strisci sopra sè stesso	nel quale striscï sopra sè stesso	as printed
+426	chapter XIII	dicesi per ciò ellittico, iperbolico o parabolico secondo	dicesi per ciò \emph{ellittico, iperbolico o parabolico} secondo	italics as printed
+426	chapter XIII	il movimento dicesi lossodromico.	il movimento dicesi \emph{lossodromico}.	italics as printed
+426	chapter XIII	che supponiamo unimodulare, osserviamo	che supponiamo \emph{unimodulare}, osserviamo	italics as printed
+427	chapter XIII	cioè non lossodromico. E	cioè \emph{non lossodromico}. E	italics as printed
+427	chapter XIII	subisce la sostituzione stessa (e \(\xi-i\zeta\) la coniugata), avremo:	subisce la sostituzione stessa \(\begin{pmatrix}\alpha,&\beta\\ \gamma,&\delta\end{pmatrix}\), avremo:	as printed
+428	chapter XIII	2\log\delta.\] D'altronde	2\log\delta.\] D'altronde	new paragraph in the print
+432	chapter XIII	Il risultato testé conseguito	Il risultato testè conseguito	as printed
+430	chapter XIII	a partire dal punto \((x'_i)\), avremo \Folio{431}	a partire dal punto \Folio{431}\((x'_i)\), avremo	page mark
+443	chapter XIII	\[x_0=\frac{\sum_r y_r^2+\frac14}{\sum_r y_r^2-\frac14}, \qquad x_r=\frac{y_r}{\sum_i y_i^2-\frac14}. \tag{II}\]	\[x_0=\frac{\sum_i y_i^2+\frac14}{\sum y_i^2-\frac14}, \qquad x_r=\frac{y_r}{\sum_i y_i^2-\frac14}. \tag{II}\]	as printed
+443	chapter XIII	\[x_0=\frac{\frac14-\sum_r y_r^2}{\frac14+\sum_r y_r^2}, \qquad x_r=\frac{y_r}{\frac14+\sum_i y_i^2}, \tag{I}\]	\[x_0=\frac{\frac14-\sum_i y_i^2}{\frac14+\sum_i y_i^2}, \qquad x_r=\frac{y_r}{\frac14+\sum_i y_i^2}, \tag{I}\]	as printed
+442	chapter XIII	\[\frac{\partial^2x}{\partial y_i\partial y_k}=\sum_t\Cb{ik}{t}_a\frac{\partial x}{\partial y_t}+a_{ik}x, \tag{A''}\]	\[\frac{\partial^2x}{\partial y_i\partial y_k}=\sum_l\Cb{ik}{l}_{a}\frac{\partial x}{\partial y_l}+a_{ik}x, \tag{A''}\]	as printed
+442	chapter XIII	=a_{ik}	=a_{il}\text{\Sic{p442b}}	as printed
+442	chapter XIII	\[\frac{\partial^2x}{\partial y_i\partial y_k}= \sum_t\Cb{ik}{t}_a\frac{\partial x}{\partial y_t}-a_{ik}x. \tag{A'}\]	\[\frac{\partial^2x}{\partial y_i\partial y_k}=\sum_l\Cb{ik}{l}_{a}\frac{\partial x}{\partial y_l}-a_{ik}x. \tag{A'}\]	as printed
+441	chapter XIII	\sum_{h,k}a_{hk}\,dy_h\,dy_k	\sum_{i,k}a_{ik}\,dy_i\,dy_k	as printed
+441	chapter XIII	\sum_{h,k}a_{hk}\,dy_h\,dy_k	\sum_{i,k}a_{ik}\,dy_i\,dy_k	as printed
+440	chapter XIII	\[\sum_{r,s}a'_{rs}\,du_r\,du_s\]	\[\sum_{r,r}a'_{rs}\,du_r\,du_s\text{\Sic{p440d}}\]	as printed
+440	chapter XIII	\[\sum_i\xi_i\frac{d^2\xi_i}{dt^2}-\xi_0\frac{d^2\xi_0}{dt^2} =-\sum_i\left(\frac{d\xi_i}{dt}\right)^2+\left(\frac{d\xi_0}{dt}\right)^2,\]	\[\sum\xi_i\frac{d^2\xi_i}{dt}\text{\Sic{p440b}}-\xi_0\frac{d^2\xi_0}{dt^2}=-\sum_i\left(\frac{d\xi_i}{dt}\right)^2+\left(\frac{d\xi_0}{dt}\right)^2,\]	as printed
+440	chapter XIII	\[\sum_i\xi_i\frac{d\xi_i}{dt}-\xi_0\frac{d\xi_0}{dt}=0,\]	\[\sum\xi_i\frac{d\xi_i}{dt}-\xi_0\frac{d\xi_0}{dt}=0,\]	as printed
+440	chapter XIII	\[\sum_i\xi_i^2-\xi_0^2=1,\]	\[\sum\xi_i^2-\xi_0^2=1,\]	as printed
+440	chapter XIII	\[\begin{aligned} 1-\frac{h^2}{2}\left(\frac{d\varphi}{dt}\right)^2+\cdots &=1+h\left(\sum_i\xi_i\frac{d\xi_i}{dt}-\xi_0\frac{d\xi_0}{dt}\right) \\ &\quad +\frac{h^2}{2}\left(\sum_i\xi_i\frac{d^2\xi_i}{dt^2}-\xi_0\frac{d^2\xi_0}{dt^2}\right)+\cdots . \end{aligned} \tag{a}\]	\[\begin{aligned} 1-\frac{h^2}{2}\left(\frac{d\varphi}{dt}\right)^2+\cdots&=1+h\left(\sum\xi_i\frac{d\xi_i}{dt}-\xi_0\frac{d\xi_0}{dt}\right)\\ &\quad+\frac{h^2}{2}\left(\sum\xi_i\frac{d^2\xi_i}{dt^1}-\xi^0\frac{d^2\xi_0}{dt_2}\right)\text{\Sic{p440a}}+\cdots \end{aligned} \tag{$\alpha$}\]	as printed
+434	chapter XIII	\Somma x_i x'_i	\Somma_i x_ix'_i	as printed
+433	chapter XIII	ma nessun altro punto nell'intorno di \(S_1\)	ma nessun altro punto \emph{nell'intorno} di \(S_1\)	italics as printed
+433	chapter XIII	oltre quelli dell'\(S_1\), sono	oltre quelli dell'\(S_1\) sono	as printed
+434	chapter XIII	\Folio{434}ovvero tutti tranne uno	ovvero tutti tranne uno	page mark
+433	chapter XIII	\Omega_{xx}=x_0^2+x_1^2+x_2^2+\cdots+x_n^2,\]ovvero	\Omega_{xx}=x_0^2+x_1^2+x_2^2+\cdots+x_n^2,\] \Folio{434}ovvero	page mark
+434	chapter XIII	^2+x_1^2+x_2^2+\cdots+x_n^2.\] Il secondo caso ci ricond	¶ Il secondo caso ci riconduce	new paragraph in the print
+434	chapter XIII	\((x_i+dx_i)\), e sia	\((x_i+dx_i)\) e sia	as printed
+435	chapter XIII	diremo \(x_0,x_1,\ldots,x_n\) le \emph{coordinate di Weierstrass di punto}	diremo \(x_0,x_1,\ldots,x_n\) \emph{le coordinate di Weierstrass di punto}	italics as printed
+436	chapter XIII	proporzionali alle \(\xi_i\), e per ciò	proporzionali alle \(\xi_i\) e per ciò	as printed
+437	chapter XIII	nello spazio euclideo \(S_n\), e chiamiamo	nello spazio euclideo \(S_n\) e chiamiamo	as printed
+438	chapter XIII	Posto \[\Omega_{xx}=x_0^2-\sum_i	Posto \[\Omega_{xx}=x_0^2-\sum_i	new paragraph in the print
+438	chapter XIII	\xi_i^2-\xi_0^2=1. \tag{31*}\] L'iperpiano polare del pu	¶ L'iperpiano polare del punto	new paragraph in the print
+438	chapter XIII	esterno all'assoluto, pel quale	\emph{esterno} all'assoluto, pel quale	italics as printed
+440	chapter XIII	nella (a) dà quindi	nella \((\alpha)\) dà quindi	as printed
+440	chapter XIII	\(u_r\ (r=1,2,4)\) il secondo	\(u_r\ (r=1,2,4)\)\Sic{p440c} il secondo	as printed
+441	chapter XIII	\(\sum a_{hk}\,dy_h\,dy_k\) sarà costante ed	\(\sum a_{ik}\,dy_i\,dy_k\) \emph{sarà costante} ed	as printed
+442	chapter XIII	che i loro valori iniziali per	che i loro valori \emph{iniziali} per	italics as printed
+443	chapter XIII	Chiamiamo \(y_1,y_2,\ldots,y_n\) le \emph{coordinate di Riemann}	Chiamiamo \(y_1,y_2,\ldots,y_n\) \emph{le coordinate di Riemann}	italics as printed
+455	chapter XIII	\[x'_i-\overline{x}_i=\frac{t^2}{2R}\left(\frac{d\alpha_i}{ds}+\frac{x_i}{R}\right)+\cdots, \qquad d=R\sqrt{\Somma(x'_i-\overline{x}_i)^2},\]	\[\begin{gathered} x'_i-\overline{x}_i=\frac{t^2}{2R}\left[\frac{d\alpha_i}{ds}+\frac{x_i}{R}\right]+\cdots\\ d=R\sqrt{\Somma(x'_i-\overline{x}_i)^2}, \end{gathered}\]	as printed
+453	chapter XIII	\[ds^2=du^2+\varphi(u)dv^2.\]	\[ds^2=du^2+\varphi^2(u)\,dv^2.\]	as printed
+450	chapter XIII	\[\begin{aligned} \xi_0&=-Bx_1-Cx_2-Dx_3,\\ \xi_1&=Bx_0-Dx_2+Cx_3,\\ \xi_2&=Cx_0+Dx_1-Bx_3,\\ \xi_3&=Dx_0-Cx_1+Bx_2, \end{aligned}\]	\[\left\{\begin{aligned} \xi_0&=-Bx_1-Cx_2-Dx_3\\ \xi_1&=Bx_0-Dx_2+Cx_3\\ \xi_2&=Cx_0+Dx_1-Bx_3\\ \xi_3&=Dx_0-Cx_1+Bx_2, \end{aligned}\right.\]	as printed
+448	chapter XIII	\[MS'=S, \qquad M=SS'^{-1}.\]	\[MS'=S, \qquad M=SS'^{-1}\quad\text{c. d. d.}\]	as printed
+446	chapter XIII	\[p=\frac\delta R.\]	\[\varphi=\frac\delta R.\]	as printed
+446	chapter XIII	\[\cos p=A,\]	\[\cos\varphi=A,\]	as printed
+446	chapter XIII	\[\cos p=\Somma\xi_i\xi'_i\]	\[\cos\varphi=\Somma\xi\xi'\]	as printed
+446	chapter XIII	\[\begin{aligned} \xi'_0&=A\xi_0-B\xi_1-C\xi_2-D\xi_3,\\ \xi'_1&=B\xi_0+A\xi_1-D\xi_2+C\xi_3,\\ \xi'_2&=C\xi_0+D\xi_1+A\xi_2-B\xi_3,\\ \xi'_3&=D\xi_0-C\xi_1+B\xi_2+A\xi_3. \end{aligned}\]	\[\left\{\begin{aligned} \xi'_0&=A\xi_0-B\xi_1-C\xi_2-D\xi_3\\ \xi'_1&=B\xi_0+A\xi_1-D\xi_2+C\xi_3\\ \xi'_2&=C\xi_0+D\xi_1+A\xi_2-B\xi_3\\ \xi'_3&=D\xi_0-C\xi_1+B\xi_2+A\xi_3. \end{aligned}\right. \tag{III'}\]	as printed
+445	chapter XIII	\[a_{00}a_{21}+a_{20}a_{11}=0, \qquad a_{30}^2+a_{00}^2=a_{21}^2+a_{31}^2,\]	\[\begin{gathered} a_{20}a_{21}+a_{30}a_{31}=0\\ a_{20}^2+a_{30}^2=a_{21}^2+a_{31}^2, \end{gathered}\]	as printed
+445	chapter XIII	esse sono \emph{le coordinate del punto in cui si trasporta il punto \((1,0,0,0)\) dopo lo scorrimento}.	\emph{esse sono le coordinate del punto in cui si trasporta il punto \((1,0,0,0)\) dopo lo scorrimento.}	italics as printed
+446	chapter XIII	trasformazione delle coordinate di piano\Sic{p446}	trasformazione delle coordinate di piane\Sic{p446}	as printed
+446	chapter XIII	per le (III), (III)	per le (III), (III')	as printed
+446	chapter XIII	per l'angolo \(p\) di due piani	per l'angolo \(\varphi\) di due piani	as printed
+446	chapter XIII	e dalle (III) risulta	e dalle (III') risulta	as printed
+446	chapter XIII	tratto costante \(\delta=R\arc\cos A\) ed	tratto costante \(\frac\delta R=\arc\cos A\) ed	as printed
+446	chapter XIII	angolo costante \(p=\frac\delta R\)	angolo costante \(\varphi=\frac\delta R\)	as printed
+447	chapter XIII	col nome di \emph{scorrimenti destrorsi o sinistrorsi}	col nome di scorrimenti \emph{destrorsi} o \emph{sinistrorsi}	italics as printed
+447	chapter XIII	Il gruppo continuo di movimenti non può	Il gruppo \emph{continuo} di movimenti non può	italics as printed
+447	chapter XIII	altro adunque che un'omografia biassiale avente	altro adunque che un'\emph{omografia biassiale} avente	italics as printed
+448	chapter XIII	un sottogruppo invariante a tre	un sottogruppo \emph{invariante} a tre	italics as printed
+448	chapter XIII	si trasporti in \(g'_3\); se	si trasporti in \(\overline g_3\); se	as printed
+448	chapter XIII	lasci fisse le generatrici \(g'_1,g'_2\) e porti \(g'_3\) in	lasci fisse le generatrici \(g_1,g_2\) e porti \(\overline g_3\) in	as printed
+448	chapter XIII	importante nozione di parallelismo di due	importante nozione di \emph{parallelismo} di due	italics as printed
+448	chapter XIII	lezioni litografate del Klein:	lezioni litografate del \textsc{Klein}:	as printed
+448	chapter XIII	Se, \Folio{449}come per	Se \Folio{449}come per	as printed
+449	chapter XIII	geometria euclidea: molte delle	geometria euclidea; molte delle	as printed
+449	chapter XIII	in due specie: parallelismo destrorso e sinistrorso; da	in due specie: \emph{parallelismo destrorso} o \emph{sinistrorso}; da	as printed
+449	chapter XIII	quadrante \(\frac\pi2R\) dalla data.	quadrante \(\frac{\pi R}2\) dalla retta.	as printed
+450	chapter XIII	p. e. destrorso, che non	p. e. \emph{destrorso}, che non	italics as printed
+450	chapter XIII	saranno parallele sinistrorse.	saranno parallele \emph{sinistrorse}.	italics as printed
+450	chapter XIII	da una medesima retta \(p\) esse formano con \(p\) nei	da una medesima retta \(\rho\) esse formano con \(\rho\) nei	as printed
+450	chapter XIII	la \(p\) scorrerà in sè	la \(\rho\) scorrerà in sè	as printed
+450	chapter XIII	La retta individua due scorrimenti di ampiezza \(=\frac\pi2R\), l'uno	La retta \(r\) individua due scorrimenti di ampiezza \(=\frac{\pi R}2\) l'uno	as printed
+451	chapter XIII	1+Bx_2, \end{aligned}\right.\] ¶ \Folio{451}le quali risolute	joined	one paragraph in the print
+452	chapter XIII	che dalla distanza \(d\) del punto	che dalla distanza \(\delta\) del punto	as printed
+452	chapter XIII	con un movimento dello spazio possiamo	con un \emph{movimento} dello spazio possiamo	italics as printed
+452	chapter XIII	=-\sen\left(\frac dR\right).\] L'angolo \(\Omega\) delle	¶ L'angolo \(\Omega\) delle due parallele,	new paragraph in the print
+453	chapter XIII	tirate da un punto ad una retta, dipende	tirate da un medesimo punto \(P\) ad una retta \(r\), dipende	as printed
+453	chapter XIII	come per \(d=\frac\pi2R\), le	come per \(d=\frac{\pi R}2\), le	as printed
+453	chapter XIII	pel teorema al §. 104 (pag. 231)	pel teorema al §. 104, (pag. 231)	as printed
+453	chapter XIII	Ma poichè le linee \(v=\text{costante}\) sono geodetiche, sarà \(\varphi(u)=\) costante	Ma poichè le linee \(u=\text{costante}\) sono geodetiche, sarà \(\varphi(u)=\text{costante}\)	as printed
+453	chapter XIII	ortogonali \(c\) delle generatrici	ortogonali \(t\) delle generatrici	as printed
+453	chapter XIII	ortogonali \((c)\) dalle generatrici	ortogonali \((t)\) dalle generatrici	as printed
+453	chapter XIII	le \((c)\) stesse	le \((t)\) stesse	as printed
+453	chapter XIII	retta \(r\), non appartenente alla congruenza	retta \(\gamma\), non \Folio{454}appartenente alla congruenza	page mark
+454	chapter XIII	in sè \Folio{454}medesima, fra	in sè medesima, fra	page mark
+454	chapter XIII	generatrici \((g)(r)\) parallele	generatrici \((g)(\gamma)\) parallele	as printed
+454	chapter XIII	\((g_1,g_2),(r_1,r_2)\) i lati	\((g_1,g_2),(\gamma_1,\gamma_2)\) i lati	as printed
+454	chapter XIII	che diciamo gli assi della superficie	che diciamo gli \emph{assi} della superficie	italics as printed
+454	chapter XIII	non sono altro che \Folio{455}le linee	non sono altro che le linee	page mark
+454	chapter XIII	\subsection*{§. 201.	\Folio{455} \subsection*{§. 201.	page mark
+456	chapter XIII	direzione della binormale alla curva	direzione della \emph{binormale} alla curva	italics as printed
+446	chapter XIII	\((\xi'_0,\xi'_1,\xi'_2,\xi'_3)\)	\((\xi'_4,\xi'_1,\xi'_2,\xi'_3)\)\Sic{p446a}	as printed
+455	chapter XIII	d=R\sqrt{\Somma(x'_i-\overline{x}_i)^2}	d=R\sqrt{\Somma(x'_i-x_i)^2}\text{\Sic{p455}}	as printed
+446	chapter XIII	per le (III), (III')	per le (III), (III)')\Sic{p446b}	as printed
+450	chapter XIII	\((\xi)\) in \((-x)\)	\((\xi)\) in \((x)\)	as printed
+	chapter X	form of the chapter line	as in the other chapters	one form
+	chapter XII	form of the chapter line	as in the other chapters	one form
+	chapter XIV	form of the chapter line	as in the other chapters	one form
+458	chapter XIII	\[x_0^2-\sum x_i^2=1, \quad \sum\alpha_i^2-\alpha_0^2=1, \quad \sum\xi_i^2-\xi_0^2=1, \quad \sum\lambda_i^2-\lambda_0^2=1,\]	\[x_0^2-\sum x_i^2=1, \quad \sum\alpha_i^2-\alpha_0^2=1, \quad \sum\xi_i^2-\xi_i^2\text{\Sic{p458b}}=1, \quad \sum\lambda_i^2-\lambda_0^2=1,\]	as printed
+458	chapter XIII	\[\frac{dx_i}{ds}=\frac{\alpha_i}{R}, \qquad \frac{d\alpha_i}{ds}=\frac{\xi_i}{\rho}+\frac{x_i}{R}, \qquad \frac{d\xi_i}{ds}=-\frac{\alpha_i}{\rho}-\frac{\lambda_i}{T}, \qquad \frac{d\lambda_i}{ds}=\frac{\xi_i}{T}, \tag{49*}\]	\[\frac{dx_i}{ds}=\frac{\alpha_i}{R}, \qquad \frac{dx_i}{ds}\text{\Sic{p458a}}=\frac{\xi_i}{\rho}+\frac{x_i}{R}, \qquad \frac{d\xi_i}{ds}=-\frac{\alpha_i}{\rho}-\frac{\lambda_i}{T}, \qquad \frac{d\lambda_i}{ds}=\frac{\xi_i}{T}, \tag{49*}\]	as printed
+457	chapter XIII	\[\frac{dx_i}{ds}=\frac{\alpha_i}{R}, \qquad \frac{d\alpha_i}{ds}=\frac{\xi_i}{\rho}-\frac{x_i}{R}, \qquad \frac{d\xi_i}{ds}=-\frac{\alpha_i}{\rho}-\frac{\lambda_i}{T}, \qquad \frac{d\lambda_i}{ds}=\frac{\xi_i}{T}, \qquad i=0,1,2,3. \tag{49}\]	\[\begin{gathered}\frac{dx_i}{ds}=\frac{\alpha_i}{R}, \qquad \frac{d\alpha_i}{ds}=\frac{\xi_i}{\rho}-\frac{x_i}{R}, \qquad \frac{d\xi_i}{ds}=-\frac{\alpha_i}{\rho}-\frac{\lambda_i}{T}, \qquad \frac{d\lambda_i}{ds}=\frac{\xi_i}{T}\\ i=0,1,2,3.\end{gathered} \tag{49}\]	as printed
+458	chapter XIII	la nota di A. Bazzaroni:	la nota di A. \textsc{Razzaboni}:	as printed
+458	chapter XIII	per individuare i punti di \(S\) prendiamo	per individuare i punti di \(S\)\Sic{p458c} prendiamo	as printed
+459	chapter XIII	coll'osservare le formole (48) di Frenet	coll'osservare le formole (48)\Sic{p459} di Frenet	as printed
+459	chapter XIII	dello scorrimento destrorso relativo ad una binormale	dello scorrimento \emph{destrorso} relativo ad una binormale	italics as printed
+468	chapter XIV	\[\sum_{r,s=1}^{n}\left(b_{rs}-\frac{\partial x}{\partial u_r}\frac{\partial x}{\partial u_s}\right)du_r\,du_s\]	\[\sum_{r,s}^{1\ldots n}\left(b_{rs}-\frac{\partial x}{\partial u_r}\frac{\partial x}{\partial u_s}\right)du_r\,du_s\]	as printed
+468	chapter XIV	\[dx_0^2+dx_1^2+\cdots+dx_n^2 =\sum_{r,s=1}^{n}b_{rs}\,du_r\,du_s.\]	\[dx_0^2+dx_1^2+\cdots+dx_n^2=\sum_{v,s}^{1\ldots n}\text{\Sic{p468b}}\,b_{rs}\,du_r\,du_s.\]	as printed
+468	chapter XIV	\[\sum_{r,s=1}^{n} b_{rs}\,du_r\,du_s\]	\[\sum_{r,s}^{1\ldots n}b_{rs}\,du_r\,du_s\]	as printed
+464	chapter XIV	\[\sum_{r,s=1}^{n} b_{rs}\,du_r\,du_s,\qquad \sum_{r,s=1}^{n} \Omega_{rs}\,du_r\,du_s,\]	\[\sum_{r,s}^{1\ldots n}b_{rs}\,du_r\,du_s, \qquad \sum_{r,s}^{1\ldots n}\Omega_{rs}\,du_r\,du_s\]	as printed
+464	chapter XIV	\[x_\nu=\int\sum_r p_\nu^{(r)}du_r,\qquad (\nu=0,2,\ldots,n), \tag{1}\]	\[x_\nu=\int\sum_rp_\nu^{(r)}\,du_r\quad(\nu=0,1,2,\ldots n), \tag{1}\]	as printed
+464	chapter XIV	\[\sum_r p_\nu^{(r)}du_r,\qquad \nu=0,1,2,\ldots,n,\]	\[\sum_rp_\nu^{(r)}\,du_r\quad(\nu=0,2,\ldots n)\text{\Sic{p464b}},\]	as printed
+464	chapter XIV	\[\sum_\nu p_\nu^{(r)}p_\nu^{(s)}=b_{rs},\qquad \sum_\nu p_\nu^{(r)}X_\nu=0,\qquad \sum_\nu X_\nu^2=1.\]	\[\begin{gathered}\Somma_\nu p_\nu^{(r)}p_\nu^{(s)}=b_{rs}\\ \Somma_\nu p_\nu^{(r)}X_\nu=0\\ \Somma_\nu X_\nu^2=1.\end{gathered}\]	as printed
+464	chapter XIV	\[p_\nu^{(1)},p_\nu^{(2)},\ldots,p_\nu^{(n)},X_\nu,\qquad (\nu=0,1,2\ldots n)\]	\[p_\nu^{(1)},p_\nu^{(2)},\ldots,p_\nu^{(2)}\text{\Sic{p464a}},X_\nu\quad(\nu=0,1,2\ldots n)\]	as printed
+463	chapter XIV	\[\left\{ \begin{aligned} \frac{\partial\beta_{rs}}{\partial u_t} &=\sum_\ell\Cb{rt}{\ell}_b\beta_{\ell s} +\sum_\ell\Cb{st}{\ell}_b\beta_{r\ell} +\Omega_{rt}\alpha_s+\Omega_{st}\alpha_r,\\ \frac{\partial\alpha_r}{\partial u_s} &=\sum_t\Cb{rs}{t}_b\alpha_t -\sum_{\lambda,\mu}B_{\lambda\mu}\Omega_{\mu s}\beta_{r\lambda} +\Omega_{rs}\gamma,\\ \frac{\partial\gamma}{\partial u_s} &=-2\sum_{\lambda,\mu}B_{\lambda\mu}\Omega_{\mu s}\alpha_\lambda. \end{aligned}\right.\]	\[\left\{ \begin{aligned} \frac{\partial\beta_{rs}}{\partial u_t}&=\sum_l\Cb{rt}{l}\beta_{sl}+\sum_l\Cb{st}{l}\beta_{rl}+\Omega_{rt}\alpha_s+\Omega_{st}\alpha_r\\ \frac{\partial\alpha_r}{\partial u_s}&=\sum_l\Cb{rs}{l}\alpha_l-\sum_{\lambda,\mu}B_{\lambda\mu}\Omega_{\lambda s}\beta_{r\mu}+\Omega_{rs}\gamma\\ \frac{\partial\gamma}{\partial u_s}&=-2\sum_{\lambda,\mu}B_{\lambda\mu}\Omega_{\lambda s}\alpha_\mu. \end{aligned}\right.\]	as printed
+463	chapter XIV	\[\sum_\nu X_\nu^2-1=\gamma,\]	\[\Somma_\nu X_\nu^2-1=\gamma,\]	as printed
+463	chapter XIV	\[\sum_\nu p_\nu^{(r)}X_\nu=\alpha_r,\quad r=1,2,\ldots,n,\]	\[\Somma_\nu p_\nu^{(r)}X_\nu=\alpha_r,\quad r=1,2,\ldots n\]	as printed
+463	chapter XIV	\[\sum_\nu p_\nu^{(r)}p_\nu^{(s)}-b_{rs}=\beta_{rs},\quad r,s=1,2,\ldots,n,\]	\[\Somma_\nu p_\nu^{(r)}p_\nu^{(s)}-b_{rs}=\beta_{rs},\quad\text{per }r,s=1,2,\ldots n\]	as printed
+463	chapter XIV	\[p_\nu^{(1)},p_\nu^{(2)},\ldots,p_\nu^{(n)},X_\nu,\qquad \nu=0,1,2\ldots n,\]	\[p_\nu^{(1)},p_\nu^{(2)},\ldots,p_\nu^{(n)},X_\nu\quad(\nu=0,1,2\ldots n)\]	as printed
+463	chapter XIV	\[\left\{ \begin{aligned} dp^{(r)}&=\sum_s\left(\sum_t\Cb{rs}{t}_b p^{(t)}+\Omega_{rs}X\right)du_s,\\ dX&=-\sum_s\left(\sum_{\lambda,\mu}B_{\lambda\mu}\Omega_{\mu s}p^{(\lambda)}\right)du_s. \end{aligned}\right. \tag{\(\alpha\)}\]	\[\left\{ \begin{aligned} dp^{(r)}&=\sum_s\left(\sum_l\Cb{rs}{l}_{b}p^{(l)}+\Omega_{rs}X\right)du_s\\ dX&=-\sum_s\left(\sum_{\lambda,\mu}B_{\lambda\mu}\Omega_{\lambda s}p^{(\mu)}\right)du_s. \end{aligned}\right. \tag{$\alpha$}\]	as printed
+462	chapter XIV	\[\Omega_{rs}=\sum_\nu X_\nu \frac{\partial^2x_\nu}{\partial u_r\,\partial u_s} =-\sum_\nu\frac{\partial X_\nu}{\partial u_r}\frac{\partial x_\nu}{\partial u_s}. \tag{D}\]	\[\Omega_{rs}=\Somma_\nu X_\nu\frac{\partial^2x_\nu}{\partial u_r\partial u_s}=-\Somma_\nu\frac{\partial X_\nu}{\partial u_r}\frac{\partial x_\nu}{\partial u_s}. \tag{D}\]	as printed
+462	chapter XIV	\[\left\{ \begin{aligned} \sum_\nu X_\nu\frac{\partial x_\nu}{\partial u_r}&=0 \quad (r=1,2,\ldots,n),\\ \sum_\nu X_\nu^2&=1, \end{aligned}\right. \tag{C}\]	\[\left\{ \begin{aligned} &\Somma_\nu X_\nu\frac{\partial x_\nu}{\partial u_r}=0\quad(r=1,2,\ldots n)\\ &\Somma_\nu X_\nu^2=1 \end{aligned}\right. \tag{C}\]	as printed
+462	chapter XIV	\[\frac{\partial^2 x}{\partial u_r\,\partial u_s} =\sum_t\Cb{rs}{t}_b \frac{\partial x}{\partial u_t}+\Omega_{rs}X,\qquad r,s=1,2,3\ldots n \tag{A}\]	\[\frac{\partial^2x}{\partial u_r\partial u_s}=\sum_l\Cb{rs}{l}_{b}\frac{\partial x}{\partial u_l}+\Omega_{rs}X \qquad r,s=1,2,3\ldots n \tag{A}\]	as printed
+462	chapter XIV	\[\frac{\partial\Omega_{\alpha\beta}}{\partial u_\gamma} -\frac{\partial\Omega_{\alpha\gamma}}{\partial u_\beta} +\sum_t\Cb{\alpha\beta}{t}_b\Omega_{\gamma t} -\sum_t\Cb{\alpha\gamma}{t}_b\Omega_{\beta t}=0 \tag{II}\]	\[\frac{\partial\Omega_{\alpha\beta}}{\partial u_\gamma}-\frac{\partial\Omega_{\alpha\gamma}}{\partial u_\beta}+\sum_t\Cb{\alpha\beta}{t}_{b}\Omega_{\gamma t}-\sum_t\Cb{\alpha\gamma}{t}\Omega_{\beta t}=0 \tag{II}\]	as printed
+461	chapter XIV	\[\sum_{r,s=1}^{n} b_{rs}\,du_r\,du_s,\qquad \sum_{r,s=1}^{n} \Omega_{rs}\,du_r\,du_s\]	\[\sum_{i,k}b_{ik}\,du_i\,du_k, \qquad \sum_{i,k}\Omega_{ik}\,du_i\,du_k\]	as printed
+461	chapter XIV	\[D^2=\sum_i (x_i-x_i')^2.\]	\[D^2=\Somma_i(x_i-x'_i)^2.\]	as printed
+461	chapter XIV	\[ds^2=\sum_{i=0}^{n} dx_i^2,\]	\[ds^2=\Somma_i^{0\ldots n}dx_i^2,\]	as printed
+461	chapter XIV	topics in quotation marks	without	as printed
+461	chapter XIV	fra due punti \((x_i)\), \((x'_i)\) è data	fra due punti \((x_i)(x'_i)\) è data	as printed
+461	chapter XIV	ed \Folio{462}\(\Omega\) saranno	ed \(\Omega\) \Folio{462}saranno	page mark
+463	chapter XIV	sistema di equazioni lineari ed omogenee ai	sistema di \emph{equazioni lineari} ed \emph{omogenee} ai	italics as printed
+464	chapter XIV	nelle \(x_\nu\), nelle formole	nelle \(x_\nu\) nelle formole	as printed
+465	chapter XIV	\(S_{n+1}\), è necessario	\(S_{n+1}\) è necessario	as printed
+465	chapter XIV	salvo il caso in cui tutti i minori di terzo ordine nel determinante \(|\Omega_{rs}|\) delle \(\Omega\) si annullino.	\emph{salvo il caso in cui tutti i minori di terzo ordine nel determinante \(|\Omega_{rs}|\) delle \(\Omega\) si annullino.}	italics as printed
+466	chapter XIV	\(A_{rs}\), \((r,s=1,2,3)\) i suoi	\(A_{rs}\ (r,s=1,2,3)\) i suoi	as printed
+467	chapter XIV	L'unico possibile caso	L'unico \emph{possibile} caso	italics as printed
+468	chapter XIV	le \(\Omega_{rs}\), appena note	le \(\Omega_{rs}\) appena note	as printed
+468	chapter XIV	anche delle equazioni (II) di Gauss, vediamo	anche delle equazioni (II) di Gauss\Sic{p468a}, vediamo	as printed
+468	chapter XIV	di \(u_1,u_2,\ldots,u_n\), in guisa	di \(u_1,u_2,\ldots,u_n\) in guisa	as printed
+480	chapter XIV	\[\sum_\nu (x_\nu-a_\nu)^2=R^2.\]	\[\Somma(x_\nu-a_\nu)^2=R^2.\]	as printed
+480	chapter XIV	\[W=R+\sum_\nu a_\nu X_\nu, \tag{16}\]	\[W=R+\Somma_\nu a_\nu X_\nu, \tag{16}\]	as printed
+479	chapter XIV	\[\rho_1+\rho_2+\cdots+\rho_n =\sum_{r,k}B'_{rk}W_{rk}+W\sum_{r,k}B'_{rk}b'_{rk},\]	\[\rho_1+\rho_2+\cdots+\rho_n=\sum_{i,k}B'_{ik}W_{ik}+W\sum_{i,k}B'_{ik}b'_{ik},\]	as printed
+479	chapter XIV	\[\frac{\partial^2W}{\partial u_i\,\partial u_k} =\sum_t\Cb{ik}{t}_{b'} \frac{\partial W}{\partial u_t}-b'_{ik}W-\Omega_{ik},\]	\[\frac{\partial^2W}{\partial u_i\partial u_k}=\sum_l\Cb{ik}{l}_{b'}\frac{\partial W}{\partial u_l}-b'_{ik}W-\Omega_{ik},\]	as printed
+478	chapter XIV	b'_{ki}	b'_{ik}	as printed
+478	chapter XIV	\sum_\nu	\Somma_\nu	as printed
+478	chapter XIV	\sum_\nu	\Somma_\nu	as printed
+478	chapter XIV	\[\rho_1+\rho_2+\cdots+\rho_n=-\sum_{r,k}B'_{rk}\Omega_{rk}. \tag{10}\]	\[\rho_1+\rho_2+\cdots+\rho_n=-\sum_{i,k}B'_{ik}\Omega_{ik}. \tag{10}\]	as printed
+477	chapter XIV	\[\sum_i\Omega_{ki}\,du_i+\rho\sum_i b'_{ki}\,du_i=0,\qquad k=1,2,\ldots,n. \tag{8}\]	\[\sum_i\Omega_{ik}\,du_i+\rho\sum_ib'_{ii}\text{\Sic{p477b}}\,du_i=0\qquad k=1,2,\ldots n. \tag{8}\]	as printed
+477	chapter XIV	\[\frac{\partial B'_{rk}}{\partial u_i} =-\sum_tB'_{rt}\Cb{it}{k}_{b'} -\sum_tB'_{kt}\Cb{it}{r}_{b'},\]	\[\frac{\partial B'_{rk}}{\partial u_l}=-\sum_tB'_{rt}\Cb{lt}{k}_{b'}-\sum_tB'_{kt}\Cb{lt}{r}_{b'},\]	as printed
+477	chapter XIV	\[\frac{\partial}{\partial u_i}\sum_{r,k}B'_{rk}\Omega_{lk}\frac{\partial X_\nu}{\partial u_r} -\frac{\partial}{\partial u_l}\sum_{r,k}B'_{rk}\Omega_{ik}\frac{\partial X_\nu}{\partial u_r}=0, \tag{c}\]	\[\frac{\partial}{\partial u_l}\sum_{r,k}B'_{rk}\Omega_{ik}\frac{\partial X_\nu}{\partial u_r}-\frac{\partial}{\partial u_i}\sum B'_{rk}\Omega_{lk}\frac{\partial X_\nu}{\partial u_r}=0, \tag{c}\]	as printed
+476	chapter XIV	\[\sum_\nu X_\nu\frac{\partial x_\nu}{\partial u_i}=0,\quad \sum_\nu X_\nu\frac{\partial X_\nu}{\partial u_k}=0,\quad \sum_\nu X_\nu^2=1,\]	\[\Somma X_\nu\frac{\partial x_\nu}{\partial u_i}=0,\quad \Somma_\nu X_\nu\frac{\partial X_\nu}{\partial u_k}=0,\quad \Somma_\nu X_\nu^2=1,\]	as printed
+476	chapter XIV	\[-\sum_\nu\frac{\partial x_\nu}{\partial u_i}\frac{\partial X_\nu}{\partial u_k}=\Omega_{ik},\qquad \sum_\nu\frac{\partial X_\nu}{\partial u_r}\frac{\partial X_\nu}{\partial u_k}=b'_{rk},\]	\[-\Somma_\nu\frac{\partial x_\nu}{\partial u_i}\frac{\partial X_\nu}{\partial u_k}=\Omega_{ik},\qquad \Somma_\nu\frac{\partial X_\nu}{\partial u_r}\frac{\partial X_\nu}{\partial u_k}=b'_{rk}\]	as printed
+475	chapter XIV	\[\frac{\partial\Omega_{ik}}{\partial u_l} -\frac{\partial\Omega_{il}}{\partial u_k} +\sum_t\Cb{ik}{t}_{b'}\Omega_{lt} -\sum_t\Cb{il}{t}_{b'}\Omega_{kt}=0 . \tag{II*}\]	\[\frac{\partial\Omega_{ik}}{\partial u_l}-\frac{\partial\Omega_{il}}{\partial u_k}+\sum_t\Cb{ik}{t}_{b'}\Omega_{lt}-\sum\Cb{il}{t}_{b'}\Omega_{kt}=0. \tag{II*}\]	as printed
+475	chapter XIV	\[\frac{\partial\Omega_{ki}}{\partial u_l} =\sum_t\Cb{kl}{t}_{b}\Omega_{it} +\sum_t\Cb{il}{t}_{b'}\Omega_{kt}. \tag{b}\]	\[\frac{\partial\Omega_{ik}}{\partial u_l}=\sum_t\Cb{kl}{t}_{b}\Omega_{it}+\sum_t\Cb{il}{t}_{b'}\Omega_{kt}.\Fm \tag{b}\] \Ft{Queste non sono altro che le formole di Weingarten (V. nota a piè di pagina 156) estese ad un numero qualunque di dimensioni.}	formula and author's note as printed
+475	chapter XIV	\[\Omega_{ik}=-\sum_\nu\frac{\partial x_\nu}{\partial u_i}\frac{\partial X_\nu}{\partial u_k} =-\sum_\nu\frac{\partial x_\nu}{\partial u_k}\frac{\partial X_\nu}{\partial u_i}.\]	\[\Omega_{ik}=-\Somma\frac{\partial x}{\partial u_i}\frac{\partial X}{\partial u_k}=-\Somma\frac{\partial x}{\partial u_k}\frac{\partial X}{\partial u_i}.\]	as printed
+475	chapter XIV	\[\frac{\partial^2X}{\partial u_i\,\partial u_k} =\sum_t\Cb{ik}{t}_{b'} \frac{\partial X}{\partial u_t}-b'_{ik}X, \tag{A*}\]	\[\frac{\partial^2X}{\partial u_i\partial u_k}=\sum_l\Cb{ik}{l}_{b'}\frac{\partial X}{\partial u_k}-b'_{kl}X\text{\Sic{p475b}}, \tag{A*}\]	as printed
+475	chapter XIV	\[b'_{rs}=\sum_{\lambda,\mu}B_{\lambda\mu}\Omega_{\lambda r}\Omega_{\mu s}. \tag{7}\]	\[b'_{rs}=\sum_{i,k}B_{ik}\Omega_{ir}\Omega_{ks}. \tag{7}\]	as printed
+474	chapter XIV	\[b'_{rs}=\sum_\nu\frac{\partial X_\nu}{\partial u_r}\frac{\partial X_\nu}{\partial u_s}. \tag{6}\]	\[b'_{rs}=\Somma_\nu\frac{\partial X_\nu}{\partial u_r}\frac{\partial X_\nu}{\partial u_s}. \tag{6}\]	as printed
+474	chapter XIV	\[ds'^2=\sum_{r,s=1}^{n}b'_{rs}\,du_r\,du_s \tag{5}\]	\[ds'^2=\sum_{r,s}b'_{rs}\,du_r\,du_s \tag{5}\]	as printed
+473	chapter XIV	\[\overline{ds}^{\,2}=d\rho_1^2+\sum_{r,s=2}^{n}\alpha_{rs}\,du_r\,du_s,\]	\[\overline{ds}^{\,2}=d\rho_1^2+\sum_{i,k}^{2\ldots n}\alpha_{ik}\,du_i\,du_k,\]	as printed
+473	chapter XIV	+\sum_\nu	+\Somma	as printed
+472	chapter XIV	\[\sum_s b_{ks}\,du_s+\rho\sum_s\Omega_{ks}\,du_s=0,\]	\[\sum_sb_{ks}\,du_s+\rho\sum_s\Omega_{ks}\,du\text{\Sic{p472c}}=0,\]	as printed
+472	chapter XIV	\[\sum_r\frac{\partial X_r}{\partial u_s}\frac{\partial x_r}{\partial u_k}=-\Omega_{sk},\]	\[\Somma_r\frac{\partial X_r}{\partial u_s}\frac{\partial x_r}{\partial u_k}=-\Omega_{rk}\text{\Sic{p472b}},\]	as printed
+472	chapter XIV	\[\sum_r\frac{\partial x_r}{\partial u_s}\frac{\partial x_r}{\partial u_k}=b_{sk},\]	\[\Somma_r\frac{\partial x_r}{\partial u_s}\frac{\partial x_r}{\partial u_k}=b_{rk}\text{\Sic{p472a}}\]	as printed
+470	chapter XIV	\[R_1^2=\frac1{K_0},\]	\[R_i^2=\frac1{K_0}\]	as printed
+470	chapter XIV	\[R_1R_2=\frac1{K_0},\qquad R_1R_3=\frac1{K_0},\qquad R_2R_3=\frac1{K_0}\]	\[R_iR_k=\frac1{K_0},\qquad R_iR_l=\frac1{K_0},\qquad R_kR_l=\frac1{K_0}\]	as printed
+469	chapter XIV	\[(\Delta_1x)_0=\sum_i\left(\frac{\partial x}{\partial u_i}\right)^2=1-X_0^2.\]	\[(\Delta_1x_\nu)_0=\sum_i\left(\frac{\partial x_\nu}{\partial u_i}\right)^2=1-X_\nu^2.\]	as printed
+470	chapter XIV	\[\Omega_{ii}=\frac1{R_i},\]	\(\Omega_{ii}=\frac1{R_i}\)	as printed
+470	chapter XIV	possiamo rendere in un punto iniziale \(	possiamo rendere \emph{in un punto iniziale} \(	italics as printed
+472	chapter XIV	di curvatura corrispondente alla linea \(L\).	di curvatura corrispondente \emph{alla linea \(L\)}.	italics as printed
+472	chapter XIV	all'ipersuperficie \(V_n\), avremo da considerare gli \(n\) centri principali di curvatura \(m_1	all'ipersuperficie \(V_n\) avremo da considerare gli \(n\) \emph{centri principali di curvatura} \(m_1	italics as printed
+472	chapter XIV	ciascuna falda \(\Sigma_1\) dell'ipersuperficie evoluta, corrispondente al raggio principale \(\rho_1\), le	ciascuna falda \(\Sigma_i\) dell'ipersuperficie evoluta, corrispondente al raggio principale \(\rho_i\), le	as printed
+472	chapter XIV	sono geodetiche di \(\Sigma_1\), ed esse ammettono in \(\Sigma_1\) una	sono geodetiche di \(\Sigma_i\) ed esse ammettono in \(\Sigma_i\) una	as printed
+472	chapter XIV	per equazione \(\rho_1=\text{costante}\). La verifica	per equazione \(\rho_i=\text{costante}\). La verifica	as printed
+472	chapter XIV	e con \Folio{473}\(\overline{x}_\nu\) indichiamo	e con \(\overline{x}_\nu\) \Folio{473}indichiamo	page mark
+473	chapter XIV	le \(\alpha_{rs}\) essendo funzioni	le \(\alpha_{ik}\) essendo funzioni	as printed
+473	chapter XIV	sopra \(\Sigma_1\), c. è. d.	sopra \(\Sigma_1\) c. d. d.	as printed
+473	chapter XIV	(Cap. \(V\))	(Cap. V)	as printed
+474	chapter XIV	sopra \(V_n\), tiriamo	sopra \(V_n\) tiriamo	as printed
+474	chapter XIV	e perciò la (36) §. 166 ha almeno	e per ciò la (36) §. 166\Sic{p474} ha almeno	as printed
+475	chapter XIV	\Folio{475}fondamentali (B)	\Folio{475}fonmentali\Sic{p475a} (B)	as printed
+475	chapter XIV	ega_{ir}\Omega_{ks}. \tag{7}\] D'altra parte le formole	¶ D'altra parte le formole (A), applicate	new paragraph in the print
+475	chapter XIV	fondamentale \(\sum\Omega_{rs}\,du_r\,du_s\) dell'ipersuperficie \(V_n\), rispetto alla terza \(\sum b'_{rs}	fondamentale \(\sum_{r,s}\Omega_{rs}\,du_r\,du_s\) dell'ipersuperficie \(V_n\) rispetto alla terza \(\sum_{r,s}b'_{rs}	as printed
+476	chapter XIV	quadrato è infatti uguale al determinante \(\begin{vmatrix}	quadrato è infatti \(=\begin{vmatrix}	as printed
+477	chapter XIV	differenziali caratteristiche (§. 200)	differenziali caratteristiche (§. 200)\Sic{p477a}	as printed
+477	chapter XIV	i,\qquad \nu=0,1,2,\ldots,n.\] Moltiplicando queste per	¶ Moltiplicando queste per	new paragraph in the print
+478	chapter XIV	\ldots n. \tag{8}\]\Folio{478}Eliminando le \(du_i\), s	¶ Eliminando le \(du_i\)	new paragraph in the print
+479	chapter XIV	costruita rispetto a \(ds'^2\).	costruita rispetto a \(ds^2\)\Sic{p479}.	as printed
+479	chapter XIV	In particolare per la somma \(\rho_1	In particolare per la \emph{somma} \(\rho_1	italics as printed
+480	chapter XIV	ammettendo almeno, secondo le (A), le	ammettendo almeno, secondo le (A)\Sic{p480}, le	as printed
+492	chapter XIV	\[\left\{ \begin{aligned} &\frac{\partial}{\partial v}\left(\frac{D}{\sqrt{EG-F^2}}\right) -\frac{\partial}{\partial u}\left(\frac{D'}{\sqrt{EG-F^2}}\right) +\Cb{22}{2}\frac{D}{\sqrt{EG-F^2}} -2\Cb{12}{2}\frac{D'}{\sqrt{EG-F^2}} +\Cb{11}{2}\frac{D''}{\sqrt{EG-F^2}}=0,\\[0.6em] &\frac{\partial}{\partial u}\left(\frac{D''}{\sqrt{EG-F^2}}\right) -\frac{\partial}{\partial v}\left(\frac{D'}{\sqrt{EG-F^2}}\right) +\Cb{22}{1}\frac{D}{\sqrt{EG-F^2}} -2\Cb{12}{1}\frac{D'}{\sqrt{EG-F^2}} +\Cb{11}{1}\frac{D''}{\sqrt{EG-F^2}}=0 . \end{aligned} \right. \tag{VII*}\]	\[\left\{ \begin{aligned} &\frac{\partial}{\partial v}\left(\frac{D}{\sqrt{EG-F^2}}\right)-\frac{\partial}{\partial u}\left(\frac{D'}{\sqrt{EG-F^2}}\right)+\Cb{22}{2}\frac{D}{\sqrt{EG-F^2}}-2\Cb{12}{2}\frac{D'}{\sqrt{EG-F^2}}\\ &\qquad\qquad+\Cb{11}{2}\frac{D''}{\sqrt{EG-F^2}}=0\\ &\frac{\partial}{\partial u}\left(\frac{D''}{\sqrt{EG-F^2}}\right)-\frac{\partial}{\partial v}\left(\frac{D'}{\sqrt{EG-F^2}}\right)+\Cb{22}{1}\frac{D}{\sqrt{EG-F^2}}-2\Cb{12}{1}\frac{D'}{\sqrt{EG-F^2}}\\ &\qquad\qquad+\Cb{11}{1}\frac{D''}{\sqrt{EG-F^2}}=0. \end{aligned}\right. \tag{VII*}\]	lines as printed
+489	chapter XIV	\sum_r\frac{\partial x_\nu}	\sum_r^{1\ldots n-1}\frac{\partial x_\nu}	as printed
+489	chapter XIV	\[\frac{dx'_\nu}{ds} =\frac{dx_\nu}{ds}\cos\left(\frac wR\right) -\frac{d\xi_\nu}{ds}\sen\left(\frac wR\right) -\frac1R\left\{\xi_\nu\cos\left(\frac wR\right)+x_\nu\sen\left(\frac wR\right)\right\}\frac{dw}{ds}.\]	\[\frac{d'x_\nu}{ds}\text{\Sic{p489}}=\frac{dx_\nu}{ds}\cos\left(\frac wR\right)-\frac{d\xi_\nu}{ds}\sen\left(\frac wR\right)-\frac1R\left(\xi_\nu\cos\left(\frac wR\right)+x_\nu\sen\left(\frac wR\right)\right)\frac{dw}{ds}.\]	as printed
+488	chapter XIV	\[ds'^2=R^2\sum_\nu d\xi_\nu^2=\sum b'_{rs}\,du_r\,du_s. \tag{35}\]	\[ds'^2=R^2\Somma_\nu d\xi_\nu^2=\sum_\nu\text{\Sic{p488a}}\,b'_{rs}\,du_r\,du_s. \tag{35}\]	as printed
+488	chapter XIV	\[\Cb{\alpha\beta}{t}\]	\(\Cb{\alpha\beta}{t}\)	as printed
+487	chapter XIV	\[\left\{ \begin{aligned} \frac{\partial^2\xi}{\partial u_r\,\partial u_s} &=\sum_t\Cb{rs}{t}_{b'} \frac{\partial\xi}{\partial u_t} -\frac{b'_{rs}}{R^2}\xi-\frac{\Omega_{rs}}{R}x, \qquad (r,s=1,2,\ldots,n-1),\\ \frac{\partial x}{\partial u_r} &=-R\sum_{\lambda,\mu=1}^{n-1}B'_{\lambda\mu}\Omega_{\mu r} \frac{\partial\xi}{\partial u_\lambda}, \qquad (r=1,2,\ldots,n-1). \end{aligned}\right. \tag{E**}\]	\[\left\{ \begin{aligned} \frac{\partial^2\xi}{\partial u_r\partial u_s}&=\sum_l^{1\ldots n-1}\Cb{rs}{l}_{b'}\frac{\partial\xi}{\partial u_l}-\frac{b'_{rs}}{R^2}\xi-\frac{\Omega_{rs}}{R}x\quad(r,s=1,2\ldots n-1)\\ \frac{\partial x}{\partial u_r}&=-R\sum_{\lambda,\mu}^{1\ldots n-1}B'_{\lambda\mu}\Omega_{\mu r}\frac{\partial\xi}{\partial u_\lambda}\quad(r=1,2,\ldots n-1). \end{aligned}\right. \tag{E**}\]	as printed
+486	chapter XIV	\[\left\{ \begin{aligned} \frac{\partial^2x}{\partial u_r\,\partial u_s} &=\sum_t\Cb{rs}{t}_b \frac{\partial x}{\partial u_t} +\frac{b_{rs}}{R^2}x+\frac{\Omega_{rs}}{R}\xi, \qquad (r,s=1,2,\ldots,n-1),\\ \frac{\partial\xi}{\partial u_r} &=-R\sum_{\lambda,\mu=1}^{n-1}B_{\lambda\mu}\Omega_{\mu r} \frac{\partial x}{\partial u_\lambda}, \qquad (r=1,2,\ldots,n-1), \end{aligned}\right. \tag{E*}\]	\[\left\{ \begin{aligned} \frac{\partial^2x}{\partial u_r\partial u_s}&=\sum_l^{1\ldots n-1}\Cb{rs}{l}_{b}\frac{\partial x}{\partial u_l}+\frac{b_{rs}}{R^2}x+\frac{\Omega_{rs}}{R}\xi\quad(r,s=1,2\ldots n-1)\\ \frac{\partial\xi}{\partial u_r}&=-R\sum_{\lambda,\mu}^{1\ldots n-1}B_{\lambda\mu}\Omega_{\mu r}\frac{\partial x}{\partial u_\lambda}\quad(r=1,2\ldots n-1), \end{aligned}\right. \tag{E*}\]	as printed
+486	chapter XIV	\[\Omega_{rs}=R\left[\sum_i\xi_i\frac{\partial^2x_i}{\partial u_r\,\partial u_s} -\xi_0\frac{\partial^2x_0}{\partial u_r\,\partial u_s}\right] =R\left[\frac{\partial\xi_0}{\partial u_r}\frac{\partial x_0}{\partial u_s} -\sum_i\frac{\partial\xi_i}{\partial u_r}\frac{\partial x_i}{\partial u_s}\right]. \tag{32}\]	\[\Omega_{rs}=R\left[\sum_i\xi_i\frac{\partial x_i}{\partial u_r\partial u_s}\text{\Sic{p486}}-\xi_0\frac{\partial^2x_0}{\partial u_r\partial u_s}\right]=R\left[\frac{\partial\xi_0}{\partial u_r}\frac{\partial x_0}{\partial u_s}-\sum_i\frac{\partial\xi_i}{\partial u_r}\frac{\partial x_i}{\partial u_s}\right]. \tag{32}\]	as printed
+486	chapter XIV	\[b_{rs}=R^2\left[\sum_i\frac{\partial x_i}{\partial u_r}\frac{\partial x_i}{\partial u_s} -\frac{\partial x_0}{\partial u_r}\frac{\partial x_0}{\partial u_s}\right]. \tag{30}\]	\[b_{rs}=R^2\left(\sum_i\frac{\partial x_i}{\partial u_r}\frac{\partial x_i}{\partial u_s}-\frac{\partial x_0}{\partial u_r}\frac{\partial x_0}{\partial u_s}\right). \tag{30}\]	as printed
+486	chapter XIV	\[ds^2=\sum_{r,s=1}^{n-1}b_{rs}\,du_r\,du_s, \tag{29}\]	\[ds^2=\sum_{r,s}^{1\ldots n-1}b_{rs}\,du_r\,du_s, \tag{29}\]	as printed
+485	chapter XIV	\[\frac{\partial\Omega_{\alpha\beta}}{\partial u_\gamma} -\frac{\partial\Omega_{\alpha\gamma}}{\partial u_\beta} +\sum_t\Cb{\alpha\beta}{t}_b\Omega_{\gamma t} -\sum_t\Cb{\alpha\gamma}{t}_b\Omega_{\beta t}=0. \tag{G}\]	\[\frac{\partial\Omega_{\alpha\beta}}{\partial u_\gamma}-\frac{\partial\Omega_{\alpha\gamma}}{\partial u_\delta}\text{\Sic{p485b}}+\sum_t\Cb{\alpha\beta}{t}_{b}\Omega_{\gamma t}-\sum_t\Cb{\alpha\gamma}{t}_{b}\Omega_{\beta t}=0. \tag{G}\]	as printed
+485	chapter XIV	\[\left\{ \begin{aligned} \frac{\partial^2x}{\partial u_r\,\partial u_s} &=\sum_t\Cb{rs}{t}_b \frac{\partial x}{\partial u_t} -\frac{b_{rs}}{R^2}x+\frac{\Omega_{rs}}{R}\xi, \qquad (r,s=1,2,\ldots,n-1),\\ \frac{\partial\xi}{\partial u_r} &=-R\sum_{\lambda,\mu}B_{\lambda\mu}\Omega_{\mu r} \frac{\partial x}{\partial u_\lambda}, \qquad (r=1,2,\ldots,n-1), \end{aligned}\right. \tag{E}\]	\[\left\{ \begin{aligned} \frac{\partial^2x}{\partial u_r\partial u_s}&=\sum_l\Cb{rs}{l}_{b}\frac{\partial x}{\partial u_l}-\frac{b_{rs}}{R^2}x+\frac{\Omega_{rs}}{R}\xi\quad(r,s=1,2,\ldots n-1)\\ \frac{\partial\xi}{\partial u_r}&=-R\sum_{\lambda,\mu}B_{\lambda\mu}\Omega_{\mu r}\frac{\partial x}{\partial u_\lambda}\quad(r=1,2,\ldots n-1), \end{aligned}\right. \tag{E}\]	as printed
+485	chapter XIV	\[\sum_\nu \frac{\partial^2x_\nu}{\partial u_r\,\partial u_s} \frac{\partial x_\nu}{\partial u_t} =\frac1{R^2}\Cb{rs}{t}_b,\]	\[\Somma_\nu\frac{\partial^2x_\nu}{\partial u_r\partial u_s}\frac{\partial x_\nu}{\partial u_t}=\frac1{R^2}\Cq{rs}{t}_{b},\]	as printed
+485	chapter XIV	\[\sum_\nu x_\nu\frac{\partial x_\nu}{\partial u_r}=0,\qquad \sum_\nu x_\nu\frac{\partial^2x_\nu}{\partial u_r\,\partial u_s} =-\frac{b_{rs}}{R^2},\]	\[\Somma_\nu x_\nu\frac{\partial x_\nu}{\partial u_r}=0,\qquad \Somma_\nu x_\nu\frac{\partial^2x_\nu}{\partial u_r\partial u_s}=-\frac{b_{rs}}{R^2}\]	as printed
+484	chapter XIV	\[\Omega_{rs}=-R\sum_\nu \frac{\partial x_\nu}{\partial u_r}\frac{\partial\xi_\nu}{\partial u_s} =R\sum_\nu\xi_\nu\frac{\partial^2x_\nu}{\partial u_r\,\partial u_s}. \tag{25}\]	\[\Omega_{rs}=-R\Somma_\nu\frac{\partial x_\nu}{\partial u_r}\frac{\partial\xi_\nu}{\partial u_s}=R\Somma_\nu\xi_\nu\frac{\partial^2x_\nu}{\partial u_r\partial u_s}. \tag{25}\]	as printed
+484	chapter XIV	\[\delta ds^2=2R^2\sum_\nu d x_\nu\,\delta d x_\nu =2R\varepsilon\sum_\nu dx_\nu\,d\xi_\nu,\]	\[\delta\,ds^2=2R^2\Somma_\nu dx_\nu\,\delta\,dx_\nu=2R\varepsilon\Somma_\nu dx_\nu\,d\xi_\nu,\]	as printed
+484	chapter XIV	\[\delta ds^2=-2\varepsilon\sum_{r,s=1}^{n-1}\Omega_{rs}\,du_r\,du_s,\]	\[\delta\,ds^2=-2\varepsilon\sum_{r,s}^{1\ldots n-1}\Omega_{rs}\,du_r\,du_s,\]	as printed
+483	chapter XIV	\[\sum_\nu\xi_\nu^2=1,\qquad \sum_\nu\xi_\nu x_\nu=0,\qquad \sum_\nu\xi_\nu\frac{\partial x_\nu}{\partial u_r}=0\quad(r=0,1,2\ldots n).\]	\[\Somma_\nu\xi_\nu^2=1,\qquad \Somma_\nu\xi_\nu x_\nu=0,\qquad \Somma_\nu\xi_\nu\frac{\partial x_\nu}{\partial u_r}=0\quad(r=0,1,2\ldots n)\text{\Sic{p483}}.\]	as printed
+483	chapter XIV	\[b_{rs}=R^2\sum_\nu\frac{\partial x_\nu}{\partial u_r}\frac{\partial x_\nu}{\partial u_s}. \tag{23}\]	\[b_{rs}=R^2\Somma_\nu\frac{\partial x_\nu}{\partial u_r}\frac{\partial x_\nu}{\partial u_s}. \tag{23}\]	as printed
+483	chapter XIV	\[ds^2=\sum_{r,s=1}^{n-1}b_{rs}\,du_r\,du_s, \tag{22}\]	\[ds^2=\sum_{r,s}^{1\ldots n-1}b_{rs}\,du_r\,du_s, \tag{22}\]	as printed
+483	chapter XIV	\[\sum_\nu x_\nu^2=1. \tag{20}\]	\[\Somma_\nu x_\nu^2=1. \tag{20}\]	as printed
+482	chapter XIV	\[\frac{\partial}{\partial u_l}\left( \frac{\partial\log H_k}{\partial u_i}\frac{\partial W}{\partial u_k} +\frac{\partial\log H_i}{\partial u_k}\frac{\partial W}{\partial u_i}\right) = \frac{\partial}{\partial u_k}\left( \frac{\partial\log H_l}{\partial u_i}\frac{\partial W}{\partial u_l} +\frac{\partial\log H_i}{\partial u_l}\frac{\partial W}{\partial u_i}\right),\]	\[\frac{\partial}{\partial u_k}\left(\frac{\partial\log H_l}{\partial u_i}\frac{\partial W}{\partial u_l}+\frac{\partial\log H_i}{\partial u_l}\frac{\partial W}{\partial u_i}\right)=\frac{\partial}{\partial u_l}\left(\frac{\partial\log H_k}{\partial u_i}\frac{\partial W}{\partial u_k}+\frac{\partial\log H_i}{\partial u_k}\frac{\partial W}{\partial u_i}\right),\]	as printed
+481	chapter XIV	equazioni simultanee (§. 205)	equazioni simultanee (§. 205)\Sic{p481}	as printed
+482	chapter XIV	Riemanniana costante \(=1\), si	Riemanniana costante \((=1)\), si	as printed
+482	chapter XIV	k=1,2,\ldots,n).\] \Folio{482}D'altra parte se \(i,k,l\	¶ D'altra parte se \(i,k,l\)	new paragraph in the print
+482	chapter XIV	Darboux, \emph{Leçons sur la théorie	\textsc{Darboux}. \emph{Leçons sur la théorie	as printed
+482	chapter XIV	ipersuperficie a linee di curvatura coordinate si riduce	ipersuperficie a linee di curvatura \emph{coordinate} si riduce	italics as printed
+483	chapter XIV	\Folio{483}Cominciando	Cominciando	page mark
+482	chapter XIV	spazio ellittico che nell'iperbolico (§. 193	spazio ellittico che \Folio{483}nell'iperbolico (§. 193	page mark
+483	chapter XIV	di raggi negli spazi di curvatura costante}. (Annali della R. Scuola Normale Superiore di Pisa T. VII 1896)	di raggi negli spazî di curvatura costante}. (Annali della R. Scuola Normale Superiore di Pisa T. VII 1895)	as printed
+483	chapter XIV	omma_\nu x_\nu^2=1. \tag{20}\] Il più spesso gioverà con	¶ Il più spesso gioverà	new paragraph in the print
+483	chapter XIV	spazio euclideo \(S_n\) rappresentativo	spazio euclideo \(S'_n\) rappresentativo	as printed
+483	chapter XIV	Prendiamo in \(S_n\), un'	Prendiamo in \(S_n\) un'	as printed
+483	chapter XIV	delle loro \Folio{484}derivate i coefficienti	delle loro derivate i \Folio{484}coefficienti	page mark
+485	chapter XIV	colle (A), (B) stabilite al 203 per	colle (A), (B) stabilite al 203\Sic{p485a} per	as printed
+485	chapter XIV	}\Omega_{\beta t}=0. \tag{G}\] E, con un processo affatt	¶ E, con un processo affatto analogo	new paragraph in the print
+485	chapter XIV	esistono solo \Folio{486}le ipersfere	esistono solo le ipersfere	page mark
+485	chapter XIV	\subsection*{§. 211.	\Folio{486} \subsection*{§. 211.	page mark
+486	chapter XIV	di punto \(x_0,x_1,\ldots,x_n\), essendo legate	di punto \(x_0,x_1,\ldots,x_n\) essendo legate	as printed
+487	chapter XIV	secondo una legge di dualità metrica vigente	secondo una \emph{legge di dualità metrica} vigente	italics as printed
+487	chapter XIV	come formole duali delle (E) le	come formole duali delle (E)\Sic{p487} le	as printed
+488	chapter XIV	una definizione affatto analoga a quella ordinaria	una definizione affatta\Sic{p488b} analoga a quella ordinaria	as printed
+489	chapter XIV	tocca la curva \(C\). Avremo	tocca la curva \(C\). Avremo	one paragraph in the print
+489	chapter XIV	\(\frac{dx'_\nu}{ds}\), sono proporzionali	\(\frac{dx'_\nu}{ds}\) sono proporzionali	as printed
+490	chapter XIV	e la formola (35) del testo	e la formola (35)\Sic{p490} del testo	as printed
+490	chapter XIV	soltanto il punto d'incontro è esterno all'assoluto, e come tale rappresenta un punto ideale \Folio{491}dello	soltanto il punto \Folio{491}d'incontro è \emph{esterno} all'assoluto, e come tale rappresenta un \emph{punto ideale} dello	italics as printed
+491	chapter XIV	ed iperbolica\\a tre dimensioni.}	ed iperbolica a tre dimensioni.}	heading
+492	chapter XIV	dalle equazioni (VII), o (VII*) di Gauss esprimono	dalle equazioni (VII), o (VII*) di Gauss\Sic{p492} esprimono	as printed
+516	chapter XIV	\[ds^2=\frac{dx^2+dy^2+dz^2}{z^2}\]	\[ds^2=\frac{dx^2+dy^2+dz^2}{z^2}\text{\Sic{p516}}\]	as printed
+515	chapter XIV	\[\left\{ \begin{aligned} \frac1{\rho_1\rho_2}&=\frac{z^2}{R^2}\frac{rt-s^2}{(1+p^2+q^2)^2} +\frac zR\frac{(1+q^2)r-2pqs+(1+p^2)t}{(1+p^2+q^2)^2} +\frac1{R^2(1+p^2+q^2)},\\ \frac1{\rho_1}+\frac1{\rho_2}&=\frac zR\frac{2pqs-(1+q^2)r-(1+p^2)t}{(1+p^2+q^2)^{3/2}} -\frac2{R(1+p^2+q^2)^{1/2}}. \end{aligned}\right. \tag{59}\]	\[\left\{ \begin{aligned} \frac1{\rho_1\rho_2}&=\frac{z^2}{R^2}\frac{rt-s^2}{(1+p^2+q^2)^2}+\frac zR\text{\Sic{p515b}}\frac{(1+q^2)r-2pqs+(1+p^2)t}{(1+p^2+q^2)^2}+\frac1{R^2(1+p^2+q^2)}\\ \frac1{\rho_1}+\frac1{\rho_2}&=\frac zR\frac{2pqs-(1+q^2)r-(1+p^2)t}{(1+p^2+q^2)^{\frac32}}-\frac2{R(1+p^2+q^2)^{\frac12}}. \end{aligned}\right. \tag{59}\]	as printed
+515	chapter XIV	\[\left\{ \begin{aligned} \frac1{\rho_1\rho_2}&=\lambda^2\frac{rt-s^2}{(1+p^2+q^2)^2} +\lambda\left(\frac{\partial\lambda}{\partial z}-p\frac{\partial\lambda}{\partial x}-q\frac{\partial\lambda}{\partial y}\right) \frac{(1+q^2)r-2pqs+(1+p^2)t}{(1+p^2+q^2)^2}\\ &\quad+\frac{\left(\frac{\partial\lambda}{\partial z}-p\frac{\partial\lambda}{\partial x}-q\frac{\partial\lambda}{\partial y}\right)^2}{1+p^2+q^2},\\ \frac1{\rho_1}+\frac1{\rho_2}&=\lambda\frac{2pqs-(1+q^2)r-(1+p^2)t}{(1+p^2+q^2)^{3/2}} +2\frac{p\frac{\partial\lambda}{\partial x}+q\frac{\partial\lambda}{\partial y}-\frac{\partial\lambda}{\partial z}}{(1+p^2+q^2)^{1/2}}. \end{aligned}\right. \tag{58}\]	\[\left\{ \begin{aligned} \frac1{\rho_1\rho_2}&=\lambda^2\frac{rt-s^2}{(1+p^2+q)^2}\text{\Sic{p515a}}+\lambda\left(\frac{\partial\lambda}{\partial z}-p\frac{\partial\lambda}{\partial x}-q\frac{\partial\lambda}{\partial y}\right)\frac{(1+q^2)r-2pqs+(1+p^2)t}{(1+p^2+q^2)^2}\\ &\qquad\qquad+\frac{\left(\frac{\partial\lambda}{\partial z}-p\frac{\partial\lambda}{\partial x}-q\frac{\partial\lambda}{\partial y}\right)^2}{1+p^2+q^2}\\ \frac1{\rho_1}+\frac1{\rho_2}&=\lambda\frac{2pqs-(1+q^2)r-(1+p^2)t}{(1+p^2+q^2)^{\frac32}}+2\frac{p\frac{\partial\lambda}{\partial x}+q\frac{\partial\lambda}{\partial y}-\frac{\partial\lambda}{\partial z}}{(1+p^2+q^2)^{\frac12}}. \end{aligned}\right. \tag{58}\]	as printed
+512	chapter XIV	\[D'_1:D_1:D''_1=D:D':D''\]	\[D^1:D_1:D''_1\text{\Sic{p512}}=D:D':D''\]	as printed
+512	chapter XIV	\cotg	\cot	as printed
+509	chapter XIV	-Bx_1-Cx_2-Dx_3	-Bx_2\text{\Sic{p509}}-Cx_2-Dx_3	as printed
+508	chapter XIV	\[\frac1{\rho_u}=\frac{\partial\omega}{\partial v}=V', \qquad \frac1{\rho_v}=\frac{\partial\omega}{\partial u}=U'.\]	\[\begin{gathered} \frac1{\rho_u}=\frac{\partial\omega}{\partial v}=V'\\ \frac1{\rho_v}=\frac{\partial\omega}{\partial u}=U'. \end{gathered}\]	as printed
+508	chapter XIV	\[ds'^2=dt^2+2\frac{\cos(U+V)}{R}\,dt\,dv+\frac{dv^2}{R^2},\]	\[ds'^2=dt^2+2\frac{\cos(U+V)}R\,dt\,dv+\frac{dv^2}{R^2}\text{\Sic{p508}},\]	as printed
+508	chapter XIV	\[ds'^2=R^2\bigl(dx_0'^2+dx_1'^2+dx_2'^2+dx_3'^2\bigr)\]	\[ds'^2=R^2\left[dx_0'^2+dx_1'^2+dx_2'^2+dx_3'^2\right]\]	as printed
+508	chapter XIV	\[\frac{\partial x'_i}{\partial v}=\frac{\partial x_i}{\partial v}\cos\left(\frac tR\right)+\frac1{R^2}\bigl[\sen\omega\,\xi-\cos\omega\,x\bigr]\sen\left(\frac tR\right).\]	\[\frac{\partial x'_i}{\partial v}=\frac{\partial x_i}{\partial v}\cos\left(\frac tR\right)+\frac1{R^2}\left[\sen\omega\,\xi-\cos\omega\,x\right]\sen\left(\frac tR\right).\]	as printed
+507	chapter XIV	\[\frac{\partial x_i}{\partial u}\quad (i=0,1,2,3),\]	\[\frac{\partial x_i}{\partial u}\text{\Sic{p507b}}\quad(i=0,1,2,3),\]	as printed
+505	chapter XIV	\[\frac{\partial\log\rho}{\partial u}=2\Cb{12}{2}=\frac{\partial\log G}{\partial u}, \qquad \frac{\partial\log\rho}{\partial v}=2\Cb{12}{1}=\frac{\partial\log E}{\partial v},\]	\[\begin{gathered} \frac{\partial\log\rho}{\partial u}=2\Cb{12}{2}=\frac{\partial\log G}{\partial u}\\ \frac{\partial\log\rho}{\partial v}=2\Cb{12}{1}=\frac{\partial\log E}{\partial v} \end{gathered}\]	as printed
+503	chapter XIV	\[\theta'=\sqrt{(h^2R^2-4c^2)-\left(\frac{2\theta}{R}-h^2R\right)^2},\]	\[\theta'=\sqrt{(h^4R^2-4c^2)-\left(\frac{2\theta}R-h^2R\right)^2},\]	as printed
+502	chapter XIV	\[ds^2=da^2+R^2\senh^2\left(\frac rR\right)d\beta^2.\]	\[ds^2=d\alpha^2+R^2\senh^2\left(\frac rR\right)d\beta^2.\]	as printed
+502	chapter XIV	\[ds^2=da^2+R^2\sen^2\left(\frac rR\right)d\beta^2,\]	\[ds\text{\Sic{p502}}=d\alpha^2+R^2\sen^2\left(\frac rR\right)d\beta^2,\]	as printed
+502	chapter XIV	\[ds^2=dw_1^2+\Phi^2(w_1)\,du^2,\]	\[ds^2=dw_1^2+\psi^2(w_1)\,du^2,\]	as printed
+501	chapter XIV	\cotg	\cot	as printed
+501	chapter XIV	\[D_2=-\frac{\sqrt E}{R}\frac1{\sen\left(\frac{w_1}{R}\right)}\frac{\partial w_2}{\partial u},\quad D'_2=0,\quad D''_2=\frac1R\frac{G}{\sqrt E}\frac{\sen\left(\frac{w_2}{R}\right)}{\sen^2\left(\frac{w_1}{R}\right)}\frac{\partial w_1}{\partial u}, \tag{42*}\]	\[D_2=-\frac{\sqrt E}R\frac1{\sen\left(\frac{w_2}R\right)}\frac{\partial w_2}{\partial u},\quad D'_2=0,\quad D''_2=\frac1R\frac G{\sqrt E}\frac{\sen\left(\frac{w_2}R\right)}{\sen^2\left(\frac{w_1}R\right)}\frac{\partial w_1}{\partial u} \tag{42*}\]	as printed
+500	chapter XIV	-\frac{\sqrt G}{R}\sen\left(\frac{w_1}{R}\right)	-\frac{\sqrt G}{R}\sen\left(\frac{w_1}{R}\right)\text{\Sic{p500c}}	as printed
+500	chapter XIV	\[ds_1^2=E_1\,du^2+2F_1\,du\,dv+G_1\,dv^2, \qquad D_1\,du^2+2D'_1\,du\,dv+D''_1\,dv^2\]	\[\begin{gathered} ds_1^2=E_1\,du^2+2F_1\,du\,dv+G_1\,dv^2\\ D_1\,du^2+2D'_1\,du\,dv+D''_1\,dv^2 \end{gathered}\]	as printed
+500	chapter XIV	\[\overline\xi_\nu=\zeta_\nu,\qquad (\nu=0,1,2,3),\]	\[\xi_\nu\text{\Sic{p500b}}=\zeta_\nu,\qquad(\nu=0,1,2,3)\]	as printed
+498	chapter XIV	\[\eta_0,\eta_1,\eta_2,\eta_3,\qquad \zeta_0,\zeta_1,\zeta_2,\zeta_3,\]	\[\begin{gathered} \eta_0,\ \eta_1,\ \eta_2,\ \eta_3\\ \zeta_0,\ \zeta_1,\ \zeta_2,\ \zeta_3, \end{gathered}\]	as printed
+497	chapter XIV	\[\left\{ \begin{aligned} D&=-RS\frac{\partial x}{\partial u}\frac{\partial\xi}{\partial u}=-\frac{E}{\rho_2},\\ D'&=0,\\ D''&=-RS\frac{\partial x}{\partial v}\frac{\partial\xi}{\partial v}=-\frac{G}{\rho_1}. \end{aligned}\right.\]	\[\left\{ \begin{aligned} D&=-R\Somma\frac{\partial x}{\partial u}\frac{\partial\xi}{\partial u}=-\frac E{\rho_2}\\ D'&=0\\ D''&=-R\Somma\frac{\partial x}{\partial v}\frac{\partial\xi}{\partial v}=-\frac G{\rho_1}. \end{aligned}\right.\]	as printed
+496	chapter XIV	\[D\,du^2+2D'\,du\,dv+D''\,dv^2=0,\]	\[D\,du^2+2D'\,du\,dv+D'\,dv^2\text{\Sic{p496}}=0,\]	as printed
+496	chapter XIV	\[\frac1{T^2}=\sum_\nu\frac{d\xi_\nu^2}{ds^2}=\frac1{R^2}\frac{E'\,du^2+2F'\,du\,dv+G'\,dv^2}{E\,du^2+2F\,du\,dv+G\,dv^2}.\]	\[\frac1{T^2}=\Somma\frac{d\xi_\nu^2}{ds^2}=\frac1{R^2}\frac{E'\,du^2+2F'\,du\,dv+G'\,dv^2}{E\,du^2+2F\,du\,dv+G\,dv^2}.\]	as printed
+495	chapter XIV	\[D\,du^2+2D'\,du\,dv+D'\,dv^2=0,\]	\[D\,du^2+2D'\,du\,dv+D''\,dv^2=0,\]	as printed
+494	chapter XIV	\[\sum_1^3 dx_i\,\delta \xi_i-dx_0\,\delta \xi_0=0\]	\[\sum_i^{1\ldots3}dx_i\,\delta x_i\text{\Sic{p494c}}-dx_0\,\delta\xi_0=0\]	as printed
+494	chapter XIV	\[\sum_\nu dx_\nu\,\delta \xi_\nu=0\]	\[\Somma_\nu dx_\nu\,\delta\xi_\nu=0\]	as printed
+494	chapter XIV	\[\begin{aligned} -\frac{E'}{R^2}&=\frac{2FDD'-ED'^2-GD^2}{EG-F^2} =\frac{E(DD''-D'^2)+D(2FD'-ED''-GD)}{EG-F^2}=kE+HD,\\ -\frac{F'}{R^2}&=\frac{F(DD''+D'^2)-EDD''-GDD'}{EG-F^2} =\frac{F(DD''-D'^2)+D'(2FD'-ED''-GD)}{EG-F^2}=kF+HD',\\ -\frac{G'}{R^2}&=\frac{2FD'D''-ED''^2-GD'^2}{EG-F^2} =\frac{G(DD''-D'^2)+D''(2FD'-ED''-GD)}{EG-F^2}=kG+HD'', \end{aligned}\]	\[\begin{aligned} -\frac{E'}{R^2}&=\frac{2FDD'-ED'^2-GD^2}{EG-F^2}=\frac{E(DD''-D'^2)+D(2FD'-ED''-GD)}{EG-F^2}=kE+HD\\ -\frac{F'}{R^2}&=\frac{F(DD''+D'^2)-ED'D''-GDD'}{EG-F^2}=\frac{F(DD''-D'^2)+D'(2FD'-ED''-GD)}{EG-F^2}\\ &=kF+HD'\\ -\frac{G'}{R^2}&=\frac{2FD''D'-ED''^2-GD'^2}{EG-F^2}=\frac{G(DD''-D'^2)+D''(2FD'-ED''-GD)}{EG-F^2}=kG+HD'', \end{aligned}\]	as printed
+494	chapter XIV	\[\frac{b'_{rs}}{R^2}=\frac{b_{22}\Omega_{1r}\Omega_{1s}-b_{12}(\Omega_{1r}\Omega_{2s}+\Omega_{1s}\Omega_{2r})+b_{11}\Omega_{2r}\Omega_{2s}}{b_{11}b_{22}-b_{12}^2}.\]	\[\frac{b'_{rs}}{R^2}=\frac{b_{22}\Omega_{1r}\Omega_{1s}-b_{12}(\Omega_{1r}\Omega_{2s}+\Omega_{1s}\Omega_{2r})+b_{1r}\text{\Sic{p494b}}\,\Omega_{2r}\Omega_{2s}}{b_{11}b_{22}-b_{12}^2}.\]	as printed
+494	chapter XIV	\[\sum_{\lambda'} b_{\lambda\lambda'}B_{\lambda'\mu'}=\varepsilon_{\lambda\mu'} \begin{cases} 0&\text{per }\mu'\ne \lambda,\\ 1&\text{per }\mu'=\lambda, \end{cases}\]	\[\sum_{\lambda'}b_{\lambda\lambda'}B_{\lambda'\mu'}=\varepsilon_{\lambda\mu'}\begin{cases} =0&\text{per }\mu'\ne\lambda\\ 1=\text{\Sic{p494a}}&\text{per }\mu'=\lambda, \end{cases}\]	as printed
+493	chapter XIV	\[b'_{rs}=R^2\sum_\nu \frac{\partial \xi_\nu}{\partial u_r}\frac{\partial \xi_\nu}{\partial u_s} =R^2\sum_{\lambda,\mu,\lambda',\mu'}B_{\lambda\mu}\Omega_{\mu r}B_{\lambda'\mu'}\Omega_{\mu' s}R^2\sum_\nu\frac{\partial x_\nu}{\partial u_\lambda}\frac{\partial x_\nu}{\partial u_{\lambda'}} =R^2\sum_{\lambda,\mu,\lambda',\mu'} b_{\lambda\lambda'}B_{\lambda\mu}B_{\lambda'\mu'}\Omega_{\mu r}\Omega_{\mu' s}.\]	\[\begin{aligned} b'_{rs}&=R^2\Somma_\nu\frac{\partial\xi_\nu}{\partial u_r}\frac{\partial\xi_\nu}{\partial u_s}=R^2\sum_{\lambda\mu,\lambda',\mu'}B_{\lambda\mu}\Omega_{\mu r}B_{\lambda'\mu'}\Omega_{\mu's}\,R^2\frac{\partial x_\nu}{\partial u_\lambda}\frac{\partial x_\nu}{\partial u_{\lambda'}}\text{\Sic{p493d}}\\ &=R^2\sum_{\lambda\mu,\lambda',\mu'}b_{\lambda\lambda'}B_{\lambda\mu}B_{\lambda'\mu'}\Omega_{\mu r}\Omega_{\mu's}. \end{aligned}\]	as printed
+493	chapter XIV	\[\frac1{R^2}\bigl(E'\,du^2+2F'\,du\,dv+G'\,dv^2\bigr)=-k\bigl(E\,du^2+2F\,du\,dv+G\,dv^2\bigr)-H\bigl(D\,du^2+2D'\,du\,dv+D'\,dv^2\bigr). \tag{40}\]	\[\begin{aligned} \frac1{R^2}(E'\,du^2+2F'\,du\,dv+G'\,dv^2)=&-k(E\,du^2+2F\,du\,dv+G\,dv^2)\\ &-H(D\,du^2+2D'\,du\,dv+D''\,du^2)\text{\Sic{p493c}}. \end{aligned} \tag{40}\]	as printed
+514	chapter XIV	\[\frac{\partial\lambda}{\partial n}=X\frac{\partial\lambda}{\partial x}+Y\frac{\partial\lambda}{\partial y}+Z\frac{\partial\lambda}{\partial z}.\]	\(\frac{\partial\lambda}{\partial n}=X\frac{\partial\lambda}{\partial x}+Y\frac{\partial\lambda}{\partial y}+Z\frac{\partial\lambda}{\partial z}\).	as printed
+512	chapter XIV	\[-\frac{\pi R}{2}\,\Fm.\] \Ft{Il senso è naturalmente indifferente.}	\(=\frac{\pi R}2\)\Fn{Il senso è naturalmente indifferente.}.	"=" in the running text, as printed
+493	chapter XIV	Per lo spazio iperbolico, quando \(K=-\frac1{R^2}\), abbiamo	Per lo spazio iperbolico, quando \(K=-\frac1{R^2}\)\Sic{p493b}, abbiamo	as printed
+494	chapter XIV	s}. \end{aligned}\]\Folio{494}Osservando che si ha \[\s	¶ Osservando che si ha	new paragraph in the print
+495	chapter XIV	secondo che la curvatura relativa \(k\) è negativa	secondo che la curvatura \emph{relativa} \(k\) è negativa	italics as printed
+496	chapter XIV	ie presa col segno contrario.} E infatti per un'assintot	¶ E infatti per un'assintotica	new paragraph in the print
+496	chapter XIV	E\,du^2+2F\,du\,dv+G\,dv^2}.\] Ma dalla formola (40), os	¶ Ma dalla formola (40), osservando	new paragraph in the print
+497	chapter XIV	Vol. IV, S.\textsuperscript{a} IV, pag. 221	Vol. IV, S.\textsuperscript{e} IV, pag. 221	as printed
+500	chapter XIV	Le coordinate \(\overline\xi\) del piano tangente	Le cordinate\Sic{p500a} \(\overline\xi\) del piano tangente	as printed
+500	chapter XIV	alle (41), (42) i valori seguenti:	alle (41), (42) i valori seguenti\Sic{p500d}:	as printed
+501	chapter XIV	ossia le \(v_1=\text{costante}\)	ossia le \(r_1\text{\Sic{p501}}=\text{costante}\)	as printed
+504	chapter XIV	le formole generali del §. 211 al caso	le formole generali del §. 211\Sic{p504} al caso	as printed
+507	chapter XIV	L'elemento lineare della rigata, riferita	L'elemento lineare della rigata\Sic{p507a}, riferita	as printed
+508	chapter XIV	(\frac tR\right).\]\Folio{508}Derivando rispetto a \(v\	¶ Derivando rispetto a \(v\), coll'osserva	new paragraph in the print
+506	chapter XIV	v+dv^2. \tag{51}\] \Folio{506}I teoremi dimostrati al §	¶ I teoremi dimostrati al §. 76	new paragraph in the print
+509	chapter XIV	scorrimento continuo destrorso della	scorrimento continuo \emph{destrorso} della	italics as printed
+510	chapter XIV	scorrimento continuo sinistrorso della	scorrimento continuo \emph{sinistrorso} della	italics as printed
+510	chapter XIV	traiettorie ortogonali dalle generatrici	traiettorie ortogonali dalle\Sic{p510} generatrici	as printed
+511	chapter XIV	e d'\Folio{512}altronde si ha	\Folio{512}e d'altronde si ha	page mark
+513	chapter XIV	curvatura costante \(K_0\), quando il	curvatura costante \(K_0\) quando il	as printed
+515	chapter XIV	rtial y}}{\sqrt{1+p^2+q^2}}.\] Dalla (57) otteniamo quin	¶ Dalla (57) otteniamo quindi	new paragraph in the print
+515	chapter XIV	Précisamente	Precisamente	as printed
+515	chapter XIV	\frac1{\rho_1}+\frac1{\rho_2}&=\frac zR\frac{2pqs	\frac1{\rho_1}+\frac1{\rho^2}\text{\Sic{p515c}}&=\frac zR\frac{2pqs	as printed
+517--523	table of contents	table of the old edition	compared with the print: § 29 ∇(U,V) (had Δ), § 33 p_ik (had P_ik), § 59 page 125 (had 126), § 145 superficie principali (had focali), § 165 Gauss e di Codazzi (had o)	as printed; one form
+148	chapter V	Rappresentazione sferica di Gauss. -- Coordinate tangenziali	Rappresentazione sferica di Gauss. --- Coordinate tangenziali	chapter titles in one form
+179	chapter VI	Curvatura geodetica -- Linee geodetiche	Curvatura geodetica --- Linee geodetiche	chapter titles in one form
+252	chapter VIII	Deformazione delle superficie rigate.	Deformazione delle superficie rigate	chapter titles in one form
+271	chapter IX	Superficie evolute e teorema di Weingarten.	Superficie evolute e teorema di Weingarten	chapter titles in one form
+	chapter XII	Osservazione	one form	one form over the whole text
+19	chapter I	\Folio{19}	\Folio{19}	page mark
+494	chapter XIV	=kE+HD\\	-\text{\Sic{p494d}}kE+HD\\	as printed
+494	chapter XIV	=kG+HD''	-\text{\Sic{p494e}}kG+HD''	as printed
+517	table of contents		page marks 517-523	as printed
+183	chapter VI	(4) in one line	(4) in two lines	broken at the plus sign, too wide for the line
