@@ -4,7 +4,7 @@ Two lecture courses by Luigi Bianchi, in editions made by AI: Volume I of the se
 
 ## *Lezioni di geometria differenziale*, second edition, Volume I (Pisa: Spoerri, 1902)
 
-**Reader in Italian, English and Chinese, 22 December 2026:** [PDF](geometria-differenziale/reader_italian_english_chinese/Bianchi_Geometria_differenziale_I_Italian_English_Chinese_Reader.pdf) (1,028 pages) · [LaTeX source](geometria-differenziale/reader_italian_english_chinese/source/)
+**Reader in Italian, English and Chinese, 22 December 2026:** [PDF](geometria-differenziale/reader_italian_english_chinese/Bianchi_Geometria_differenziale_I_Italian_English_Chinese_Reader.pdf) (1,028 pages) · [LaTeX source](geometria-differenziale/reader_italian_english_chinese/source/) · [Hexagon 2612.02556](https://hexagonmath.org/2612.02556)
 
 The reader holds the whole volume three times: title page, preface, the fourteen chapters with their 223 sections, the ten figures and the table of contents. The contents, the page numbers of the print in the margin and the letters at the head of each page link the three texts to each other, and the author's references to sections and pages are links. An appendix gives an Italian–English and an Italian–Chinese glossary, guides to the notation, a list of persons, and a list of the 229 misprints of the print. The glossaries name the works the terms are taken from. In English these are mainly Eisenhart's *Treatise on the Differential Geometry of Curves and Surfaces* (1909), in Chinese the official list of mathematical terms 《数学名词》 (1993) and the dictionary 《数学辞海》 (2002).
 
