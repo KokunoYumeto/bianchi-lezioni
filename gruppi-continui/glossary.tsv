@@ -1,0 +1,85 @@
+number	Italian	English	page	sources and remarks
+1	gruppo continuo finito	finite continuous group	16	p. 16. [1] Campbell 1903; [4] Lie 1888 (Merker). Lie's term. Finite means that the number of parameters is finite
+2	gruppo misto (o complesso)	mixed (or complex) group	102	p. 102. [1] Campbell 1903; [3] Eisenhart 1933. A group that consists of several continuous families
+3	serie $\infty^r$ di trasformazioni	family of $\infty^r$ transformations	7	p. 7. [2] Cohen 1911; [4] Lie 1888 (Merker). The word series is used only for power series and for the series of composition
+4	trasformazione identica	identical transformation, identity	4	p. 4. [1] Campbell 1903; [2] Cohen 1911; [3] Eisenhart 1933
+5	trasformazione infinitesima	infinitesimal transformation	40	p. 40. [1] Campbell 1903; [2] Cohen 1911; [3] Eisenhart 1933; [4] Lie 1888 (Merker)
+6	trasformazione finita	finite transformation	43	p. 43. [1] Campbell 1903; [2] Cohen 1911; [3] Eisenhart 1933; [4] Lie 1888 (Merker)
+7	trasformata	transform	5	p. 5. The object that comes out of a transformation
+8	composizione	composition	3	p. 3. Of two transformations
+9	gruppo a coppie di trasformazioni inverse	group with pairwise inverse transformations	60	p. 60. [4] Lie 1888 (Merker)
+10	gruppo ad un parametro	one-parameter group	34	p. 34. [1] Campbell 1903; [2] Cohen 1911; [3] Eisenhart 1933; [4] Lie 1888 (Merker)
+11	parametri essenziali	essential parameters	6	p. 6. [2] Cohen 1911; [3] Eisenhart 1933; [4] Lie 1888 (Merker). Campbell has effective parameters
+12	caratteristica (di una matrice)	characteristic (of a matrix)	11	p. 11. Our own rendering, since no established term was found. Today the rank. The word rank has another meaning here; see genere
+13	determinante funzionale	functional determinant	2	p. 2. [2] Cohen 1911; [4] Lie 1888 (Merker). Today the Jacobian determinant
+14	complemento algebrico	algebraic complement	28	p. 28. [9] Bôcher 1907, p. 23. Today the cofactor
+15	sistema completo	complete system	8	p. 8. [1] Campbell 1903; [2] Cohen 1911; [3] Eisenhart 1933; [4] Lie 1888 (Merker)
+16	sistema Jacobiano	Jacobian system	68	p. 68. [8] Forsyth 1906, p. 81; [7] Goursat 1917, p. 269. A complete system whose operations are all permutable
+17	sistema di Mayer	Mayer system	113	p. 113. [8] Forsyth 1906, p. 417 (Mayer’s system)
+18	equazione ai differenziali totali	total differential equation	27	p. 27. [2] Cohen 1911; [3] Eisenhart 1933; [4] Lie 1888 (Merker)
+19	illimitatamente integrabile	completely integrable	30	p. 30. [3] Eisenhart 1933. Lie has unbeschränkt integrabel
+20	espressione alternata	alternant	127	p. 127. [1] Campbell 1903; [2] Cohen 1911. $(X_iX_k)=X_iX_k-X_kX_i$, today the commutator or the Lie bracket
+21	identità di Jacobi	Jacobi identity	78	p. 78. [3] Eisenhart 1933; [4] Lie 1888 (Merker)
+22	costanti di composizione (o strutturali)	constants of composition (or of structure)	79	p. 79. [3] Eisenhart 1933. Today the structure constants
+23	composizione, struttura	composition, structure	79	p. 79. [1] Campbell 1903; [3] Eisenhart 1933. Of a group. Today the structure of its Lie algebra
+24	equazioni di definizione	equations of definition	108	p. 108. [3] Eisenhart 1933. Merker has defining equations
+25	ordine (di una trasformazione infinitesima)	order (of an infinitesimal transformation)	125	p. 125. [3] Eisenhart 1933; [4] Lie 1888 (Merker)
+26	funzione invariante, invariante	invariant function, invariant	148	p. 148. [1] Campbell 1903; [2] Cohen 1911; [3] Eisenhart 1933; [4] Lie 1888 (Merker)
+27	varietà	variety	150	p. 150. [3] Eisenhart 1933. Campbell and Merker have manifold
+28	varietà minima invariante	minimum invariant variety	160	p. 160. [3] Eisenhart 1933. Today the orbit of a point
+29	traiettoria	trajectory	40	p. 40. [3] Eisenhart 1933. Cohen has path-curve
+30	gruppo transitivo, intransitivo	transitive, intransitive group	169	p. 169. [1] Campbell 1903; [3] Eisenhart 1933; [4] Lie 1888 (Merker)
+31	gruppo semplicemente transitivo	simply transitive group	170	p. 170. [1] Campbell 1903; [3] Eisenhart 1933; [4] Lie 1888 (Merker)
+32	transitività multipla	multiple transitivity	401	p. 401. [3] Eisenhart 1933
+33	gruppo primitivo, imprimitivo	primitive, imprimitive group	178	p. 178. [1] Campbell 1903; [3] Eisenhart 1933; [4] Lie 1888 (Merker)
+34	sistema d'imprimitività	system of imprimitivity	179	p. 179. [1] Campbell 1903
+35	gruppo sistatico, asistatico	systatic, asystatic group	186	p. 186. [3] Eisenhart 1933; [4] Lie 1888 (Merker). In a systatic group a transformation that leaves a point fixed leaves a whole variety through it fixed point by point
+36	sottogruppo di stabilità	group of stability	141	p. 141. [3] Eisenhart 1933. The transformations that leave a point fixed; today its stabilizer
+37	punto generico	generic point	136	p. 136. [4] Lie 1888 (Merker)
+38	trasformazioni permutabili	permutable transformations	37	p. 37. [1] Campbell 1903. Merker has interchangeable, Eisenhart commutative
+39	sottogruppo invariante	invariant subgroup	212	p. 212. [3] Eisenhart 1933; [4] Lie 1888 (Merker). Campbell has self-conjugate. Today also normal subgroup
+40	gruppo semplice	simple group	214	p. 214. [1] Campbell 1903; [3] Eisenhart 1933; [4] Lie 1888 (Merker)
+41	gruppo composto	composite group	345	p. 345. [5] Dickson 1903. A group that is not simple
+42	serie di composizione	series of composition	198	p. 198. [3] Eisenhart 1933; [5] Dickson 1903
+43	gruppo integrabile	integrable group	215	p. 215. [3] Eisenhart 1933. Today solvable
+44	gruppo derivato	derived group	218	p. 218. [3] Eisenhart 1933
+45	gruppo aggiunto	adjoint group	232	p. 232. [3] Eisenhart 1933; [4] Lie 1888 (Merker)
+46	forma canonica, parametri canonici	canonical form, canonical parameters	236	p. 236. [1] Campbell 1903; [3] Eisenhart 1933
+47	sottogruppi affini	conjugate subgroups	249	p. 249. [1] Campbell 1903; [4] Lie 1888 (Merker). Two subgroups that a transformation of the group carries into each other. The word has nothing to do with affine geometry
+48	equazione caratteristica	characteristic equation	271	p. 271. [3] Eisenhart 1933
+49	genere (Rang)	rank (Rang)	288	p. 288. [3] Eisenhart 1933. Of a group. Killing's Rang
+50	gruppi simili, simiglianza	similar groups, similarity	291	p. 291. [1] Campbell 1903; [4] Lie 1888 (Merker). One group goes into the other by a change of variables. Eisenhart has equivalent
+51	gruppo reciproco	reciprocal group	317	p. 317. [1] Campbell 1903; [3] Eisenhart 1933; [4] Lie 1888 (Merker)
+52	isomorfismo oloedrico, meriedrico	holoedric, meroedric isomorphism	334	p. 334. [4] Lie 1888 (Merker). Campbell and Eisenhart speak of simple and multiple isomorphism. Today an isomorphism, and a homomorphism onto the group
+53	gruppo complementare	complementary group	340	p. 340. Our own rendering, since no established term was found. Eisenhart has factor group. Today the quotient group
+54	gruppo parametrico	parameter group	354	p. 354. [1] Campbell 1903; [2] Cohen 1911; [3] Eisenhart 1933; [4] Lie 1888 (Merker)
+55	gruppo ampliato	extended group	402	p. 402. Our own rendering, since no established term was found. The group acting on several points at once. Cohen and Eisenhart use extended group for the prolonged group
+56	gruppo prolungato	prolonged group	426	p. 426. [4] Lie 1888 (Merker). Lie has erweitert; Campbell, Cohen and Eisenhart have extended
+57	invariante differenziale	differential invariant	408	p. 408. [1] Campbell 1903; [2] Cohen 1911; [3] Eisenhart 1933; [4] Lie 1888 (Merker)
+58	elemento lineare	lineal element	409	p. 409. [2] Cohen 1911. A point with a direction through it. Campbell has linear element
+59	derivata Schwarziana	Schwarzian derivative	442	p. 442. [6] Craig 1889
+60	gruppo ridotto	reduced group	495	p. 495. Our own rendering, since no established term was found.
+61	gruppo accorciato	shortened group	500	p. 500. Our own rendering, since no established term was found. Lie has verkürzt. Merker has reduced, which here stands for ridotto
+62	gruppo projettivo	projective group	290	p. 290. [1] Campbell 1903; [3] Eisenhart 1933; [4] Lie 1888 (Merker)
+63	gruppo lineare omogeneo	homogeneous linear group	454	p. 454. [1] Campbell 1903; [3] Eisenhart 1933; [4] Lie 1888 (Merker)
+64	collineazione	collineation	22	p. 22. [4] Lie 1888 (Merker)
+65	gruppo dei movimenti	group of motions	31	p. 31. [3] Eisenhart 1933
+66	gruppo delle similitudini	group of similitudes	21	p. 21. Our own rendering, since no established term was found.
+67	complesso lineare	linear complex	22	p. 22. [1] Campbell 1903
+68	ribaltamento	reflection	21	p. 21
+69	sottogruppo rotatorio, traslatorio	rotational, translational subgroup	261	p. 261
+70	cubica gobba	twisted cubic	22	p. 22
+71	rette cicliche	isotropic lines	177	p. 177. [10] Veblen and Young 1918, p. 120
+72	trasformazione equivalente	equivalent transformation	122	p. 122. Our own rendering, since no established term was found. Of the plane: one that preserves areas
+73	fattore integrante	integrating factor	525	p. 525. [2] Cohen 1911; [3] Eisenhart 1933
+74	moltiplicatore di Jacobi	Jacobi multiplier	563	p. 563. [7] Goursat 1917, p. 81 (Jacobi’s multipliers)
+75	quadratura	quadrature	217	p. 217. [1] Campbell 1903; [2] Cohen 1911; [3] Eisenhart 1933
+76	linee integrali	integral curves	589	p. 589. [2] Cohen 1911
+77	sistema fondamentale d'integrali	fundamental system of integrals	616	p. 616. [6] Craig 1889
+78	campo di razionalità	domain of rationality	642	p. 642. [5] Dickson 1903. Kronecker's Rationalitätsbereich
+79	gruppo di razionalità	group of rationality	653	p. 653. Our own rendering, since no established term was found. After Rationalitätsgruppe. Today the differential Galois group
+80	risolvente	resolvent	633	p. 633. [5] Dickson 1903
+81	aggiunta, ampliamento (del campo)	adjunction, extension (of the domain)	12	p. 12. [5] Dickson 1903
+82	cangiamento di variabili	change of variables	37	p. 37. [1] Campbell 1903; [2] Cohen 1911; [3] Eisenhart 1933
+83	prolungamento analitico	analytic continuation	102	p. 102
+84	c. d. d. (come dovevasi dimostrare)	q. e. d.	7	p. 7

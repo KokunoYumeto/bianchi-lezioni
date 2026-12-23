@@ -1,6 +1,6 @@
 # Luigi Bianchi, *Lezioni* — Italian text, English and Chinese translations
 
-Two lecture courses by Luigi Bianchi, in editions made by AI: Volume I of the second edition of the *Lezioni di geometria differenziale* (1902), complete in Italian, English and Simplified Chinese, and the beginning of the *Lezioni sulla teoria dei gruppi continui finiti di trasformazioni* (1902–1903) in Italian and English.
+Two lecture courses by Luigi Bianchi, in editions made by AI: Volume I of the second edition of the *Lezioni di geometria differenziale* (1902), complete in Italian, English and Simplified Chinese, and the *Lezioni sulla teoria dei gruppi continui finiti di trasformazioni* (1903), complete in Italian and English.
 
 ## *Lezioni di geometria differenziale*, second edition, Volume I (Pisa: Spoerri, 1902)
 
@@ -24,22 +24,21 @@ The three files below are the versions of July to December 2026, one for each la
 
 They build with `pdflatex`, run twice in `geometria-differenziale/tex/` (Italian and English), and with `lualatex tex/Bianchi_Lezioni_geometria_differenziale_Volume_I_zh-Hans.tex`, run twice in `geometria-differenziale/tex/zh-hans/` (Chinese, with the Fandol fonts of the TeX distribution).
 
-## *Lezioni sulla teoria dei gruppi continui finiti di trasformazioni*, 1902–1903 (Pisa: Spoerri, 1903)
+## *Lezioni sulla teoria dei gruppi continui finiti di trasformazioni* (Pisa: Spoerri, 1903)
 
-| | PDF | LaTeX |
-| --- | --- | --- |
-| Italian | [PDF](gruppi-continui/pdf/Bianchi_Gruppi_continui_Italiano_pp001-116.pdf) (69 pages) | [LaTeX](gruppi-continui/tex/Bianchi_Gruppi_continui_Italiano_pp001-116.tex) |
-| English | [PDF](gruppi-continui/pdf/Bianchi_Continuous_Groups_English_pp001-116.pdf) (69 pages) | [LaTeX](gruppi-continui/tex/Bianchi_Continuous_Groups_English_pp001-116.tex) |
+**Reader in Italian and English, 23 December 2026:** [PDF](gruppi-continui/reader_italian_english/Bianchi_Gruppi_continui_1903_Italian_English_Reader.pdf) (673 pages) · [LaTeX source](gruppi-continui/reader_italian_english/source/) · [about this edition](gruppi-continui/README.md)
 
-This is a partial edition of the handwritten lecture notes: the table of contents and pages 1–116 of 708, ending in §35 after equation (3₁). Pages 117–708 are not yet transcribed. The files build with `pdflatex`, run twice in `gruppi-continui/tex/`.
+Bianchi's course on Lie's theory of continuous groups, given at Pisa in 1902–1903 and printed from handwriting: all 708 pages, with the title page and the table of contents. As far as we know, this is its first English translation. The numbers in the margin and the letters at the head of each page link the two texts to each other. The appendix gives a glossary with its sources, a guide to the notation, the [slips of the manuscript](gruppi-continui/proofreading/slips_of_the_manuscript.tsv) with reasons, the [places where the mathematics itself is not right](gruppi-continui/proofreading/errors_in_the_mathematics.tsv), and the works that Bianchi names.
 
 ## How it was made
 
-OpenAI GPT-5.6 Sol, working in Codex, and OpenAI models in ChatGPT, at reasoning effort ultra, transcribed both works from the scans and translated them between July and October 2026. The Chinese was translated from the Italian, with the English as an aid. Floris Alderliefste coordinated the edition.
+OpenAI GPT-5.6 Sol, working in Codex, and OpenAI models in ChatGPT, at reasoning effort ultra, transcribed the *Geometria differenziale* from the scans and translated it between July and October 2026. The Chinese was translated from the Italian, with the English as an aid. Floris Alderliefste coordinated the edition.
 
-On 27 October 2026 Claude Opus 5.5 (Anthropic) at effort max compared §112 of the *Geometria differenziale* in all three languages, and page 50 (§14) of the *Gruppi continui* in Italian, with the scans; text and formulas agreed. Claude Fable 5.2 (Anthropic) at effort max made a form of the *Geometria differenziale* for pdfLaTeX in December 2026.
+On 27 October 2026 Claude Opus 5.5 (Anthropic) at effort max compared §112 of the *Geometria differenziale* in all three languages with the scans; text and formulas agreed. Claude Fable 5.2 (Anthropic) at effort max made a form of the *Geometria differenziale* for pdfLaTeX in December 2026.
 
-On 22 December 2026 Claude Opus 5.6 (Anthropic) at effort max compared the whole Italian text of the *Geometria differenziale* with the print, read the English and the Chinese whole against the Italian, corrected the three texts, translated a large part of chapters IX to XIV into Chinese anew, drew the figures, compiled the glossaries, the notation guides and the list of misprints, and made the reader. The other pages of the *Gruppi continui* have not had a second check.
+On 22 December 2026 Claude Opus 5.6 (Anthropic) at effort max compared the whole Italian text of the *Geometria differenziale* with the print, read the English and the Chinese whole against the Italian, corrected the three texts, translated a large part of chapters IX to XIV into Chinese anew, drew the figures, compiled the glossaries, the notation guides and the list of misprints, and made the reader.
+
+The *Gruppi continui* were transcribed and translated anew on 22 and 23 December 2026: read twice from the photographs by Claude Opus 5.6 and Claude Sonnet 5.6, both at effort low, translated by OpenAI GPT-6.2 Sol at reasoning effort max, and read again beside the Italian by Claude Opus 5.6 at effort high. The whole account is [here](gruppi-continui/README.md#how-it-was-made).
 
 Errors may remain. Corrections are welcome through the [issues page](https://github.com/KokunoYumeto/bianchi-lezioni/issues).
 
@@ -48,9 +47,9 @@ Errors may remain. Corrections are welcome through the [issues page](https://git
 - *Geometria differenziale*: the scans of two copies on the Internet Archive, [lezionidigeomet00unkngoog](https://archive.org/details/lezionidigeomet00unkngoog) and [lezionidigeomet01unkngoog](https://archive.org/details/lezionidigeomet01unkngoog) (Google digitizations).
 - *Gruppi continui*: the photographs of the TIB Hannover copy (shelfmark Mr.I 583), [doi:10.14463/GBV:885209656](https://doi.org/10.14463/GBV:885209656).
 
-## Building the reader
+## Building the readers
 
-Run `pdflatex main.tex` in `geometria-differenziale/reader_italian_english_chinese/source/` until the references settle (three runs). No Chinese fonts are needed: the shapes of the characters (Noto Serif CJK and Noto Sans CJK, SIL Open Font License 1.1) stand in the source.
+Run `pdflatex main.tex` in the `source/` folder of a reader until the references settle (three runs). No Chinese fonts are needed: the shapes of the characters (Noto Serif CJK and Noto Sans CJK, SIL Open Font License 1.1) stand in the source.
 
 ## Rights
 
