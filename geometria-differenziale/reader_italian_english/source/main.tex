@@ -1,0 +1,65 @@
+% Luigi Bianchi, Lezioni di geometria differenziale, volumes I to III. Run pdfLaTeX on main.tex three times.
+\pdfminorversion=7
+\pdfdecimaldigits=2
+\pdfobjcompresslevel=2
+\documentclass[11pt]{article}
+\usepackage[a4paper,left=19.5mm,right=19.5mm,top=21.5mm,bottom=20.5mm,headheight=16pt,headsep=11pt,footskip=25pt]{geometry}
+\usepackage{cmap}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage{textcomp}
+\usepackage{iftex}
+\usepackage[ngerman,french,english]{babel}
+\babelprovide[import]{italian}
+\babelhyphenation{Floris Alderliefste}
+\usepackage{amsmath}
+\usepackage{amssymb}
+\usepackage{array}
+\usepackage{booktabs}
+\usepackage{pdflscape}
+\usepackage{adjustbox}
+\usepackage{diagbox}
+\usepackage{mathrsfs}
+\usepackage{graphicx}
+\usepackage{newunicodechar}
+\usepackage{needspace}
+\usepackage{tikz}\usetikzlibrary{decorations.pathreplacing}
+\usepackage{url}
+\usepackage[protrusion=true,expansion=false]{microtype}
+\microtypesetup{letterspace=150}
+\usepackage{xcolor}
+\usepackage[unicode,colorlinks=true,linkcolor={blue!50!black},urlcolor={blue!50!black},bookmarksnumbered=false,bookmarksopen=true,bookmarksopenlevel=0,pdfpagemode=UseOutlines,hypertexnames=false,hyperfootnotes=false,pageanchor=false]{hyperref}
+\usepackage{lightlinks}
+\usepackage[user,abspage,lastpage]{zref}
+\makeatletter\g@addto@macro\UrlBreaks{\do\-}\makeatother
+\input{glyphtounicode}\pdfgentounicode=1
+\renewcommand{\UrlFont}{\fontencoding{T1}\ttfamily}
+\providecommand{\IfFontExistsTF}[3]{#3}
+\newunicodechar{§}{\S{}}
+\newunicodechar{—}{---}
+\newunicodechar{“}{``}
+\newunicodechar{”}{''}
+\newunicodechar{„}{\quotedblbase{}}
+\input{style}
+\begin{document}
+\input{cover}
+\input{contents}
+\pagestyle{reading}
+\begingroup\renewcommand{\Here}{it}\renewcommand{\Other}{en}\csname L@it@words\endcsname\renewcommand{\HereName}{Italian}\renewcommand{\FigWord}[1]{Fig.~#1.\textsuperscript{a}}\renewcommand{\OtherName}{English}
+\bookmark[dest=it-front-1,level=0]{Italian text, AI-transcribed}
+\selectlanguage{italian}\frenchspacing
+\input{italian-1}
+\input{italian-2}
+\input{italian-3}
+\clearpage\endgroup
+\begingroup\renewcommand{\Here}{en}\renewcommand{\Other}{it}\csname L@en@words\endcsname\renewcommand{\HereName}{English}\renewcommand{\OtherName}{Italian}
+\bookmark[dest=en-front-1,level=0]{English AI translation}
+\selectlanguage{english}\frenchspacing
+\input{english-1}
+\input{english-2}
+\input{english-3}
+\clearpage\endgroup
+\pagestyle{guide}
+\input{appendix}
+\end{document}

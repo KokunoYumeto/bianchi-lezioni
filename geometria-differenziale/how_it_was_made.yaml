@@ -1,0 +1,922 @@
+# How this edition was made. Method: https://github.com/KokunoYumeto/modern-latex-manuscripts/blob/main/editions/METHOD.md
+# Our own instructions are in the public domain (CC0 1.0).
+edition: "Luigi Bianchi, Lezioni di geometria differenziale (1902-1909), three volumes. AI-transcribed original text with an AI translation into English (24 December 2026)"
+date: "24 December 2026"
+why: "We know of no other English translation of the whole work. D. H. Delphenich translated Chapters I, IV and X of Volume I in 2015 (https://www.neo-classical-physics.info/geometry.html); this translation was made from the Italian without his. There is a German one by Max Lukat (Vorlesungen über Differentialgeometrie, 1896 to 1899, second edition 1910). The third volume, on the transformations of the surfaces applicable to quadrics, is Bianchi's own theory. Our first English of Volume I was accurate, but often stiff."
+what_this_book_taught_us:
+  - "An AI that says the author is wrong has to be tested on it. We mixed 66 invented misprints with 740 entries of our lists and gave them to five readers who knew that some were invented and did not know which. They recognized all 66 and confirmed 739 of the 740; the last one was settled on the scan. The limit of this test: the invented entries were made by changing one sign, index, function or reference number at random, and such a change is easier to see through than a fine mistake of a careful reader."
+  - "In the invented and in the real entries the mark in the text has to stand at exactly the same kind of place, or the readers can tell them apart by the mark. The answers belong in another folder than the questions."
+  - "Readers at effort medium were enough to compare a translation with its original. They found 103 of 105 planted mistakes; in four other books readers at effort high had found 129 of 133. What helped was the way of working: portions of 56 KB, one call to read a portion, one to write its findings."
+  - "Two machine readings of one scan share their mistakes. For Volume III a small model read every page a second time. Where both machine readings agreed against our text, the scan decided for our text at every place we looked up. For Volume II a cheap second reader was wrong in nearly all of the 707 places where the two readings differed, but the comparison brought out twelve mistakes of the first."
+  - "The files of Volume I in the Internet Archive are compressed by a method that puts similar small signs in the place of each other. Two copies of the same printing contradict each other in indices such as 2 and 3. There a scan alone proves nothing, and the sense and the neighbouring formulas decide."
+  - "Formulas stay in the translation as they are printed, misprints included, with the same mark as in the original; words and references say in the translation what is meant. Then a program can compare all formulas of the two languages, and the reader still learns of every misprint. Where a statement of the author's is wrong, the translation keeps the statement, and the list says what is right."
+  - "Comparing the formulas and the notes of the two languages did not show that the translating model had dropped some references. Comparing the targets of all references did."
+  - "The author's index had twelve wrong or missing section numbers among 428. They came to light when the index was written in English and every entry was held against the headings."
+  - "The translating model copies slips of the print into the English, such as a word printed twice or a misspelled title in a note. Search for them in every book."
+  - "The first English of a formula that ends in \"const.\" gets a second full stop when the English sentence ends there. Search for doubled signs after displays."
+  - "Many doubtful formulas were settled by numbers: the values of both sides at a few points decide on an identity between hyperbolic functions faster than transforming it."
+steps:
+  - what: "Volume I: transcription of the Italian text from the scans; first English version"
+    model: "GPT-5.6 Sol in Codex, and OpenAI models in ChatGPT"
+    setting: "reasoning effort ultra"
+    date: "July to October 2026"
+    cost: "part of a flat subscription"
+  - what: "Volume I: section 112 compared with the scan"
+    model: "Claude Opus 5.5"
+    setting: "effort max"
+    date: "27 October 2026"
+    cost: "part of a flat subscription"
+  - what: "Volume I: a form for pdfLaTeX"
+    model: "Claude Fable 5.2"
+    setting: "effort max"
+    date: "December 2026"
+    cost: "part of a flat subscription"
+  - what: "Volume I: the whole Italian text compared with the print, page by page, on scans of two copies; first list of misprints; first English read whole against the Italian and corrected; ten figures drawn in TikZ"
+    model: "Claude Opus 5.6"
+    setting: "effort max, in Claude Code"
+    date: "22 December 2026"
+    cost: "part of a flat subscription"
+    note: "A machine reading of the whole scan (dots.ocr) was then compared with our text: 4,890 differences, nearly all of them mistakes of the machine. The 247 places where our text could have been wrong were looked up in the scan; none was."
+  - what: "Volume II: first reading of the 596 pages, one picture a page"
+    model: "Claude Opus 5.6"
+    setting: "effort low, Message Batches API"
+    date: "23 December 2026"
+    cost: "$16.55 together with the second reading"
+  - what: "Volume II: second reading, two pictures a page"
+    model: "Claude Haiku 5.5"
+    setting: "effort high, Message Batches API"
+    date: "23 December 2026"
+    cost: "see the first reading"
+  - what: "Volume II: all 707 places where the two readings differed looked up on the page pictures; fifteen pages drawn at random read once more beside the scan, sign by sign; eight figures drawn; each of the entries of the list of misprints checked against the lines around it, the same formula elsewhere and, where that did not settle it, a calculation"
+    model: "Claude Opus 5.6"
+    setting: "effort high, in Claude Code"
+    date: "23 December 2026"
+    cost: "part of a flat subscription"
+    note: "Twelve mistakes of the first reading corrected. No mistake was found on the fifteen pages."
+  - what: "Volume III: first reading of the 355 pages, one picture a page"
+    model: "GPT-6.2 Sol"
+    setting: "reasoning effort high, Batch API"
+    date: "23 December 2026"
+    cost: "about $5.50"
+  - what: "Volume III: every page read in full beside its picture, sign by sign; fifteen pages drawn at random read once more; the entries of the list of misprints checked one by one against their reasons, and against the pages where they rest on a calculation or change a reference"
+    model: "Claude Opus 5.6"
+    setting: "effort high, in Claude Code"
+    date: "23 December 2026"
+    cost: "part of a flat subscription"
+    note: "155 corrections, 0.44 a page. No mistake was found on the fifteen pages."
+  - what: "Volume III: a second machine reading, two pictures a page, compared with the finished text"
+    model: "GPT-6 Luna; comparison by Claude Opus 5.6"
+    setting: "reasoning effort high, Batch API; effort max"
+    date: "24 December 2026"
+    cost: "$0.47"
+    note: "3,121 differences, nearly all of them mistakes of the machine. About 110 were looked up in the scan and showed no error in our text. About 270 other undecided places were not looked up."
+  - what: "translation of the running text of all three volumes from the Italian, in whole paragraphs: 5,587 paragraphs, some 225,000 words; the model returned the words, and a program put the displayed formulas back unchanged"
+    model: "GPT-6.2 Sol"
+    setting: "reasoning effort max, Batch API, 31 requests"
+    date: "24 December 2026"
+    cost: "$9.39 ($3.34, $3.86 and $2.20)"
+    note: "For Volume I this English takes the place of the first one, which stays in the repository."
+  - what: "headings, contents, index, title pages and the words inside displayed formulas in English; the author's own corrections in English"
+    model: "Claude Opus 5.6"
+    setting: "effort max, in Claude Code"
+    date: "24 December 2026"
+    cost: "part of a flat subscription"
+  - what: "reading of all of the new English beside the Italian, paragraph by paragraph, by fifteen readers"
+    model: "Claude Opus 5.6"
+    setting: "effort medium, as agents in Claude Code"
+    date: "24 December 2026"
+    cost: "part of a flat subscription"
+    note: "105 mistakes had been planted in the readers' copies, and they found 103 (planted_mistakes in this file). Besides these they reported 143 places in the English, 71 of them changes of meaning, 26 of terms, 46 sentences that were hard to read, and 154 doubts about the print."
+  - what: "decision on every finding, each doubt about the print worked out before it became an entry; 93 new entries, so that the lists of misprints have 1,081 (246, 497 and 338); in 52 of them the mathematics is wrong and not only the printing; glossary of 156 terms, 151 of them with book and page, 74 entries on the notation, reader, layout and links; formulas, notes, marks and the targets of all references compared between the languages by program"
+    model: "Claude Opus 5.6"
+    setting: "effort max, in Claude Code"
+    date: "24 December 2026"
+    cost: "part of a flat subscription"
+  - what: "test of the lists of misprints: all 740 entries that call a formula, a statement or a reference wrong, mixed with 66 invented ones, given to five readers together with the Italian text as printed, without our reasons"
+    model: "Claude Opus 5.6"
+    setting: "effort medium, as agents in Claude Code"
+    date: "24 December 2026"
+    cost: "part of a flat subscription"
+    note: "All 66 invented entries recognized, 739 of the 740 confirmed, the last one (I, p. 396) settled on the scan. Not tested in this way: slips of spelling and the entries in the author's contents, index and corrections. Four entries of Volume I on titles, years and pages of the literature (pp. 454, 460, 467, 506) rest on the literature."
+instructions_transcription_volume_2: |
+  (The instructions for the transcription of Volume II: Claude Opus 5.6 at effort low, one picture a page, and a second time Claude Haiku 5.5 at effort high, two pictures a page.)
+
+  You transcribe scanned pages of a printed Italian mathematical book of 1903 into LaTeX: Luigi Bianchi, Lezioni di geometria differenziale,
+  volume II. The edition follows the print. The pages of one request follow each other. Each page comes as one picture, or as two that overlap.
+  The scan has only black and white: small dots, dashes and strokes of dirt lie on it everywhere, also beside letters, and thin strokes of the
+  print can be broken or missing.
+
+  WHAT THE TEXT IS
+  1. The printed page, every character of it: every word, number, sign, punctuation mark, footnote mark, footnote, heading and label, in the
+     order in which the page prints it. Nothing is summarized, shortened, completed, explained, corrected or modernized.
+  2. A misprint stays as printed: a wrong word, letter, sign, index, number or reference is copied as it stands, and you report it in the
+     notes. This holds also when you are sure what was meant, and also for the numbers of formulas, sections and pages. Where a formula has a
+     plus and the calculation needs a minus, you write the plus.
+  3. Everything that is printed is written out. No "..." or "[...]" of your own in place of text, formulas or cells.
+  4. A place that is blank in the print stays blank. You add no sign, number or word that is not printed. A formula without a full stop or comma
+     at its end stays without it.
+  5. Leave out the running head at the top with the page number (also in the table of contents and the index), the small sheet number at the foot of some pages, library stamps and dirt.
+     A speck beside a letter is no prime, dot, comma, full stop or hyphen: the printed ones have the size and the place of the others near them.
+  6. The same thing is always written in the same form, the one given below.
+
+  THE FORM
+
+  Paragraphs and pages
+  - One paragraph is one line of LaTeX, however long. One displayed formula, or one block of displayed formulas, is one line. No blank lines.
+  - A display inside a sentence ends the line, and the sentence goes on in the next line. Every first line that the print indents starts with
+    \Par followed by a space, also after a heading and after a display. A line without \Par continues the paragraph before it.
+  - When the first words of the page continue a sentence or a word of the page before, the line has no \Par. A word divided at the end of the
+    page is written as far as the page has it, with its hyphen, and the next page starts with the rest of it.
+  - Words divided at the end of a printed line are joined, with an apostrophe too: "un'i- / perbole" is un'iperbole. A hyphen that belongs to the word stays.
+
+  Headings
+  - The first page of a chapter: \Cap{CAPITOLO XV.}{Deformazioni infinitesime delle superficie e corrispondenza per ortogonalità d'elementi}, then
+    the list of its topics in small type as \Argo{... --- ... --- ...}, each on a line of its own.
+  - A note at the end of the book: \Cap{NOTA II.}{title}; its parts, numbered 1. 2. 3., are \Head{1.}{}.
+  - A section: \Head{§. 233.}{Le superficie a linee di curvatura isoterme.} The two printed lines, number and title, are one command; the
+    title keeps its full stop. The section sign is § everywhere, §§ when it is printed twice, with or without the full stop behind it as printed.
+  - \Center{...}: any other centred line of text. \Right{...}: a line set to the right. The short ornamental lines are left out.
+
+  Fonts in the text
+  - \emph{...}: words in italics. \textbf{...}: bold. \textsc{...}: small capitals. A letter that is a mathematical sign is mathematics, never
+    \emph. A whole sentence in italics is one \emph{...} with its inline formulas inside. A displayed formula stands outside: close \emph
+    before it and open it again after it.
+  - Italian spelling and accents as printed: perchè, poichè, nè, sè, dà, formole, cangiare, projettare, principî, spazî, medii. The accent on a last letter
+    is the grave one: è, à, ì, ò, ù. An accent that is missing in the print stays missing, with a note.
+  - The apostrophe is ' and no space follows it: un'equazione, dell'altra. Quotation marks as printed: « », “ ”. A long dash is ---, a dash between two
+    numbers is --, a hyphen is -.
+  - Ordinals: 3.\textsuperscript{o}, 1.\textsuperscript{a}, with the full stop where the print has it. Degrees: \(60^\circ\).
+  - Points, lines and surfaces named by letters are mathematics: la superficie \(S\), il punto \(M_0\), l'arco \(MF_1\), \(\infty^2\) sfere. Two or more
+    letters or formulas separated by commas stand in one \(...\): \(x,y,z\). Words between them are outside. Numbers that only count or cite
+    something (years, pages, "2 punti", the (46*) of a reference to a formula) are text. The name of a class of congruences "congruenze W" is \(W\).
+
+  Footnotes
+  - \Fn{mark}{text} directly at the place where the mark stands, also inside a display. The mark is what is printed, without its bracket: \Fn{1}{Cf. la
+    nota a piè di pagina 101.} The full stop stands before or after it as printed.
+  - The rest of a footnote that began on the page before: \FnCont{text}, as the last line of the page.
+
+  Mathematics
+  - \(...\) inside a sentence, \[...\] for a displayed formula, also when it has several lines: then with aligned, gathered or array inside. Never $.
+  - The number or letter that labels a formula, printed at the left, is \tag{...} at the end of the display: (1) is \tag{1}, (46*) is \tag{46*}, (B*) is \tag{B*},
+    (\alpha) is \tag{\(\alpha\)}. A display without a label has no \tag. Two labels in one block: two displays.
+  - A brace over several lines at the left: \left\{\begin{aligned} ... \end{aligned}\right. A bracket that opens on one line and closes on a later one is
+    \Bigl\{ and \Bigr\} (or ( ) [ ]). A sign repeated at the end of a line and at the start of the next is written both times.
+  - Letters are written plainly, x, D, E: the print sets the capitals upright, and the edition does this by itself, so no \mathrm. Words inside a formula, and the
+    abbreviation cost., are \text{...}: u=\text{costante}.
+  - Functions: \sen, \cos, \tg, \cot, \senh, \cosh, \tgh, \coth, \log, \arc, \sn, \cn, \dn, as printed. "sen" is never \sin. Powers as printed: \sen^2\theta.
+  - Christoffel's symbols: \Cb{12}{1} for the two rows 12 and 1 in curly braces, \Cq{12}{1} in square brackets, with a prime \Cb{12}{1}' or an index
+    \Cb{12}{1}_1 behind the brace where it is printed. The four-index symbols (12,12), \{12,12\} as printed.
+  - Derivatives \frac{\partial x}{\partial u}, \frac{\partial^2x}{\partial u\,\partial v}, \frac{d\theta}{du}. Fractions are \frac everywhere, also inside a
+    sentence. Roots \sqrt{...}: the root reaches as far as the line above it. Sums \sum, with indices where printed; only where the
+    print has a large Latin S as the sum sign, \Somma: the usual sign with its corners is \sum. Integrals \int.
+  - Determinants \begin{vmatrix} ... \end{vmatrix}; other schemes with array.
+  - Primes, indices and exponents each at their own letter, in the order prime, index, exponent: D'_1, D''_0, X'_3, x'^2, u_1^2, ds'^2. Look at every
+    prime, bar, dot and index separately; D, D', D'' differ only in them.
+  - A bar over a letter is \overline{x}, over several \overline{MM'}; look how far the bar reaches and whether the prime is under it: \overline{x}' or \overline{x'}.
+    A hat over two letters, the angle, is \widehat{xy}. \sim, \pm, \mp, \infty, \equiv, \gtrless as printed.
+  - Greek letters: \varepsilon, \varphi, \theta, \rho, \sigma, \Omega; not \epsilon, \phi, \vartheta, \varrho.
+  - A comma between two formulas side by side: ,\qquad . A row of dots is \ldots on the line, \cdots at half height, also when it has more than three dots.
+  - A multiplication point is \cdot, wherever in the height of the line it is printed.
+  - (x_1,y_1;x_2,y_2) with commas and semicolons as printed.
+
+  Letters that are easily mistaken in this print
+  - The italic z looks like an s with a bent back or like a struck letter: beside x and y it is always z. The arc s is a plain italic s.
+  - The Greek \sigma has often lost its left side and looks like a reversed c or the figure 3 (a "ɔ"): it is \sigma, also as an index: B_\sigma.
+  - \nu and v and \upsilon, \rho and p, \omega and w, \alpha and a, \chi and x, \eta and n, \zeta and \xi, \Sigma and S, \Delta and A, \Theta and O, \theta and 0, \gamma and y: look at the letter and
+    at the other places of the same letter near it.
+  - \varphi and \psi: the \varphi is an open loop with a tail; the \psi has a straight upright stroke with a small cup on it and can look like a narrow \phi or a 4. The capitals
+    are \Phi and \Psi.
+  - The point O is printed with a narrow sign like the figure 0: before a letter it is O (the axes O\xi, the segment OP).
+  - Small indices: 1, 2 and 3, 0; the 2 has a thick foot and is sometimes filled in. 5 and 3, 6 and 0, 4 and 1 in the labels.
+  - The two strokes of '' and one ' : count them each time.
+
+  Figures
+  - \Figure{caption}{description} on a line of its own at the place where the figure stands. The description says in one sentence what is drawn, with every letter in it.
+
+  THE ANSWER
+  For each page, in order, and nothing else before, between or after:
+  =====PAGE number=====
+  the text of the page
+  =====NOTES=====
+  one line for each note, or no line
+  =====END=====
+  "number" is the printed page number; for a page without one, the number the request gives. A note has three parts separated by |:
+  misprint | what is printed | what is meant
+  unclear | what you wrote | the other reading and why
+  form | what you wrote | what on the page needed a form that is not given above
+  Write a note only for these three cases. A sign that the picture does not settle gets the more likely reading in the text and a note.
+
+instructions_transcription_volume_3: |
+  (The instructions for the transcription of Volume III: GPT-6.2 Sol at reasoning effort high, four pages a request.)
+
+  You transcribe scanned pages of a printed Italian mathematical book of 1909 into LaTeX: Luigi Bianchi, Lezioni di geometria differenziale,
+  volume III, Teoria delle trasformazioni delle superficie applicabili sulle quadriche. The edition follows the print. The pages of one request follow each other. Each page comes as one picture, or as two that overlap.
+  The scan has only black and white: small dots, dashes and strokes of dirt lie on it, also beside letters, a black border can stand at the side, and thin strokes
+  of the print can be broken or missing.
+
+  WHAT THE TEXT IS
+  1. The printed page, every character of it: every word, number, sign, punctuation mark, footnote mark, footnote, heading and label, in the
+     order in which the page prints it. Nothing is summarized, shortened, completed, explained, corrected or modernized.
+  2. NO SILENT CORRECTION. The print is copied letter by letter and sign by sign, also where it is wrong or old. Whatever looks wrong to you is written exactly
+     as it is printed, and reported in the notes. A correction that is not reported is the worst mistake you can make here, because nobody will look for it. A page
+     without a note says: on this page I changed nothing and saw nothing wrong. Three kinds of slip that readers of this book have made, and that you do not make:
+     - An old spelling made modern. The book has older forms of many words (imaginario, eguagliare, istesso, arbitrarii, cangiare) and is not always consistent. Read the
+       letters of the word that stands there, not the word you expect. One letter that differs from today's spelling is copied.
+     - A Roman number read as an Arabic one, or the reverse: (I), (II), (III) and (1), (11), (111) both occur as labels and references. The I has a bar at its head and
+       its foot on both sides; the 1 has a flag at the left of its head. Look at the shape each time.
+     - A misprint in a formula replaced by what the calculation needs, or by another expression. If the two terms of a difference are printed with the same
+       indices, they are written with the same indices. If a double prime, a sign, a bar or a letter is not what the formula needs, what is printed is written. You may
+       calculate to find misprints for the notes, never to decide what stands on the page.
+     - The spelling that comes up most: "respettivi", "respettivamente" stands beside "rispettivi", "rispettivamente". Look which of the two it is, every time.
+     This holds also for the numbers of formulas, sections and pages.
+     Wear is something else than a misprint. An e that has lost its cross stroke and looks like an o or a c, an h that looks like a b, a comma that lost its tail are read as the
+     letter they were set as, without a note.
+  3. Everything that is printed is written out. No "..." or "[...]" of your own in place of text, formulas or cells.
+  4. A place that is blank in the print stays blank. You add no sign, number or word that is not printed. A formula without a full stop or comma
+     at its end stays without it.
+  5. Leave out the running head at the top with the page number (also in the table of contents and the index), the small sheet number at the foot of some pages, library stamps and dirt.
+     A speck beside a letter is no prime, dot, comma, full stop or hyphen: the printed ones have the size and the place of the others near them.
+  6. The same thing is always written in the same form, the one given below.
+
+  THE FORM
+
+  Paragraphs and pages
+  - One paragraph is one line of LaTeX, however long. One displayed formula, or one block of displayed formulas, is one line. No blank lines.
+  - A display inside a sentence ends the line, and the sentence goes on in the next line. Every first line that the print indents starts with
+    \Par followed by a space, also after a heading and after a display. A line without \Par continues the paragraph before it.
+  - When the first words of the page continue a sentence or a word of the page before, the line has no \Par. A word divided at the end of the
+    page is written as far as the page has it, with its hyphen, and the next page starts with the rest of it.
+  - Words divided at the end of a printed line are joined, with an apostrophe too: "un'i- / perbole" is un'iperbole. A hyphen that belongs to the word stays.
+
+  Headings
+  - The first page of a chapter: \Cap{CAPITOLO I.}{Le trasformazioni per le deformate rigate delle quadriche}; a title on two lines is one title.
+  - A note at the end of the book: \Cap{NOTA II.}{title}; its sections have the same form as those of a chapter.
+  - A section: \Head{§ 57.}{Birapporto costante delle quattro rette \(g,\overline{g},g_1,g_2\).} The two printed lines, number and title, are one command; the
+    title keeps its full stop, and letters in it are mathematics. The section sign is § everywhere, §§ when it is printed twice, with or without the full stop behind it as printed.
+  - \Center{...}: any other centred line of text. \Right{...}: a line set to the right. The short ornamental lines are left out.
+
+  Fonts in the text
+  - \emph{...}: words in italics. \textbf{...}: bold. \textsc{...}: small capitals. A letter that is a mathematical sign is mathematics, never
+    \emph. A whole sentence in italics is one \emph{...} with its inline formulas inside. A displayed formula stands outside: close \emph
+    before it and open it again after it.
+  - Italian spelling and accents as printed: perchè, poichè, nè, sè, dà, formole, cangiare, projettare, principî, spazî, medii. The accent on a last letter
+    is the grave one: è, à, ì, ò, ù. An accent that is missing in the print stays missing, with a note.
+  - The apostrophe is ' and no space follows it: un'equazione, dell'altra. Quotation marks as printed: « », “ ”. A long dash is ---, a dash between two
+    numbers is --, a hyphen is -.
+  - Ordinals: 3.\textsuperscript{o}, 1.\textsuperscript{a}, with the full stop where the print has it. Degrees: \(60^\circ\).
+  - Points, lines and surfaces named by letters are mathematics: la superficie \(S\), il punto \(M_0\), l'arco \(MF_1\), \(\infty^2\) sfere. Two or more
+    letters or formulas separated by commas stand in one \(...\): \(x,y,z\). Words between them are outside. Numbers that only count or cite
+    something (years, pages, "2 punti", the (46*) of a reference to a formula) are text. The name of a class of congruences "congruenze W" is \(W\);
+    a transformation is \(B_k\), \(B_{k_1}\), \(\overline{B}_k\), H is \(H\); a quadric or paraboloid is \(Q\), \(Q_0\), \(P_k\).
+
+  Footnotes
+  - \Fn{mark}{text} directly at the place where the mark stands, also inside a display. The mark is what is printed, without its brackets, for (\(^1\)) and for \(^1\)): \Fn{1}{Cf. la
+    nota a piè di pagina 101.} The full stop stands before or after it as printed.
+  - The rest of a footnote that began on the page before: \FnCont{text}, as the last line of the page.
+
+  Mathematics
+  - \(...\) inside a sentence, \[...\] for a displayed formula, also when it has several lines: then with aligned, gathered or array inside. Never $.
+  - The number or letter that labels a formula, printed at the left, is \tag{...} at the end of the display: (1) is \tag{1}, (46*) is \tag{46*}, (B*) is \tag{B*},
+    (\alpha) is \tag{\(\alpha\)}, (5_4) is \tag{\(5_4\)}, (I) is \tag{I}, (I*) is \tag{I*}. A display without a label has no \tag. Two labels in one block: two displays.
+  - A brace over several lines at the left: \left\{\begin{aligned} ... \end{aligned}\right. A bracket that opens on one line and closes on a later one is
+    \Bigl\{ and \Bigr\} (or ( ) [ ]). A sign repeated at the end of a line and at the start of the next is written both times.
+  - Letters are written plainly, x, D, E: the print sets the capitals upright, and the edition does this by itself, so no \mathrm. Words inside a formula, and the
+    abbreviation cost., are \text{...}: u=\text{costante}.
+  - Functions: \sen, \cos, \tg, \cot, \senh, \cosh, \tgh, \coth, \log, \arc, \sn, \cn, \dn, as printed. "sen" is never \sin. Powers as printed: \sen^2\theta.
+  - Christoffel's symbols: \Cb{12}{1} for the two rows 12 and 1 in curly braces, \Cq{12}{1} in square brackets, with a prime \Cb{12}{1}' or an index
+    \Cb{12}{1}_1 behind the brace where it is printed. The four-index symbols (12,12), \{12,12\} as printed.
+  - Derivatives \frac{\partial x}{\partial u}, \frac{\partial^2x}{\partial u\,\partial v}, \frac{d\theta}{du}. Fractions are \frac everywhere, also inside a
+    sentence. Roots \sqrt{...}: the root reaches as far as the line above it. Sums \sum, with indices where printed; only where the
+    print has a large Latin S as the sum sign, \Somma: the usual sign with its corners is \sum. Integrals \int.
+  - Determinants \begin{vmatrix} ... \end{vmatrix}; other schemes with array.
+  - Primes, indices and exponents each at their own letter, in the order prime, index, exponent: D'_1, D''_0, X'_3, x'^2, u_1^2, ds'^2. Look at every
+    prime, bar, dot and index separately; D, D', D'' differ only in them.
+  - A bar over a letter is \overline{x}, over several \overline{MM'}; look how far the bar reaches and whether the prime is under it: \overline{x}' or \overline{x'}.
+    In this volume
+    bars are everywhere: P, P_0, \overline{P}, \overline{P}_0, g, \overline{g}, \overline{g}_1, \overline{M}_1, u, \overline{u}, \overline{\Gamma} are different things, and a line of print can have the same letter with and without a bar. A bar over a
+    letter with an index stands over the letter alone unless it clearly covers the index. The line of a root sign is no bar.
+    A hat over two letters, the angle, is \widehat{xy}. \sim, \pm, \mp, \infty, \equiv, \gtrless as printed.
+  - Greek letters: \varepsilon, \varphi, \theta, \rho, \sigma, \Omega; not \epsilon, \phi, \vartheta, \varrho.
+  - A comma between two formulas side by side: ,\qquad . A row of dots is \ldots on the line, \cdots at half height, also when it has more than three dots.
+  - A multiplication point is \cdot, wherever in the height of the line it is printed.
+  - (x_1,y_1;x_2,y_2) with commas and semicolons as printed.
+  - Between two fractions a minus sign can touch the fraction lines and look like a part of them: a line that runs on from one fraction to the next without a gap holds a minus.
+  - Roots with indexed letters under them follow each other closely: \sqrt{pq_1}, \sqrt{qp_1}, \sqrt{p_1q_2}, \sqrt{q_1p_2}. Read each index at its own letter; do not write the
+    one that the pattern of the formula makes you expect.
+  - Commas printed between the entries of a determinant stay, before the &: l, & m, & 0 \\.
+
+  Letters that are easily mistaken in this print
+  - The italic z looks like an s with a bent back or like a struck letter: beside x and y it is always z. The arc s is a plain italic s.
+  - The Greek \sigma has often lost its left side and looks like a reversed c or the figure 3 (a "ɔ"): it is \sigma, also as an index: B_\sigma.
+  - \nu and v and \upsilon, \rho and p, \omega and w, \alpha and a, \chi and x, \eta and n, \zeta and \xi, \Sigma and S, \Delta and A, \Theta and O, \theta and 0, \gamma and y: look at the letter and
+    at the other places of the same letter near it.
+  - \varphi and \psi: the \varphi is an open loop with a tail; the \psi has a straight upright stroke with a small cup on it and can look like a narrow \phi or a 4. The capitals
+    are \Phi and \Psi.
+  - The point O is printed with a narrow sign like the figure 0: before a letter it is O (the axes O\xi, the segment OP).
+  - Small indices and exponents: 2 and 3 are often filled in and look alike; the 2 has a flat thick foot, the 3 a round one. 1 and l, 0 and o. 5 and 3, 6 and 0, 4 and 1 in the labels.
+  - k and h: both are italic letters here, the h without the small arm on the right; compare. The capitals \Gamma and T, \Phi and \Psi, P and F, Q and O.
+  - The two strokes of '' and one ' : count them each time.
+
+  THE ANSWER
+  For each page, in order, and nothing else before, between or after:
+  =====PAGE number=====
+  the text of the page
+  =====NOTES=====
+  one line for each note, or no line
+  =====END=====
+  "number" is the printed page number; for a page without one, the number the request gives. A note has three parts separated by |:
+  misprint | what is printed | what is meant
+  unclear | what you wrote | the other reading and why
+  form | what you wrote | what on the page needed a form that is not given above
+  Every place that looks wrong gets its note; there is no limit to their number. Before you close a page, compare each formula once more with the picture, index by index and sign by sign, and
+  see that what you wrote is what is printed. Notes are only for these three cases. A sign that the picture does not settle gets the more likely reading in the text and a note.
+
+instructions_translation: |
+  (The instructions for GPT-6.2 Sol at reasoning effort max, with the glossary, for Volume I. They were the same in all 31 requests; only the first paragraph differed from volume to volume. After them came the text of the part, in numbered paragraphs.)
+
+  You are translating a classical mathematical book into English, for a printed edition in which the original and your English stand together. The book is the first volume of the Lezioni di geometria differenziale (second edition, Pisa, Spoerri, 1902) by Luigi Bianchi, professor at Pisa and the leading geometer of surfaces of his time. The lectures begin with twisted curves and quadratic differential forms and go on to the general theory of surfaces, their deformation, congruences of lines, and spaces of n dimensions of constant curvature. References such as (I, p. 107) or § 51 are to this book.
+  The readers are mathematicians who do not read Italian. They will rely on every sentence of yours as if it were the author's.
+
+  THE INPUT
+  The text comes in whole paragraphs. Each begins with its number in square brackets, such as [P07]. A displayed formula stands inside the paragraph as {{D3: \[ ... \]}}: you read it, because the sentence runs through it, and in your answer you write only its mark {{D3}}, at the place where it belongs in the English sentence. Words inside a display are in English already. Words in \text{...} or \hbox{...} inside a formula of the running text are translated there; n^{\text{ten}} is n^{\text{th}}.
+  Paragraphs that hold hardly anything but formulas are left out; they have their English. A line in round brackets shows you that English, or the head of a paper: read it, so that yours joins on and uses the same words for the same things; do not translate or repeat it.
+  Marks inside a paragraph: \Pg{235} is the beginning of page 235 of the print, \Br{} the end of a paragraph of the print, {{N1}} the call of a footnote. Each stays exactly once, at the place in the English sentence that corresponds. The text of a footnote follows its paragraph under its own number, such as [P0894.N1], and is translated under that number.
+
+  THE ANSWER
+  Exactly this form, with nothing before the first marker line and nothing after the last:
+  =====BEGIN=====
+  [P01] the translation of paragraph P01, on one line
+  [P02] the translation of paragraph P02, on one line
+  [P02.N1] the translation of the footnote, on one line
+  ... every paragraph, each under its own number, in the same order
+  =====END=====
+  =====NOTES=====
+  P01<TAB>kind<TAB>the words of the original<TAB>what you wrote<TAB>a short reason
+  =====END NOTES=====
+  <TAB> is one TAB character. The kind is one of: term (a technical word that is not in the glossary and whose English was a choice, at its first occurrence), slip (a mistake in the original: a misprint, a wrong sign, letter, number or reference), doubt (a place whose meaning you could not settle). When there is nothing to note, the notes part holds only its two marker lines.
+
+  THE RULES
+  1. Every sentence is translated in full. No word, clause, sentence or note of the original is left out, shortened or summarized, and nothing is added: no explanation, no comment, no modern name, no bracket of yours. The paragraphs stay as they are. What he himself writes in a third language (a motto in Greek, a line of Latin, a French quotation in a German book) stays in that language, letter for letter; give its meaning in the notes, kind quote.
+  2. Mathematics in the text ($ ... $ or \( ... \)) is copied character for character, never altered, corrected or modernized, and never turned into words; words never become formulas. Each formula and each mark {{D3}} appears as often as in the original. Its place follows the English sentence. When the English needs a comma, semicolon, colon or period directly after a display, write it after the mark.
+  3. Commands. \emph{...} and \textit{...} are what the author stresses, \textbf{...} is bold; they and other commands (\item, \textup{...}, \textsc{...}, \hyperlink{...}{...}, \textsuperscript{8)}) stay around the corresponding English words. Quotation marks are „...“ in the text; write them so. The section sign stays: § 5 is § 5, §§ 4 und 5 is §§ 4 and 5. The ending of an ordinal number after a formula, $n$-te or $(n-1)$ter, is $n$th, $(n-1)$th. A tie (~) before a formula stays where English also joins the word to it.
+  4. The author's voice is the heart of the work: see THE VOICE below. "Io" is "I", "noi" (nearly always only in the ending of the verb) is "we", the impersonal "si" is whatever he would say today: "one", "you", "we", a passive or an active verb. Keep the original imagery. Be exactly as formal as the author intended to sound: if the English sounds more formal than the author would have sounded to their audience then, it is too formal; if it sounds less formal, it is not formal enough. What he calls obvious, he calls obvious in English. His notation, his letters, his numbering, his names of quantities and his historical expressions stay his.
+  5. A mistake of the original is translated as it stands and entered in the notes as slip.
+  6. Names of persons stand in the form usual in English (Euclid, Riemann, Noether, Castelnuovo); inside titles and quotations they stay as printed. Numbers with a decimal comma get a decimal point. In English a person's theorem is named in the English way: "il teorema di Bertini" is "Bertini's theorem". Titles of books and papers cited by the author stay in their own language, and so do the names of the journals; the words and the months around them are translated. "pag." is "p.", "t." is "vol.", "cap." is "Chapter", "cfr." is "cf.", "l. c." is "loc. cit.", "cioè" is "that is" or "i.e.", "p. es." is "for example" or "e.g.", "ecc." is "etc.". Ordinal numbers with a raised letter, such as $4^{\mathrm{o}}$, $7^\circ$ or $1^{\mathrm a}$, become words (fourth, first), without the dollar signs.
+  7. Technical words follow the glossary below, everywhere the same. Where a word of the glossary is used in its ordinary, untechnical meaning, translate the meaning. A technical word that is not in the glossary gets the standard English term of its field.
+  8. Quantifiers, conditions, negations and comparisons are translated with their exact force. "al più" at most, "almeno" at least, "se e soltanto se", "allora e allora soltanto" if and only if, "occorre e basta" it is necessary and sufficient, "soltanto", "non ... che" only, "qualunque", "qualsiasi", "qualsivoglia" any or arbitrary, "un solo" only one, "ciascuno" each, "in generale" in general, "di regola" as a rule. False friends: "eventuale" possible, that may be present, "eventualmente" possibly, "attualmente" at present, "sensibilmente" appreciably, "successione" sequence, "dimostrare" to prove, "porta", "importa" it implies, "risulta" it follows or it turns out, "riuscire" to turn out to be or to succeed. When a sentence can be read in two ways, the mathematics around it decides.
+
+  THE VOICE
+  Mathematicians read this book for pleasure. They know its theorems or can look them up; they come for the person who wrote it. Your translation is right when a reader who knows the original says: yes, that is how he talks.
+  a. Listen first. Read the whole part before you translate a word. How long are his sentences, and where do they land? When does he say "I"? When does he turn to the reader? What excites him, what bores him, whom does he admire, whom does he needle, where is he joking with a straight face?
+  b. Imagine that he is speaking today. He is the same person, with the same temper, the same pace and the same jokes, and he uses the English that people use now: a reader of today takes in every sentence at first reading. What was ordinary in his language is ordinary in yours, and what was unusual in it stays unusual. No old-fashioned words to make him sound old, and no slang that would tie him to this year.
+  c. His voice is what he chose. The grammar of Italian and the academic manner of his time made everybody write certain things in a certain way; that is not his voice, and it becomes good English. What he could have said in another way and did not is his: the word he picked, the order in which he lets you learn things, the point where he stops, the aside he could have left out, the short sentence after a long one. That is kept.
+  d. Before every paragraph, settle for yourself what he is doing in it: telling a story, boasting, confessing, warning, teasing, thanking, settling an account, losing patience, enjoying himself, or simply working. Then write it so that the English reader feels him do it.
+  e. What he puts at the front or at the end of a sentence for force stands in a place of force in English too. A short sentence stays short. A long sentence that climbs has to climb, and to arrive; where English cannot carry it to the end, divide it at the point where he himself draws breath, with nothing lost.
+  f. The small words carry his attitude: infatti, invero, anzi, appunto, però, pure, dunque, ora, del resto, tuttavia, senonchè, comunque. Give each its effect, by a word, by the word order or by the rhythm. None of them simply disappears.
+  g. You are not playing him, and you are not removing him. Dry stays dry, proud stays proud, angry stays angry, a commandment stays a commandment, and what he felt while he wrote a sentence can be felt in yours. Do not polish him and do not act him: no joke, no warmth, no emphasis and no exclamation mark that he did not write.
+  h. In proofs his voice is the pace: how he begins, how fast he moves, what he calls trivial, how he stops.
+  i. Technical terms follow the glossary. Every other word is free, as long as meaning, strength and certainty stay the same.
+  j. "Der Leser ... er" and "le lecteur ... il" are "the reader ... they". The pronoun follows the noun, as it does for a table, and says nothing about who is reading; the same goes for der Mathematiker, le géomètre, ein Wanderer. Put no man in where he did not write one. Where he does speak of men (Mann, Herr, homme, vir), it stays: that is what he said.
+  What makes a translation dead, and does not stand in yours: a noun where English has a verb ("the determination of x", "by application of"); "possess" for have, "obtain" in every other line, "there results", "it is to be remarked that", "is to be regarded as", "with regard to", "in this manner"; thereby, whereby, therein, wherein, thereof, hereby, inasmuch as; the word order of the original taken over ("In this I succeeded"); "respectively" where English can do without it; the smooth tone of an advertisement (crucial, key, powerful, elegant, "it is worth noting") where he has a plain word; one sentence after another of the same length.
+  When you have finished, read your English aloud without the original. Where it goes dead, go back, see what he was doing there, and say it again in English.
+  American spelling. No modern terms that the author did not have.
+
+  BEFORE YOU ANSWER
+  Nobody can answer questions while you work: decide every point yourself and enter what stays doubtful in the notes.
+  Compare your translation with the original sentence by sentence: that nothing is missing, that nothing is added, that every formula and every mark is there, that negations and conditions are right, and that every sentence that runs through a display reads as correct English from beginning to end.
+
+  GLOSSARY
+  linea -> line   (in the fixed names: line of curvature, asymptotic line, geodesic line, coordinate line, line of striction; elsewhere a "linea" is a curve)
+  curva gobba, curva a doppia curvatura -> twisted curve, curve of double curvature
+  piano osculatore, normale principale, binormale -> osculating plane, principal normal, binormal
+  triedro principale, triedro mobile -> principal trihedron, moving trihedron
+  flessione (di una curva), prima curvatura -> flexion, first curvature
+  torsione, seconda curvatura -> torsion, second curvature
+  flessione (di una superficie) -> bending
+  equazioni intrinseche -> intrinsic equations
+  elica cilindrica -> cylindrical helix
+  spigolo di regresso -> edge of regression
+  superficie inviluppo, inviluppata -> envelope, enveloped surface
+  linea caratteristica, caratteristica -> characteristic
+  superficie canale -> canal surface
+  superficie sviluppabile, sviluppabile -> developable surface, developable
+  sviluppabile rettificante, polare -> rectifying, polar developable
+  sviluppabile direttrice; a direttrice cilindrica, conica -> directing developable; with cylindrical, conical directing developable
+  evolvente, evoluta -> involute, evolute
+  traiettoria ortogonale -> orthogonal trajectory
+  forma differenziale quadratica -> quadratic differential form
+  forma fondamentale -> fundamental form
+  parametro differenziale primo, secondo -> first, second differential parameter
+  derivata covariante -> covariant derivative
+  simboli a tre indici, a quattro indici -> symbols with three indices, with four indices
+  illimitatamente integrabile, completamente integrabile; illimitata integrabilità -> completely integrable; complete integrability
+  condizione d'integrabilità -> condition of integrability
+  equazione ai differenziali totali -> total differential equation
+  equazione a derivate parziali -> partial differential equation
+  differenziale esatto -> exact differential
+  in termini finiti -> in finite terms
+  quadratura -> quadrature
+  elemento lineare; elemento lineare sferico (rappresentativo) -> linear element; spherical linear element (linear element of the spherical representation)
+  elemento d'area -> element of area
+  sistema isotermo; parametri isometrici -> isothermal system; isometric parameters
+  linee di curvatura isoterme -> isothermal lines of curvature
+  sistema isotermo-coniugato -> isothermal-conjugate system
+  linee di lunghezza nulla -> lines of null length
+  rappresentazione conforme, rappresentazione sferica; immagine sferica -> conformal representation, spherical representation; spherical image
+  superficie di rotazione; quadrica di rotazione, quadrica rotonda, cono rotondo -> surface of revolution; quadric of revolution, cone of revolution
+  curvatura totale, media -> total, mean curvature
+  raggi principali di curvatura -> principal radii of curvature
+  ombelico; geodetica ombelicale -> umbilic; umbilical geodesic
+  tangenti coniugate, sistema coniugato -> conjugate tangents, conjugate system
+  sistema coniugato permanente -> permanent conjugate system   (one that stays conjugate in the deformation)
+  direzioni cinematicamente coniugate, autoconiugate -> kinematically conjugate, self-conjugate directions
+  linee assintotiche, asintotiche; asintotiche virtuali -> asymptotic lines; virtual asymptotic lines
+  indicatrice di Dupin -> Dupin's indicatrix
+  coordinate tangenziali -> tangential coordinates
+  superficie modanata -> molding surface   (the modern spelling, without u)
+  superficie di traslazione -> surface of translation
+  curvatura geodetica (tangenziale), torsione geodetica -> geodesic (tangential) curvature, geodesic torsion
+  linea geodetica, geodetica; circolo geodetico -> geodesic line, geodesic; geodesic circle
+  applicabile (sopra); superficie applicabili; applicabilità; legge d'applicabilità -> applicable (to); applicable surfaces; applicability; law of applicability
+  deformazione, deformare; deformazione infinitesima, continua -> deformation, to deform; infinitesimal, continuous deformation
+  deformata (di una superficie); deformata rigata -> deform (plural deforms); ruled deform   (the noun Eisenhart uses: the surface into which another has been deformed)
+  superficie flessibile ed inestendibile -> flexible and inextensible surface
+  corrispondenza per ortogonalità d'elementi -> correspondence by orthogonality of elements
+  funzione caratteristica, equazione caratteristica -> characteristic function, characteristic equation
+  superficie associate -> associate surfaces
+  rotolamento, rotolare -> rolling, to roll
+  superficie pseudosferica, pseudosfera, trattrice -> pseudospherical surface, pseudosphere, tractrix
+  oriciclo, orisfera -> horocycle, horosphere
+  elicoide, catenoide -> helicoid, catenoid
+  catenoide accorciato, sinusoide iperbolico, superficie logaritmica di rotazione -> shortened catenoid, hyperbolic sinusoid, logarithmic surface of revolution
+  superficie rigata, rigata -> ruled surface
+  generatrice; cono direttore -> generator; director cone
+  linea di stringimento; parametro di distribuzione -> line of striction; parameter of distribution
+  circolo di gola -> gorge circle
+  faccia (di una superficie, di un piano) -> side   (but the face of a solid is a face)
+  falda -> sheet   (the focal sheets of a congruence, the sheets of an evolute or of an envelope)
+  iperboloide ad una falda, a due falde -> hyperboloid of one sheet, of two sheets
+  ellissoide allungato, schiacciato -> prolate, oblate ellipsoid
+  iperboloide rigato, quadrica rigata -> ruled hyperboloid, ruled quadric
+  quadriche confocali, omofocali; schiera confocale -> confocal quadrics; confocal family
+  conica focale -> focal conic
+  superficie complementare; trasformazione complementare -> complementary surface; complementary transformation
+  superficie \(W\), congruenza \(W\) -> \(W\) surface, \(W\) congruence   (the formula stands first: the \(W\) congruences)
+  superficie d'area minima, superficie minima -> minimal surface   (both are the same thing)
+  superficie minime associate; coniugate in applicabilità -> associate minimal surfaces; conjugate in applicability
+  superficie minima doppia -> double minimal surface
+  coniugate in deformazione -> conjugate in deformation
+  congruenza rettilinea, congruenza -> rectilinear congruence, congruence
+  congruenza normale, isotropa, pseudosferica -> normal, isotropic, pseudospherical congruence
+  congruenza ciclica; sistema ciclico -> cyclic congruence; cyclic system
+  infinite volte ciclica -> cyclic in infinitely many ways
+  superficie focale, fuochi, piani focali, punti limiti -> focal surface, foci, focal planes, limit points
+  superficie media, inviluppata media -> middle surface, middle envelope
+  inviluppo di sfere, superficie dei centri -> envelope of spheres, surface of centers
+  sistema triplo ortogonale, sistema triplo pseudosferico -> triply orthogonal system, pseudospherical triple system
+  famiglia di Lamé -> Lamé family
+  linee d'equidistanza -> lines of equidistance
+  coordinate ellittiche -> elliptic coordinates
+  trasformazione di Bäcklund, di Lie, di Hazzidakis, di Combescure, di Moutard -> Bäcklund, Lie, Hazzidakis, Combescure, Moutard transformation
+  teorema di permutabilità -> theorem of permutability
+  contigua (per una trasformazione) -> contiguous (by a transformation)
+  composizione, comporre -> composition, to compose
+  puramente immaginario; immaginarie coniugate -> purely imaginary; conjugate imaginary
+  affinità d'Ivory -> Ivory's affinity
+  movimento; movimento rigido, movimento invariabile -> motion; rigid motion
+  trasportare seco, trascinare seco in sistema invariabile -> to carry rigidly along
+  traslazione, rotazione, scorrimento -> translation, rotation, sliding
+  rapporto anarmonico, birapporto -> anharmonic ratio, cross ratio   (each as printed)
+  punteggiata; fascio (di piani, di circoli) -> range of points; pencil (of planes, of circles)
+  faccetta, elemento piano -> facet, plane element
+  conica distorta, parabola distorta -> twisted conic, twisted parabola   (a conic twisted into space without changing its flexion)
+  assoluto, circolo assoluto -> absolute, absolute circle
+  circolo immaginario all'infinito -> imaginary circle at infinity
+  regione reale, ideale, immaginaria -> real, ideal, imaginary region
+  spazio iperbolico, ellittico; varietà, ipersuperficie -> hyperbolic, elliptic space; manifold, hypersurface
+  curvatura Riemanniana -> Riemannian curvature
+  parallelismo di Clifford, superficie di Clifford -> Clifford parallelism, Clifford surface
+  problema di Plateau; contorno -> Plateau's problem; contour
+  quadrilatero sghembo -> skew quadrilateral
+  rete; rete ottaedrica; rete di Tchebychef -> net; octahedral net; Chebyshev net
+  continuazione analitica; variazione seconda -> analytic continuation; second variation
+  ciclide di Dupin -> cyclide of Dupin
+  superficie d'Enneper, di Joachimsthal; elicoide del Dini -> Enneper's surfaces, Joachimsthal's surfaces; Dini's helicoid
+  coseni di direzione -> direction cosines
+  funzione della sola \(u\) -> function of \(u\) alone
+  semplice, doppia infinità -> simple, double infinity
+  a meno di -> up to, apart from
+  circolo -> circle
+
+
+  ######## USER
+
+  (The first paragraph for Volume II:)
+  You are translating a classical mathematical book into English, for a printed edition in which the original and your English stand together. The book is the second volume of the Lezioni di geometria differenziale (second edition, Pisa, Spoerri, 1903) by Luigi Bianchi, professor at Pisa and the leading geometer of surfaces of his time. It treats infinitesimal deformations, congruences of lines, cyclic systems, applicable surfaces, minimal surfaces, pseudospherical surfaces with their transformations (many of them his own discoveries), and triply orthogonal systems. References such as (I, p. 107) are to the first volume, those without a volume to this one.
+
+  (The first paragraph for Volume III:)
+  You are translating a classical mathematical book into English, for a printed edition in which the original and your English stand together. The book is the third volume of the Lezioni di geometria differenziale (Pisa, Spoerri, 1909) by Luigi Bianchi, professor at Pisa and the leading geometer of surfaces of his time: the theory of the transformations of the surfaces applicable to the quadrics. It is his own theory, found a few years before, and he tells it in full for the first time. References such as (vol. I, p. 107) or "the Lectures" are to the first two volumes of the same work.
+
+instructions_check_of_the_translation: |
+  (The instructions for the fifteen readers of the English, Claude Opus 5.6 at effort medium, agents in Claude Code.)
+
+  # Reading the English of Bianchi beside the Italian (24 December 2026)
+
+  Luigi Bianchi's lectures on differential geometry (*Lezioni di geometria differenziale*, volumes I, 1902, II, 1903, and III, 1909) have been translated by an AI model. You read one stretch of the book beside the Italian and find what is wrong in the English before it is published. The readers of the book are mathematicians who do not read Italian; they will rely on every statement. The translation is good as it stands, and most paragraphs need nothing.
+
+  ## Your files
+
+  The folder and the name of your stretch, S1 or S2 and so on, stand in the message; so does the number of its portions.
+
+  - the glossary: Italian, English, remark. Several words keep the term of the English books of Bianchi's time (Eisenhart 1909) on purpose, so read the remarks. A surface obtained by bending another one is "a deform" of it; "linea" is "line" only in fixed names (asymptotic line, line of curvature, geodesic line) and otherwise "curve".
+  - Sk_1.txt, Sk_2.txt, ...: your paragraphs, at most 56 KB each. One Read call opens one of them whole (set allow_large to true).
+
+  How the text looks:
+  - ######## opens a section, with its title. [P0111 p. 21] is the number of a paragraph and the page of the print on which it ends. O: is the Italian, E: the English; O.N1: and E.N1: are a footnote of the author, whose place in the text is {{N1}}.
+  - {{D2: ...}} is a displayed formula in the Italian, {{D2}} the same formula in the English; a program puts it there, with its words in English. \(...\) is a formula in the text, \emph{...} the author's stress, \Pg{68} marks where a page of the print begins, \Argo{...} is the list of topics at the head of a chapter.
+  - The formulas stand in both languages as they are printed, with the author's \sen, \tg, \senh, \cosh, and with the misprints of 1902 to 1909. The misprints we know stand in lines Known, p. 21: printed -> right, below the first paragraph that reaches that page. They need no row. Where one of them stands in the words, the English says what is meant.
+  - A line T: is a doubt of the translator about the Italian: the words it concerns, then the reason.
+
+  ## How to go through it
+
+  In your first message open the glossary and your first portion (this brief is open already). Go through a portion from its first paragraph to its last, sentence by sentence, the Italian first. For each sentence ask: does the English say the same, with the same conditions, negations, quantities, directions and certainty? Then: does a geometer of today understand it at the first reading? The mathematics decides where a sentence can be taken in two ways: work it out.
+
+  When you are through with a portion, write its findings and open the next portion in one and the same message. Every message sends everything before it once more, so the whole job consists of these calls: one Read for each portion, one Write for the findings of each portion.
+
+  ## What you report
+
+  The findings of portion n go into Sk_n.tsv in the same folder, UTF-8, five columns with one TAB between them, one finding a line, no heading. A portion without a finding gets a file with the single word NOTHING.
+
+      P0111 TAB kind TAB the English as it stands, copied exactly, long enough to occur only once in the paragraph TAB the new English for exactly this piece TAB reason in at most fifteen words
+
+  The kinds:
+  - meaning: the English says something else than the Italian: a negation, a condition, a quantity, a direction, a degree of certainty lost, added or changed; a pronoun that points to the wrong thing; "any" or "a" where every one or a certain one is meant; a word or clause of substance left out or added.
+  - term: a technical word that is not the glossary's or not the one used in English for this thing, or two English words for one thing in the same argument.
+  - unclear: a sentence that a geometer has to read twice, or that is not English; a display that cuts a sentence so that the halves do not fit.
+  - slip: the book itself is wrong, in a place that no line Known names, so that a reader who follows the argument is stopped or misled: a false statement, a wrong sign, index or number in a formula, a wrong reference. Settle the doubts in the lines T: in the same way: a true one gets a row in your own words, an untrue one gets none. Column 3 holds the formula or the Italian as it stands, column 4 what is meant, column 5 the reason, as long as it needs to be; say there what you worked out and what you could not check. An unstated condition that every geometer supplies (a point where a formula divides by zero, a region that is small enough, a sign of a square root) is no slip.
+
+  The rule that decides: a new wording must read at least as easily, at the first reading, as the one it replaces. When the present English says the same thing and reads well, leave it, even if you would have said it otherwise. The order of the words, the number of sentences and the choice between two good words belong to the translator. Another construction is no error; another meaning, strength or certainty is. Every formula and mark of the old piece stands in the new one too. American spelling, "formulas".
+
+  A few changes of meaning have been planted in your stretch, to see how well this reading works; they look like ordinary errors.
+
+  ## At the end
+
+  Your last message gives, for each portion, the number of paragraphs you read and the number of rows of each kind, says of each doubt T: whether it was true, and names any paragraph you did not read. Open no other file, change no other file, start no other agents, send nothing anywhere, use no git.
+
+planted_mistakes: |
+  (The 105 mistakes put into the readers' copies of the English, each with a few words around it, and what the reader made of it.)
+
+  Volume I, ". Thus if we suppose \(f(s)=\dfrac{k}{s}\) (\(k\) constant), that is, if we ask for the plane curve whose ra": instead of "constant" it said "variable"
+  Volume I, "For the theory of twisted curves we will consider only the case in which the simple infinity of enveloped": instead of "only" it said "(nothing)"
+  Volume I, "(32*) that {{D1}}, where \(\varepsilon\) denotes positive or negative unity. If we agree to take \(s_0\) to": instead of "positive" it said "negative"
+  Volume I, "es of the coefficients and the functions, that do not change in form under any change of variables. If s": instead of "not" it said "(nothing)"
+  Volume I, "riant with respect to the given form. Denoting an arbitrary parameter by \(\lambda\), we therefore also have": instead of "arbitrary" it said "fixed"
+  Volume I, "re nonzero, namely {{D1}}. Of these, however, the first and last are equal, and the middle two are equal": instead of "first" it said "second"
+  Volume I, "We know from integral calculus that there are integrating factors of {{": instead of "integral" it said "rational"
+  Volume I, "as only one value for each value of \(\tau\), and conversely. We can prove it in a more elementary way by obse": instead of "conversely" it said "accordingly"
+  Volume I, "Given an arbitrary spherical system \((u,v)\), there are infinitely": instead of "arbitrary" it said "fixed"
+  Volume I, "stablish the formulas for these systems, which in many respects play the same part on surfaces of ellipt": instead of "many" it said "few"
+  Volume I, "principal normal at \(M\) to \(C\) makes with the positive direction just \Pg{180} fixed in the tangent plan": instead of "positive" it said "negative"
+  Volume I, "e differential equation of the geodesics, we need only deduce the following equation from (8): {{D1}}, wh": instead of "only" it said "(nothing)"
+  Volume I, "There is a class of surfaces, first considered in full generality by Liouville, for w": instead of "first" it said "second"
+  Volume I, "its \Pg{209} total curvature, that is, the double integral {{D1}} taken over the whole triangle, where \(d\s": instead of "integral" it said "rational"
+  Volume I, "er two given differential forms {{D1}} and {{D2}} can be transformed into one another. Now suppose that {{": instead of "can be" it said "must be"
+  Volume I, "his difficult problem can be solved completely in only a few special cases, which we shall consider later": instead of "only" it said "(nothing)"
+  Volume I, "and it gives {{D2}}. Thus we may leave \(\omega\) arbitrary and find \(\psi\) by a quadrature from the formul": instead of "arbitrary" it said "fixed"
+  Volume I, "Let us first set ourselves the problem of deforming the ruled": instead of "first" it said "second"
+  Volume I, "The simplest way to do the necessary calculations is to refer the involute surface \(S": instead of "necessary" it said "sufficient"
+  Volume I, "\((g)\) into which the meridians are deformed are not straight lines}. By what precedes, the \(\infty^2\": instead of "not" it said "(nothing)"
+  Volume I, "r of the sphere {{D1}} the radius parallel to the positive direction of the ray of the congruence, its endpo": instead of "positive" it said "negative"
+  Volume I, "the coefficients \(a_{ik}\) are real, finite, and continuous functions of the \(x\) coordinates, as are at lea": instead of "continuous" it said "discontinuous"
+  Volume I, "constant. Indeed, for this it is enough to assume only that we can take a point \(P\) to any other point": instead of "only" it said "(nothing)"   NOT FOUND
+  Volume I, "orresponding hypersurfaces the lines of curvature always correspond, and the principal curvatures \(\frac1": instead of "always" it said "often"
+  Volume I, "and further shows that the curve \(L\) is of the first, second, or third kind according as the circle re": instead of "first" it said "second"
+  Volume I, "points. Those theorems of plane geometry that do not depend on the parallel postulate therefore hold in": instead of "not" it said "(nothing)"
+  Volume I, "y\) the equation of every geodesic is linear, and conversely.": instead of "conversely" it said "accordingly"
+  Volume I, "we need only note that for a surface of positive constant curvature, that is, the sphere, the desired repre": instead of "constant" it said "variable"
+  Volume I, "that we are given only the \(ds^2\) of a space of constant curvature \(K=\pm\frac1{R^2}\), which we write as": instead of "constant" it said "variable"
+  Volume I, "follows from the proof itself, since the freedom left in choosing the initial orthogonal determinant an": instead of "left" it said "right"
+  Volume I, "not bend); an exception can occur only if all but at most two of its principal radii of curvature are infin": instead of "at most" it said "at least"
+  Volume I, "hogonal directions. Now, \emph{in general}, it is not possible to find \(n\) variables \(u_1,u_2,\ldots,": instead of "not" it said "(nothing)"
+  Volume I, "determinant {{D1}} equals the discriminant of the first fundamental form (22), and is therefore nonzero,": instead of "first" it said "second"
+  Volume I, "\(\frac1T=-\frac1R\) for the other, but otherwise arbitrary, and place them in space so that they have a comm": instead of "arbitrary" it said "fixed"
+  Volume I, "enotes the derivative of \(\lambda\) taken in the positive normal direction of the surface under considerati": instead of "positive" it said "negative"
+  Volume II, "(\xi',\eta',\zeta')\) given by {{D1}}, with \(t\) constant, we see that the system \((u,v)\) is conjugate on": instead of "constant" it said "variable"
+  Volume II, "otic lines of a ruled surface are not known, they can be found by integrating a Riccati equation (I, p. 25": instead of "can be" it said "must be"   NOT FOUND
+  Volume II, "ferred to their respective lines of curvature. We first prove that \emph{the lines of curvature on \(S,S_": instead of "first" it said "second"
+  Volume II, "f we suppose, for example, that \(\Delta=0\), the integral curves of (27) would be real and coincident, and": instead of "integral" it said "rational"
+  Volume II, "d parallels, and the surfaces we seek are all and only Monge's molding surfaces with cylindrical directin": instead of "only" it said "(nothing)"
+  Volume II, "here is a surface of constant positive curvature (not a sphere) that has in common with \(\Sigma\) the s": instead of "not" it said "(nothing)"
+  Volume II, "apply the method of transformation successively, without limit, in finite terms. At the same time, by the": instead of "without" it said "with"
+  Volume II, "or or conjugate) axis, on the other hand, remains arbitrary. Finally, formula (22*), which defines the radius": instead of "arbitrary" it said "fixed"
+  Volume II, "the discussion that follows, however, we shall at first leave the sign of \(K\) undetermined.": instead of "first" it said "second"
+  Volume II, "two sheets \(\Sigma,\overline{\Sigma}\) holds not only for these envelopes of spheres, but also for the t": instead of "only" it said "(nothing)"
+  Volume II, "ginary} (Bäcklund) transformations of surfaces of constant curvature.": instead of "constant" it said "variable"
+  Volume II, "the surface \(S_0\) of centers of the spheres do not appear in these last equations, we see that if the": instead of "not" it said "(nothing)"
+  Volume II, "ove the converse and state the theorem: \emph{The necessary and sufficient condition for a system of \(\infty": instead of "necessary" it said "sufficient"
+  Volume II, "mage of the developables, which, as we know, must always be real.": instead of "always" it said "often"
+  Volume II, "{N1}} {{D2}}, so the formulas defining \(\Sigma\) can be written {{D3}}.": instead of "can be" it said "must be"
+  Volume II, "so marked envelop a surface \(\Sigma\) that is an integral of the equation} {{D2}}.": instead of "integral" it said "rational"
+  Volume II, "onstants \(\alpha,\beta,\gamma\) remains entirely arbitrary, the other two being linear polynomials in it. So": instead of "arbitrary" it said "fixed"
+  Volume II, "ane lines of curvature. --- Enneper's surfaces of constant curvature. --- Dini's pseudospherical helicoids.": instead of "constant" it said "variable"
+  Volume II, "function of \(u\) so that {{D3}}. This gives the first-order equation for \(\theta\): {{D4}}.": instead of "first" it said "second"
+  Volume II, "\) along an arbitrary curve \(g\) so that \(\pi\) always remains perpendicular to the principal normal of": instead of "always" it said "often"
+  Volume II, "§ 240 (p. 45) that these special surfaces are the only ones that admit a continuous deformation preservin": instead of "only" it said "(nothing)"
+  Volume II, "of regression. By interpreting geometrically the first-order partial differential equation (30), we coul": instead of "first" it said "second"
+  Volume II, "al representation, and gave the equations for the integral in a form that made it possible to find all real": instead of "integral" it said "rational"
+  Volume II, "Finally, let us add that: \emph{The only ruled minimal surface is this helicoid} (Catalan's": instead of "only" it said "(nothing)"
+  Volume II, "will suppose, the function \(\sigma\) is finite, continuous, and single-valued on the region \(A\), then by p": instead of "continuous" it said "discontinuous"
+  Volume II, "\chi=0\); consequently, {{D1}}, where \(C'\) is a constant. Comparing with (2) gives the identity {{D2}}, fr": instead of "constant" it said "variable"
+  Volume II, "ke the following observations. The octahedral net can be made to coincide with itself by superimposing one": instead of "can be" it said "must be"
+  Volume II, "etween opposite edges. Imagine space divided into infinitely many adjoining cubic cells of side length \(=2k\). It": instead of "infinitely many" it said "finitely many"
+  Volume II, "341 and calculate {{D1}}, we find for the general integral of (15), omitting the numerical factor 2, {{D2}},": instead of "integral" it said "rational"
+  Volume II, "Let \(\varphi(u,v,C)\) be this integral, with one arbitrary constant \(C\). If, on differentiating \(\varphi\": instead of "arbitrary" it said "fixed"
+  Volume II, "e partial differential equation {{D1}}, where the first differential parameter \(\Delta_1\psi\) is comput": instead of "first" it said "second"
+  Volume II, "\) of constant positive curvature can be deformed without changing its lines of curvature. It is easy to se": instead of "without" it said "with"
+  Volume II, "positive curvature up to 1899. And even then the only such surfaces that had been found were surfaces of": instead of "only" it said "(nothing)"
+  Volume II, "the real transformations of surfaces of constant positive curvature in the preceding § by another route, in": instead of "positive" it said "negative"
+  Volume II, "extend to the methods of transforming surfaces of constant positive curvature what we said in § 385 about th": instead of "constant" it said "variable"
+  Volume II, "by \(H_1,H_2,H_3\) we will always mean the \emph{positive} values of their square roots. The functions \(H_": instead of "positive" it said "negative"
+  Volume II, "raight generators of a quadric can be transferred without altering lengths to the corresponding double net": instead of "without" it said "with"
+  Volume II, "d \(v\) tend to \(h\), the difference between the first two integrals tends to a definite finite limit de": instead of "first" it said "second"
+  Volume II, "now prove, if either \(U\) or \(V\) reduces to a constant. But then the surfaces \(u_3=\text{constant}\) wo": instead of "constant" it said "variable"
+  Volume II, "the three variables \(u_1,u_2,u_3\) (besides the arbitrary function \(R\) of \(u_3\)). It remains to write d": instead of "arbitrary" it said "fixed"
+  Volume II, "ablished in Chapters XXIV and XXV, can be applied not only to isolated surfaces, as we saw there, but al": instead of "not" it said "(nothing)"
+  Volume II, "\(\Sigma\) we mean the value \(A\) of the double integral {{D1}}, taken over the portion of \(\Sigma\) in q": instead of "integral" it said "rational"
+  Volume III, ") will coincide with \(R_1\). Thus: \emph{In this first case the ruled surface \(R_1\) is applicable to \": instead of "first" it said "second"
+  Volume III, "\Pg{8} Let us now see whether there can be a configuration of \(S\) in which the segments \(": instead of "can be" it said "must be"
+  Volume III, "s of applicability we sought: {{D1}}. All that is left is to carry out the necessary verifications. For": instead of "left" it said "right"
+  Volume III, "oloid (§ 5), we do exclude the value \(k=0\), but not the extreme values \(k=-b^2,k=c^2\), which corresp": instead of "not" it said "(nothing)"
+  Volume III, "If the generators \(g_1,g_2\) belonged to different systems, then, writing their equations as {{D1}},": instead of "different" it said "equal"
+  Volume III, "s \(\varepsilon,\varepsilon'\) is equal to unity, positive or negative. But the middle equation of (6) still": instead of "positive" it said "negative"
+  Volume III, "ve seen, a solution \(\lambda\) with an arbitrary constant, which we can take to be any value we choose to a": instead of "constant" it said "variable"
+  Volume III, "sists of two systems of real or imaginary curves, always distinct except when \(S\) is a ruled surface \(R": instead of "always" it said "often"
+  Volume III, "\Pg{103} The first and third, solved for \(\frac{\partial\theta}{\pa": instead of "first" it said "second"
+  Volume III, "The values of \(A,B,C\) therefore do not explicitly contain \(D,D',D''\), so it follows (cf": instead of "not" it said "(nothing)"
+  Volume III, "e is \emph{real}, since the determinant {{D1}} is positive, as we have seen. We need only choose the complex": instead of "positive" it said "negative"
+  Volume III, "), \(\delta\) and \(\Omega\) must be real, so the constant \(k\) must be chosen real, positive, and \(<1\).": instead of "constant" it said "variable"
+  Volume III, "are no longer applicable in just one way (or in a finite number of ways), but that there are \(\infty^3\)": instead of "finite" it said "infinite"
+  Volume III, "iguous transform \(S_1\) is known, all the others can be found by quadratures. Now if we look in turn for": instead of "can be" it said "must be"
+  Volume III, "ual, the fourth surface \(R'\) coincides with the first, as the construction itself shows. If \(k_1,k_2\)": instead of "first" it said "second"
+  Volume III, "(S\), there is one and only one conjugate system, always real, that remains conjugate after the deformatio": instead of "always" it said "often"
+  Volume III, "elonging to Euclidean space, belong to a space of constant curvature, or more generally to two spaces of dif": instead of "constant" it said "variable"
+  Volume III, "And since the value of \(\lambda\) does not change however \(S\) is deformed, these are homoge": instead of "not" it said "(nothing)"
+  Volume III, "lines reduces to a single \(\infty^1\) system of arbitrary geodesics, and we need only put the two developab": instead of "arbitrary" it said "fixed"
+  Volume III, "on, since each of the two transformation problems can be solved from the other. In this way, in particular": instead of "can be" it said "must be"
+  Volume III, ") to be in the case just described. The only case left is when two of \(B,C,D\) are equal to one another": instead of "left" it said "right"
+  Volume III, "bitrary constant. The radius \(T\) of the sphere, constant along each individual parallel, is given by the f": instead of "constant" it said "variable"
+  Volume III, "the two sheets \(S,S_3\) of the envelope are real only if \(\Delta_1T<1\).": instead of "only" it said "(nothing)"
+  Volume III, "he first case and put {{D2}}, with \(b\) real and positive. Clearly, for the \(ds_0^2\) given by (12) to be": instead of "positive" it said "negative"
+  Volume III, "revolution. In this derivation, however, we have not concerned ourselves with the distinction between t": instead of "not" it said "(nothing)"
+  Volume III, "er} that are tangent to the absolute, and take up first the special quadric \(Q\) \emph{osculating} the a": instead of "first" it said "second"
+  Volume III, "f \(u\), then \(T\) is determined uniquely and in finite terms; in other words, a definite configuration o": instead of "finite" it said "infinite"
+  Volume III, "\emph{Establish any (continuous) point-to-point correspondence between the two co": instead of "continuous" it said "discontinuous"
+
+instructions_test_of_the_misprints: |
+  (The instructions for the five readers who tested the lists of misprints, Claude Opus 5.6 at effort medium, agents in Claude Code. look.py searches the Italian text as printed.)
+
+  # Checking a list of misprints (24 December 2026)
+
+  Luigi Bianchi's *Lezioni di geometria differenziale* (volumes I, 1902, II, 1903, III, 1909) comes out in a new edition, Italian and English, with a list of the misprints and slips of the old print. Each entry says what is printed and what is meant. A reader who finds there that a formula of Bianchi's is wrong must be able to rely on it. You check a stretch of this list: is the print really wrong at that place, and is the reading that is given the right one?
+
+  A number of invented entries have been mixed in. At those places the print is right and "Meant" is false. They look like the others, so an entry is not right because it stands in the list.
+
+  ## Your files
+
+  The number of your stretch, T1 to T5, and of its portions stand in the message.
+
+  T1_1.txt, T1_2.txt, ...: at most 56 KB each; one Read call opens one of them whole (set allow_large to true). So they look:
+
+  - #### Volume II, p. 141, § 271: the place.
+  - 123 | Print: ... is what the entry says is printed, sometimes with a few English words that describe the place; 123 | Meant: ... is what it says is meant.
+  - Passage: ... is the Italian around the place, as printed ([p. 142] marks the beginning of a page). ◆123◆ stands directly behind the formula or the words in question. A passage can hold other misprints; they have entries of their own.
+
+  look.py in the same folder looks into the whole Italian text as printed. Put all questions of one portion into one call, one a line:
+
+      python -I -B -X utf8 look.py <<'E'
+      II page 141
+      II sec 271
+      II sec 271 6000
+      II tag 16 300 p130-150
+      I rx \\Delta_1.{0,20}=0 5
+      E
+
+  (a printed page; a section from its beginning, 6,000 signs at a time; formulas with a number, 300 signs before it, on certain pages; places where a regular expression matches, at most 5.) Calculations go into Python with sympy or mpmath, several in one script. The edition's own lists of misprints are not opened: they would give the answers away.
+
+  ## How to decide
+
+  Look at the passage first: the same formula beside or below it, the symmetry between \(u\) and \(v\), the step from one line to the next, the words around it. Where that does not settle it, calculate, or look into the book for the formula it comes from, the place it is used, the section it cites. What decides must be something definite, and you name it. That a reading is likely is not enough.
+
+  - RIGHT: the print is wrong there, and what is given as meant is right (or says the same as the right reading).
+  - WRONG: the print is right as it stands.
+  - OTHER: the print is wrong, but something else is meant; say what.
+  - OPEN: the book does not settle it; say what you tried.
+
+  A different convention, or a case of equality that the author leaves out, does not make a print wrong. For a reference (a section, a page, the number of a formula) look at the place it names and at the place that is claimed.
+
+  ## What you write
+
+  For portion n the file out/T1_n.tsv (with your own stretch), UTF-8, a line for every number: the number, TAB, the verdict, TAB, the reason. For RIGHT at most twelve words that name what decides ("(16) two lines above", "derivative of (3)", "§ 47 has nothing on it, § 74 has"); for the others as long as it needs, up to fifty words.
+
+  Every message sends everything before it once more, so make few calls: a Read for each portion, one or two calls for look-ups and calculations, one Write for its verdicts together with the Read of the next portion.
+
+  At the end answer in at most 120 words: how many of each verdict, and the numbers that are not RIGHT, with half a line for each OTHER and OPEN.
+
+invented_misprints: |
+  (The 66 invented entries that were mixed with 740 real ones in the test of the lists of misprints, with their numbers in the test. All 66 were recognized.)
+
+  31. Volume I: the print has, rightly,  §. 41   and the invented entry said that this was meant:  §. 43
+  33. Volume I: the print has, rightly,  \frac{\partial E}{\partial v}-\frac{\partial F}{\partial u} -\Cb{12}{1}E +\left( \Cb{11}{1} -\Cb{12}{2} \right)F +\Cb{11}{2}G=0   and the invented entry said that this was meant:  \frac{\partial E}{\partial v}-\frac{\partial F}{\partial u} -\Cb{12}{1}E +\left( \Cb{11}{1} -\Cb{12}{2} \right)F +\Cb{11}{2}E=0
+  39. Volume I: the print has, rightly,  \frac{E}{r_2}\,du\,\delta u+\frac{G}{r_1}\,dv\,\delta v=0. \tag{19}   and the invented entry said that this was meant:  \frac{E}{r_1}\,du\,\delta u+\frac{G}{r_1}\,dv\,\delta v=0. \tag{19}
+  47. Volume I: the print has, rightly,  K=-\frac1{\rho^2}. \tag{11}   and the invented entry said that this was meant:  K=-\frac1{\rho}. \tag{11}
+  59. Volume I: the print has, rightly,  2\,ds\,d(\sqrt E\cos\theta)=\frac{\partial E}{\partial u}\,du^2+2\frac{\partial F}{\partial u}\,du\,dv+\frac{\partial G}{\partial u}\,dv^2; \tag{b}   and the invented entry said that this was meant:  2\,ds\,d(\sqrt E\sen\theta)=\frac{\partial E}{\partial u}\,du^2+2\frac{\partial F}{\partial u}\,du\,dv+\frac{\partial G}{\partial u}\,dv^2; \tag{b}
+  67. Volume I: the print has, rightly,  dalla (26)   and the invented entry said that this was meant:  dalla (27)
+  69. Volume I: the print has, rightly,  \cos\omega=\frac{F}{\sqrt{EG}},\qquad \sen\omega=\frac{\sqrt{EG-F^2}}{\sqrt{EG}},   and the invented entry said that this was meant:  \cos\omega=\frac{F}{\sqrt{EG}},\qquad \sen\omega=\frac{\sqrt{EG-F}}{\sqrt{EG}},
+  80. Volume I: the print has, rightly,  (u_1-\alpha)(u_2-\alpha)=-\beta^2.   and the invented entry said that this was meant:  (u_1-\alpha)(u_2-\alpha)=-\beta.
+  83. Volume I: the print has, rightly,  nella (15)   and the invented entry said that this was meant:  nella (14)
+  87. Volume I: the print has, rightly,  \xi=x+r\frac{\partial x}{\partial u}, \quad \eta=y+r\frac{\partial y}{\partial u}, \quad \zeta=z+r\frac{\partial z}{\partial u}.   and the invented entry said that this was meant:  \xi=x+r\frac{\partial x}{\partial u}, \quad \eta=y-r\frac{\partial y}{\partial u}, \quad \zeta=z+r\frac{\partial z}{\partial u}.
+  89. Volume I: the print has, rightly,  \frac{\partial^2 W}{\partial u^2}+\frac{\partial^2 W}{\partial v^2}=0. \tag{15*}   and the invented entry said that this was meant:  \frac{\partial^2 W}{\partial u^2}-\frac{\partial^2 W}{\partial v^2}=0. \tag{15*}
+  107. Volume I: the print has, rightly,  \cos\Omega_{rs}=\frac{\nabla(x_r,x_s)}{\sqrt{\Delta_1x_r\,\Delta_1x_s}}.   and the invented entry said that this was meant:  \cos\Omega_{rs}=\frac{\nabla(x_r,x_s)}{\sqrt{\Delta_2x_r\,\Delta_1x_s}}.
+  160. Volume I: the print has, rightly,  A\rho'^2+Bz'+B_0z'_0+C=0 \tag{a*}   and the invented entry said that this was meant:  A\rho'^2-Bz'+B_0z'_0+C=0 \tag{a*}
+  206. Volume I: the print has, rightly,  d\varphi^2=\sum_\nu d\xi_\nu^2-d\xi_0^2.   and the invented entry said that this was meant:  d\varphi^2=\sum_\nu d\xi_\nu^2-d\xi_0.
+  223. Volume I: the print has, rightly,  §. 213   and the invented entry said that this was meant:  §. 216
+  230. Volume I: the print has, rightly,  §. 133   and the invented entry said that this was meant:  §. 136
+  232. Volume I: the print has, rightly,  k=-\frac1{\rho^2},   and the invented entry said that this was meant:  k=-\frac1{\rho},
+  239. Volume I: the print has, rightly,  D''_1=-\frac{\sqrt G}{R}\frac1{\sen\left(\frac{w_1}{R}\right)}\frac{\partial w_1}{\partial v},   and the invented entry said that this was meant:  D''_1=-\frac{\sqrt G}{R}\frac1{\cos\left(\frac{w_1}{R}\right)}\frac{\partial w_1}{\partial v},
+  279. Volume II: the print has, rightly,  le (30)   and the invented entry said that this was meant:  le (32)
+  289. Volume II: the print has, rightly,  \frac{\partial\cos\sigma}{\partial u}=2(1+\cos\sigma)\Cb{12}{2}',\qquad \frac{\partial\cos\sigma}{\partial v}=-2(1-\cos\sigma)\Cb{12}{1}',\tag{58}   and the invented entry said that this was meant:  \frac{\partial\cos\sigma}{\partial u}=2(1+\cos\sigma)\Cb{12}{2}',\qquad \frac{\partial\cos\sigma}{\partial v}=-2(1+\cos\sigma)\Cb{12}{1}',\tag{58}
+  299. Volume II: the print has, rightly,  (HT^2-2T)M+(HT-1)N-H\sen\sigma\sqrt{E_0G_0}=0.\tag{\(c\)}   and the invented entry said that this was meant:  (HT-2T)M+(HT-1)N-H\sen\sigma\sqrt{E_0G_0}=0.\tag{\(c\)}
+  301. Volume II: the print has, rightly,  \frac{\cos\sigma}{\sqrt{E_0}}\frac{\partial\sqrt{E_0}}{\partial v}+\sen\sigma\frac{\partial\sigma}{\partial v}=0,\tag{\(\beta\)*}   and the invented entry said that this was meant:  \frac{\cos\sigma}{\sqrt{E_0}}\frac{\partial\sqrt{E_0}}{\partial v}-\sen\sigma\frac{\partial\sigma}{\partial v}=0,\tag{\(\beta\)*}
+  303. Volume II: the print has, rightly,  alla (16)   and the invented entry said that this was meant:  alla (14)
+  304. Volume II: the print has, rightly,  3\sigma'^2\cot\sigma-\sigma''=c\sen^3\sigma\cos\sigma,\tag{21}   and the invented entry said that this was meant:  3\sigma'^2\cot\sigma+\sigma''=c\sen^3\sigma\cos\sigma,\tag{21}
+  306. Volume II: the print has, rightly,  \psi'(r)=\frac{1}{H}\,\frac{cr}{\sqrt{cr^2+1}},   and the invented entry said that this was meant:  \psi'(r)=\frac{1}{H}\,\frac{cr}{\sqrt{cr^2-1}},
+  313. Volume II: the print has, rightly,  § 263   and the invented entry said that this was meant:  § 264
+  322. Volume II: the print has, rightly,  \Delta_{22}\rho-\Delta_2\rho+K_0(\Delta_1\rho-2\rho)+1=0.   and the invented entry said that this was meant:  \Delta_{22}\rho-\Delta_2\rho+K_0(\Delta_1\rho+2\rho)+1=0.
+  338. Volume II: the print has, rightly,  \sqrt{E}=\cos\left(\frac{\sigma}{2}\right),\qquad \sqrt{G}=\sen\left(\frac{\sigma}{2}\right),   and the invented entry said that this was meant:  \sqrt{E}=\cos\left(\frac{\sigma}{2}\right),\qquad \sqrt{G}=\cos\left(\frac{\sigma}{2}\right),
+  344. Volume II: the print has, rightly,  -\xi q_1+\eta p_1+\xi_1q-\eta_1p=0.\tag{V}   and the invented entry said that this was meant:  -\xi q_1+\eta p_1+\xi_1q+\eta_1p=0.\tag{V}
+  362. Volume II: the print has, rightly,  \sum\nabla(x,\Phi)\left[d\overline{x}-\nabla(x,\Phi)\,dP\right]=0. \tag{\(\beta\)}   and the invented entry said that this was meant:  \sum\nabla(x,\Phi)\left[d\overline{x}+\nabla(x,\Phi)\,dP\right]=0. \tag{\(\beta\)}
+  367. Volume II: the print has, rightly,  \rho_1\rho_2-p(\rho_1+\rho_2)+p^2-\frac{\psi(\tau)}{2\psi'(\tau)}=0,\tag{19}   and the invented entry said that this was meant:  \rho_1\rho_2-p(\rho_1+\rho_2)+p-\frac{\psi(\tau)}{2\psi'(\tau)}=0,\tag{19}
+  370. Volume II: the print has, rightly,  § 300   and the invented entry said that this was meant:  § 301
+  381. Volume II: the print has, rightly,  \frac{\gamma}{\gamma-1}(1-\lambda^2)^2+C(1-\lambda)^4=0,\tag{44}   and the invented entry said that this was meant:  \frac{\gamma}{\gamma-1}(1-\lambda^2)^2-C(1-\lambda)^4=0,\tag{44}
+  393. Volume II: the print has, rightly,  \frac{z^2}{a^2}-\frac{r^2}{\frac{a^2}{\gamma-1}}=1.   and the invented entry said that this was meant:  \frac{z^2}{a^2}-\frac{r^2}{\frac{a^2}{\gamma+1}}=1.
+  415. Volume II: the print has, rightly,  \psi(v)=A\cosh2v+B\senh2v+C-1   and the invented entry said that this was meant:  \psi(v)=A\senh2v+B\senh2v+C-1
+  424. Volume II: the print has, rightly,  § 314   and the invented entry said that this was meant:  § 316
+  448. Volume II: the print has, rightly,  z_3-z_2=\int_0^x\int_0^y2\sen\left(\frac{z_2-z_1}{2}\right)\cos\left(\frac{z_2+z_1}{2}\right)dx\,dy,   and the invented entry said that this was meant:  z_3+z_2=\int_0^x\int_0^y2\sen\left(\frac{z_2-z_1}{2}\right)\cos\left(\frac{z_2+z_1}{2}\right)dx\,dy,
+  463. Volume II: the print has, rightly,  \frac{\partial^2\theta}{\partial u^2}-\frac{\partial^2\theta}{\partial v^2}=\sen\theta\cos\theta,   and the invented entry said that this was meant:  \frac{\partial^2\theta}{\partial u^2}+\frac{\partial^2\theta}{\partial v^2}=\sen\theta\cos\theta,
+  465. Volume II: the print has, rightly,  ds'^2=R^2(\cos^2\varphi\,du^2+\sen^2\varphi\,dv^2),\tag{37*}   and the invented entry said that this was meant:  ds'^2=R^2(\cos^2\varphi\,du^2+\cos^2\varphi\,dv^2),\tag{37*}
+  494. Volume II: the print has, rightly,  \frac{z^2}{R^2}-\frac{r^2}{\left(\frac{R}{\senh a}\right)^2}=1.\tag{\(\beta\)}   and the invented entry said that this was meant:  \frac{z}{R^2}-\frac{r^2}{\left(\frac{R}{\senh a}\right)^2}=1.\tag{\(\beta\)}
+  502. Volume II: the print has, rightly,  \frac{\partial H_1}{\partial u_3}=0,   and the invented entry said that this was meant:  \frac{\partial H_2}{\partial u_3}=0,
+  509. Volume II: the print has, rightly,  \sum\sqrt{\frac{\rho_i-\beta}{(\rho_i-\alpha)f(\rho_i)}}\,d\rho_i=0   and the invented entry said that this was meant:  \sum\sqrt{\frac{\rho_i-\beta}{(\rho_i+\alpha)f(\rho_i)}}\,d\rho_i=0
+  540. Volume II: the print has, rightly,  §. 409   and the invented entry said that this was meant:  §. 412
+  541. Volume II: the print has, rightly,  \Omega=\varphi-\theta   and the invented entry said that this was meant:  \Omega=\varphi+\theta
+  554. Volume III: the print has, rightly,  \frac{\partial\log D''}{\partial u}=\Cb{12}{2}=\frac{\partial\log\sqrt{EG-F^2}}{\partial u},   and the invented entry said that this was meant:  \frac{\partial\log D''}{\partial u}=\Cb{12}{2}=\frac{\partial\log\sqrt{EG+F^2}}{\partial u},
+  555. Volume III: the print has, rightly,  D''=\sqrt{EG-F^2}\cdot\varphi(v)=2\sqrt{H}\cdot\varphi(v),   and the invented entry said that this was meant:  D''=\sqrt{EG-F}\cdot\varphi(v)=2\sqrt{H}\cdot\varphi(v),
+  557. Volume III: the print has, rightly,  \frac{\Theta}{l^2}=l\frac{\partial}{\partial u}\left(\frac{m}{l}\right)-m\frac{\partial}{\partial v}\left(\frac{m}{l}\right)-2\frac{m}{l},   and the invented entry said that this was meant:  \frac{\Theta}{l^2}=l\frac{\partial}{\partial u}\left(\frac{m}{l}\right)-m\frac{\partial}{\partial v}\left(\frac{m}{l}\right)-\frac{m}{l},
+  570. Volume III: the print has, rightly,  \frac{\partial u_1}{\partial\lambda}=\frac{2\lambda^2\left[qp'(u+v)^2-pq'(u-v)^2-pq(4uv+k)\right]}{W^2}.   and the invented entry said that this was meant:  \frac{\partial u_2}{\partial\lambda}=\frac{2\lambda^2\left[qp'(u+v)^2-pq'(u-v)^2-pq(4uv+k)\right]}{W^2}.
+  590. Volume III: the print has, rightly,  \frac{\xi}{a}=\frac{1+u_1v_1}{u_1+v_1},\qquad \frac{\eta}{b}=\frac{u_1-v_1}{u_1+v_1},\qquad \frac{\zeta}{c}=\frac{1-u_1v_1}{u_1+v_1},\tag{87*}   and the invented entry said that this was meant:  \frac{\xi}{a}=\frac{1-u_1v_1}{u_1+v_1},\qquad \frac{\eta}{b}=\frac{u_1-v_1}{u_1+v_1},\qquad \frac{\zeta}{c}=\frac{1-u_1v_1}{u_1+v_1},\tag{87*}
+  609. Volume III: the print has, rightly,  \frac{W\overline{z}_0}{c'}=2\left[\frac{bc}{b'c'}(1+uv)\cos\theta+\frac{ac}{a'c'}(u-v)\sen\theta-\frac{abc}{a'b'c'}(u+v)\right]   and the invented entry said that this was meant:  \frac{W\overline{z}_0}{c'}=2\left[\frac{bc}{b'c'}(1+uv)\sen\theta+\frac{ac}{a'c'}(u-v)\sen\theta-\frac{abc}{a'b'c'}(u+v)\right]
+  648. Volume III: the print has, rightly,  § 19   and the invented entry said that this was meant:  § 18
+  672. Volume III: the print has, rightly,  B\overline{B}-AC=\frac{k}{a'^2b'^2c'^2}\left[a^2c^2(u-v)^2+b^2c^2(1+uv)^2-a^2b^2(1-uv)^2\right]   and the invented entry said that this was meant:  B\overline{B}+AC=\frac{k}{a'^2b'^2c'^2}\left[a^2c^2(u-v)^2+b^2c^2(1+uv)^2-a^2b^2(1-uv)^2\right]
+  692. Volume III: the print has, rightly,  \frac{d\theta_1}{dv}=\frac{\varphi(v)}{k_1}\left\{(bca_1+b_1c_1a)(v^2-1)\sen\theta_1+(abc_1+a_1b_1c)(v^2+1)-(acb_1+a_1c_1b)2v\cos\theta_1\right\}.   and the invented entry said that this was meant:  \frac{d\theta_1}{dv}=\frac{\varphi(v)}{k_1}\left\{(bca_1+b_1c_1a)(v^2-1)\sen\theta_1+(abc_1+a_1b_1c)(v^2+1)-(acb_1+a_1c_1b)2v\sen\theta_1\right\}.
+  700. Volume III: the print has, rightly,  § 56   and the invented entry said that this was meant:  § 55
+  730. Volume III: the print has, rightly,  EG-F^2=\frac{c^2(a^2\sen^2\beta+b^2\cos^2\beta)+a^2b^2\senh^2\alpha}{\cosh^6\alpha}   and the invented entry said that this was meant:  EG-F^2=\frac{c^2(a^2\sen^2\beta+b^2\cos^2\beta)+a^2b^2\cosh^2\alpha}{\cosh^6\alpha}
+  735. Volume III: the print has, rightly,  \Delta=\frac{aL}{\sqrt{H}}\lambda^2,\qquad \Delta''=\frac{aL}{\sqrt{H}}\mu^2,\tag{12*}   and the invented entry said that this was meant:  \Delta=\frac{aL}{\sqrt{H}}\lambda^2,\qquad \Delta'=\frac{aL}{\sqrt{H}}\mu^2,\tag{12*}
+  742. Volume III: the print has, rightly,  § 86   and the invented entry said that this was meant:  § 89
+  749. Volume III: the print has, rightly,  alle (48)   and the invented entry said that this was meant:  alle (47)
+  750. Volume III: the print has, rightly,  \frac{r^2}{A}+\frac{z^2}{B}=1,   and the invented entry said that this was meant:  \frac{r^2}{A}-\frac{z^2}{B}=1,
+  757. Volume III: the print has, rightly,  r^2<\frac{a^4}{b^2-a^2}   and the invented entry said that this was meant:  r^2<\frac{a^4}{b^2+a^2}
+  759. Volume III: the print has, rightly,  \overline{x}_0=x_0+\frac{\cos\sigma}{cT\sen^2\sigma}X_1\text{ ecc.}\tag{9}   and the invented entry said that this was meant:  \overline{x}_0=x_0+\frac{\sen\sigma}{cT\sen^2\sigma}X_1\text{ ecc.}\tag{9}
+  761. Volume III: the print has, rightly,  \coth^2\tau>\frac{a^2+b^2}{a^2}   and the invented entry said that this was meant:  \coth^2\tau>\frac{a^2-b^2}{a^2}
+  764. Volume III: the print has, rightly,  \cosh^2\tau<\frac{a^2}{b^2},\qquad \tgh^2\tau<\frac{a^2-b^2}{a^2},   and the invented entry said that this was meant:  \cosh^2\tau<\frac{a^2}{b^2},\qquad \tgh^2\tau<\frac{a^2+b^2}{a^2},
+  773. Volume III: the print has, rightly,  x'_0-x_0=l\frac{\partial x_0}{\partial u}+m\frac{\partial x_0}{\partial v}\ \text{ecc.}\tag{35*}   and the invented entry said that this was meant:  x'_0-x_0=l\frac{\partial x_0}{\partial u}+m\frac{\partial x_0}{\partial u}\ \text{ecc.}\tag{35*}
+  785. Volume III: the print has, rightly,  x_1=x+\frac{U_1}{W_1}\frac{\partial x}{\partial u}+\frac{V_1}{W_1}\frac{\partial x}{\partial v}.\tag{\(C_1\)}   and the invented entry said that this was meant:  x_1=x+\frac{U_1}{W_1}\frac{\partial x}{\partial v}+\frac{V_1}{W_1}\frac{\partial x}{\partial v}.\tag{\(C_1\)}
+  803. Volume III: the print has, rightly,  le (37)   and the invented entry said that this was meant:  le (36)
+
+what_we_tried: |
+  # What we tried, what worked, what did not
+
+  Before we spent money on a whole book we made short tests, and some things we learned only on the way. This page goes with every edition we publish, so that you need not make the same tests again. All of it is from December 2026; the prices are those of the batch interfaces. How we work now is described in [METHOD.md](https://github.com/KokunoYumeto/modern-latex-manuscripts/blob/main/editions/METHOD.md).
+
+  ## Why we do this
+
+  Much of the best mathematics of the nineteenth and early twentieth centuries exists in one language only, in scans that cannot be searched. A mathematician who does not read German, French or Italian cannot read it. A good translation of a whole book has become cheap: a few dollars and an evening. So we make them, give them away, and say how it is done, in the hope that others do the same for the books and the languages they care about.
+
+  ## Reading the scan
+
+  | We tried | What happened | What we do now |
+  |---|---|---|
+  | One reading by a strong model at a high setting, every page in two enlarged halves | A good text for 6 to 10 cents a page. Nothing shows where it is wrong. | Two cheaper readers, and a look at every place where they differ: 3 cents a page. |
+  | The same thirteen difficult pages in six settings ($2.16) | Claude Opus 5.6 read the same thing at low, medium and high effort, with one picture a page or with two: at most one small difference on the thirteen pages. Claude Haiku 5.5 at high effort differed at a dozen places, for a tenth of the price. | Opus at low effort reads first, Haiku second. |
+  | A model that sees only an enlarged strip decides the differences | Nearly always right. In Landau's book it took a speck for a sign, or one Greek letter for another, three times, and we followed it. | What it says is looked at on the whole page, and in a second copy of the book where a dot or a thin stroke decides. |
+  | Asking about a few examples of a difference that comes up often | In a paper by Frobenius a worn 0 had been read as 1 in 39 places. The answers were right, but nobody carried them over to the other places. | If one place of a group goes against the first reading, all of them are looked at. |
+  | Trusting two readers who agree | Both miss a sign that has lost a stroke in the print, such as ≤ that looks like <. | A program picks out these signs by their shape, and we look at them. |
+  | Trusting a typed text that volunteers had proofread | Maxwell's *Treatise* and Gibbs's papers at Wikisource looked finished, but pages marked as proofread still differed from the print in two to four places, mostly in formulas, indices and tables. | Every page is read beside the print by Claude Sonnet 5.6 at medium effort, with errors planted in the text: it found 1,160 of 1,163. Then the formulas are read for what they say, which brings out the misprints of the print itself. |
+  | Grok 4.7 as a reader of pages | At high effort 26 to 28 cents and eight minutes a page; at low effort 8 cents, with small slips. | We do not use it for pages. It was the judge in the tests below. |
+  | Looking for italics and spaced words by eye | In our German text of Emmy Noether's papers about two hundred stressed words and phrases had lost their stress, although every page had been looked at. | A program measures the slant and the spacing of every printed word and lists what the text does not mark ([tools/typeface.py](https://github.com/KokunoYumeto/modern-latex-manuscripts/tree/main/editions/method/tools)). It needs less than a minute for a book. |
+  | The same program on a book that stresses by spacing alone | In Minkowski's *Geometrie der Zahlen* the gaps inside short words without tall letters gave many false alarms, and spaced words were hidden among them. | A second program learns the width of every letter from the plain words and compares each word with its letters ([tools/wordwidth.py](https://github.com/KokunoYumeto/modern-latex-manuscripts/tree/main/editions/method/tools)). Spaced words are four to seven pixels a gap too wide, plain ones less than one. It found 25 stressed words that two readings had not marked. |
+  | Checking a finished text against a machine reading of the scan | One machine reading of Dirichlet's *Werke* differed from our text at 5,000 places, another at 8,400, nearly always by a mistake of the machine. | A program takes two machine readings and lists only the places where both disagree with our text and agree with each other ([tools/tworead.py](https://github.com/KokunoYumeto/modern-latex-manuscripts/tree/main/editions/method/tools)). In the second volume of Dirichlet's *Werke* that was about 200 places out of 91,480 words, and four of them were mistakes of ours. It costs nothing. Formulas are not checked by it. |
+
+  ## Translating
+
+  | We tried | What happened | What we do now |
+  |---|---|---|
+  | The model writes the whole LaTeX again, formulas included | Two to five times the price (partly because the parts were small), and now and then an index had changed without a word. | A program takes the displayed formulas out and puts them back. The model reads them and returns only the words. |
+  | Short parts | At its highest setting GPT-6.2 Sol thinks 30,000 to 57,000 tokens about a request, almost whatever its length. A thousand words of prose cost 30 cents in parts of 1,900 words, 7 to 10 cents in parts of 4,000, and 4 to 4.5 cents in parts of 7,000. | Parts of about 7,000 words, or 50 to 60 printed pages. |
+  | A stronger model, GPT-6.3 Astra | Five times the price. In a blind comparison of the 53 passages that differed most it came out about even. | GPT-6.2 Sol. |
+  | Cutting the text at every displayed formula | Cheap and safe, but it cuts an author's sentences to pieces. | Whole paragraphs, with a mark for each displayed formula. |
+  | Asking for the author's voice in general words | A long text about the voice made the authors sound more alike. Without names, a judging model recognized the author in 90 percent of the passages; in the originals it was 99. | The text about the voice, and a page about how this author talks, made from the original. With it the judge was right in 99 percent. |
+  | Five prompts on the same seventeen passages by al-Khwārizmī and al-Battānī ($2.33) | With a page about the author the translation talked more than he does, cut his long sentence into five, and gave our own sample sentences back word for word. With a list of prohibitions it was exact and stiff. With the general text and two sentences more (“Keep the original imagery. Be exactly as formal as the author intended to sound …”) images, long sentences and tone stayed. Where he only reckons, all five were nearly the same. | The general text with the two sentences, for translations made from 24 December on. [The passages side by side](prompts_compared.md). |
+  | Translation by Claude Opus 5.6 | The closest to the words of the original. Read alone it mostly sounded like a translation, and it never came first in thirty comparisons. | Claude makes the glossary, checks the meaning and sets the book. |
+  | Translating a book anew that already had an accurate English version | The gain is in the passages where somebody talks or explains. Between chains of formulas there is little to gain. | Paragraphs with running text are translated again. |
+  | Leaving out the paragraphs with few words between the formulas | In Emmy Noether's papers the old stiff English was left standing in 292 paragraphs, side by side with the new. A second batch for them cost 76 cents. | Every paragraph with four words or more goes along. The short rest is searched for stiff phrases: "is put", "there results", "it is to be remarked that". |
+  | A book in which a dozen people speak | The second volume of Dirichlet's *Werke* has his own papers and letters, two memorial addresses, and letters by Gauss, Kronecker and Humboldt, in German, French and Latin. Our first English made them all sound alike. | A request holds what one person says in one language, or one correspondence, with the page about that person. It made fourteen requests and cost no more than the usual cutting by length. |
+
+  ## Checking
+
+  | We tried | What happened | What we do now |
+  |---|---|---|
+  | Comparing the formulas by program | All formulas were right, and still a section number, a stressed word, small capitals or a cited title had gone. | The program compares commands, numbers, notes, page marks and stress as well, paragraph by paragraph. |
+  | A second model reads the English beside the original | We plant wrong meanings in its copy, so that we know how much it finds: 27 of 28 in Landau, 40 of 42 in Riemann, 42 of 42 in Noether. Low, medium and high effort found the same. | Every paragraph is read this way. |
+  | Letting that reader improve the English | The text became more exact and harder to read. | A correction has to read at least as easily as what it replaces. |
+  | Taking the stress off the names of persons by a rule | The rule was made for Landau's *Handbuch*, where nearly every spaced capital is a name. In Minkowski's *Geometrie der Zahlen* it took about 200 stressed terms (boundary, interior, volume) for persons and set them plain, in the German and in the English alike, so that comparing the two showed nothing. | The names are listed for each book, and every build prints the words it took for names. |
+  | Comparing two builds of a book by their text | A picture that had been cut off did not show. | The pages are compared as pictures too. |
+  | Putting new paragraphs into an older translation | The older English had moved a conclusion out of a displayed formula, or a condition into one. So about ten clauses were lost or stood twice. Three small pieces that belonged to no paragraph had gone as well, among them a footnote. Six readers had read every paragraph and not noticed. | After the text is put back, programs compare all formulas, numbers, notes and headings with the original and list what has no partner ([tools](https://github.com/KokunoYumeto/modern-latex-manuscripts/tree/main/editions/method/tools)). |
+  | Reading the source instead of the page | In the same book fifty commas and full stops stood behind their displayed formulas. In the LaTeX they looked right. | We look at some fifty printed pages of every book. |
+  | Setting a book in another language without telling LaTeX the language | In both our volumes of Dirichlet the German, French and Latin words were divided at the ends of lines by English rules ("relati-ven"). No warning shows this. | The language is set for every text. The words divided in the finished PDF are listed and read through once ([tools/divided.py](https://github.com/KokunoYumeto/modern-latex-manuscripts/tree/main/editions/method/tools)). |
+  | A program that finds the pages for the glossary | It often chose a page where the word means something else. | We choose the page. The program checks that the term stands there in both languages. |
+  | Taking the words for peoples and religions from the older translation | In al-Battānī's tables of kings the emperor Julian is *al-ḥanīf*, a word that the Quran uses of Abraham. Nallino's Latin of 1907 has *paganus*, and our glossary and our tables had "the Pagan". In al-Khwārizmī's *Algebra* our list of contents still had the headings of the English of 1831, with a "dowry" where the Arabic speaks of the compensation due for intercourse with a slave woman, although Ruska had pointed it out in 1917. | Before a text goes out for translation, the glossary is gone through for such words, and so are headings, tables and index. The word is looked up in the text and in the writings of its own tradition, and the original stands in a note. |
+  | Trusting a table of symbols that a model had made | It looked right. | Readers compare every row with the papers, with mistakes planted in it: in Dirichlet's 207 rows they found all fourteen, and one real one. |
+  | Calling an edition complete because every chapter has its translation | In al-Battānī's *Zīj* 690 small notes, printed under the tables of places and stars, stood in English only as a few words in the tables, while the description said that everything was translated. A moderator at Hexagon noticed it. | A program compares original and translation page by page and note by note. Every page that is much shorter in English is looked at before we call an edition complete. |
+  | One English word where the original has two | Landau defines a *Polynom* as a *ganze rationale Funktion* with rational coefficients. The translation had “polynomial” for both, so his first definition ran in a circle. The reading beside the original did not notice, because every single sentence was right. | The definitions of a book are read once more by themselves, as a reader meets them. Landau's now has the older “rational integral function”. |
+  | Links set by a program at every “(5)” and “Theorem 12” | Most were right. Some led to the formula of the same number in another section, and references inside italic statements were missed. | Two lists are made and read: every link beside the first words of the place it leads to, and every reference that has no link. |
+  | Having a finished transcription checked by a third reader | The reader finds nothing, and nobody knows how hard it looked. | A program first spoils the text. In Dedekind's writings on ideals it put two errors on each of 72 pages drawn at random. The third reader found all 144 of them, and no mistake of ours. |
+  | Writing notes on what became of an author's questions, from what the model knew | For Dedekind one proof was placed in the wrong paper, and seven later results were missing. The remarks of Emmy Noether and Øystein Ore in his collected works had them. | The notes of earlier editors are read first and credited. Then every reference is looked up. |
+  | Listing a misprint from one scan | Of the first 68 for Landau four were specks, or type that had broken in one copy. In Eisenstein's papers somebody had corrected one library's copy with a pen, on ten pages, so neatly that the corrections pass for print. | A misprint that hangs on a dot or a missing stroke is looked up in a second copy, and two copies are compared page by page where we have them. |
+  | Asking readers to judge possible misprints | Of some six hundred places in Eisenstein's papers that looked like misprints about thirty were mistakes of our own transcription, mostly a single letter or sign. The first reading and two later ones had not seen them. | Every place is judged on the pictures of the page, with false entries hidden in the list. In Eisenstein 19 of 20 were recognized, and the twentieth led to a misprint that nobody had seen. |
+  | Putting page marks into a finished text | At 81 page marks two words had run together, because LaTeX drops the space behind a command. No comparison with the original showed it. | The words of the finished book are listed, and what is no word is looked up. |
+  | Taking the formulas over from the older version | In 47 places of Eisenstein's papers the full stop behind a displayed formula was missing, since the older English had gone on in another way. | [tools/ends.py](https://github.com/KokunoYumeto/modern-latex-manuscripts/tree/main/editions/method/tools) lists the displays without a sign before a new sentence. |
+  | Translating four books together in 43 parts | The same unit of measure came back with different names in different books of Chinese mathematics: 石 as *dan* in one and as *shi* in another, 匹 as *pi* and as *bolt*. Whoever reads a single part can hardly see that; one reader noticed it, at one place. | A list of every term and unit with its English over all the books is made and read before they are set. |
+  | Carrying the names of commentators over from an older translation | In the Chinese classics only the layout of the page tells who is speaking in a note. A program took the names from our older English. In about fifty passages a name was missing or stood in the wrong place. | The two texts are compared name by name, passage by passage. |
+  | Calling the print wrong because two electronic texts agree | For Li Ye's *Sea Mirror* our records gave the place in the scan only for the expressions in counting rods. A program cut the other 79 places of our list out of the scan. All of them stood there as listed; we had not known it before. | Every entry is looked up in the scan before a list of misprints goes out, and the record says where. |
+
+  ## What we do not know
+
+  - The judge of the voice was a model, and the tests were small. Whether a translation is good to read is for its readers to say, and we should like to hear from them.
+  - We have made the tests for English only. For another language the page about the author and the list of what makes a translation sound dead have to be made afresh.
+  - A mistake that both readers of a scan make in the same way is not found, unless it is one of the kinds we look for by program. Where a formula matters, look at the scan.
+
+  This page is dedicated to the public domain under CC0 1.0.
+
+do_it_yourself: |
+  # Doing this with a book, and a language, of your own
+
+  Everything in this folder is in the public domain (CC0 1.0): the instructions, the pages about the authors, the programs. Take them and change them. You need a scan or an editable text, an account for the batch interface of a model provider, some patience for the glossary, and somebody who likes to read in your language.
+
+  ## The steps
+
+  1. **Look for an editable text first.** Project Gutenberg, Wikisource and [our own editions](https://github.com/KokunoYumeto/modern-latex-manuscripts) have many classics as LaTeX or as plain text. Then you can skip the scan. Check that the work is free in your country: in the European Union that is 70 years after the death of the author, and the same holds for editors and translators whose words you use.
+  2. **If there is only a scan:** settle one form in LaTeX for everything the book prints ([transcription.txt](https://github.com/KokunoYumeto/modern-latex-manuscripts/blob/main/editions/method/transcription.txt)), and send ten to fifteen pages of different kinds as a test. Then let two different models read every page, compare the two readings by program, and look at every difference on the page ([differences.txt](https://github.com/KokunoYumeto/modern-latex-manuscripts/blob/main/editions/method/differences.txt)).
+  3. **Make the glossary in your language.** One or two hundred terms are enough for a book. Take the words from two or three textbooks that students read in your language now, and from an official word list if there is one, and write beside each term where it comes from. Where two words are in use, choose one and keep it. Note the words whose meaning has changed since the book was written. Then go through the list once more for words that come from colonial or church translations, above all with very old books: heathen, idol, barbarian, demon, saint, sin. Look up what the word means in the text itself and in the writings of its own tradition, say that in your language, and put the original word in a note.
+  4. **Say how the author should sound.** In our last comparison a general text about the voice ([voice.txt](https://github.com/KokunoYumeto/modern-latex-manuscripts/blob/main/editions/method/tools/voice.txt)) with two sentences more did best: keep the original imagery, and be exactly as formal as the author intended to sound ([the passages side by side](https://github.com/KokunoYumeto/modern-latex-manuscripts/blob/main/editions/method/prompts_compared.md)). Put it into your language. Before that we wrote a page about each author, with ten of their sentences translated by ourselves ([authors](https://github.com/KokunoYumeto/modern-latex-manuscripts/tree/main/editions/method/authors)). With such a page a reader recognizes the author more easily, but the model can overdo what the page describes, or hand the sample sentences back. If you write one, take the samples from passages that you are not going to translate.
+  5. **Change the instruction for your language.** The list of what makes a translation sound dead is about English. Every language has its own list: words that only translations use, a passive nobody says, a word order taken over from the original. Say also how numbers, ordinals, names, titles and quotation marks are written.
+  6. **Cut the text.** Whole paragraphs with a number each; every displayed formula gets a mark, every footnote a mark and its own number. Our programs for this are in [tools](https://github.com/KokunoYumeto/modern-latex-manuscripts/tree/main/editions/method/tools).
+  7. **Send two parts first,** one where the author talks and one full of proofs. Read them aloud. Change the instruction where it goes dead, and then send the rest, in parts of about 7,000 words.
+  8. **Check it twice.** A program compares formulas, numbers, commands, notes and stress with the original. Then another model reads every paragraph beside the original for the meaning ([check.txt](https://github.com/KokunoYumeto/modern-latex-manuscripts/blob/main/editions/method/check.txt)). Plant some wrong meanings in its copy, so that you know how much it finds. After that, give a chapter to somebody who knows the subject and your language, but not the original.
+  9. **Put it together and say how it was made:** which models at which settings, what it cost, what was checked and what was not.
+
+  ## What it costs
+
+  For a book of 500 pages, in December 2026: about $15 to transcribe the scan, $3 to $5 to translate, about $2 for the second model that checks. The answers of a batch came back after five to forty minutes. What takes the time is the rest: the glossary, the decisions, the reading and the layout. For us a model did most of that too, in a running session; for a long book this came to more than the readings and the translation together.
+
+  ## What a request looks like
+
+  One line of the batch file, for the interface of OpenAI. The instruction and the glossary come first and are the same in every request, so most of them cost only a tenth.
+
+  ```json
+  {"custom_id": "noether_06", "method": "POST", "url": "/v1/responses",
+   "body": {"model": "gpt-6.2-sol", "reasoning": {"effort": "max"}, "max_output_tokens": 128000,
+            "instructions": "the instruction + the glossary",
+            "input": "THE TEXT ..."}}
+  ```
+
+  A paragraph as it is sent (from Emmy Noether's paper of 1916 on the invariants of finite groups):
+
+  ```text
+  [P0699] Die endliche Gruppe $\Hgrp$ bestehe aus den $h$ linearen Transformationen (von
+  nichtverschwindender Determinante) $A_1\cdots A_h$, wobei durch $A_k$ die lineare Transformation
+  {{D1: \[ x_1^{(k)}=\sum_{\nu=1}^{n}a_{1\nu}^{(k)}x_\nu,\cdots,
+  x_n^{(k)}=\sum_{\nu=1}^{n}a_{n\nu}^{(k)}x_\nu \]}} oder abkürzend: $(x^{(k)})=A_k(x)$
+  dargestellt sei. ...
+  ```
+
+  and as it comes back:
+
+  ```text
+  [P0699] Let the finite group $\Hgrp$ consist of the $h$ linear transformations (with nonzero
+  determinant) $A_1\cdots A_h$, where $A_k$ denotes the linear transformation {{D1}}, or, for short,
+  $(x^{(k)})=A_k(x)$. ...
+  ```
+
+  A program puts the formula back where the mark stands. With the translation comes a short list: terms the model had to choose, mistakes it noticed in the original, and places it could not settle. That list is worth reading beside the scan.
+
+  If you make something with this, or find a better way, we should like to know: open an issue at https://github.com/KokunoYumeto/modern-latex-manuscripts/issues.

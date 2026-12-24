@@ -1,0 +1,124 @@
+% Commands of this book: signs of the formulas, chapters, sections, contents, index, figures, marks of the printed pages and of misprints.
+\usepackage{multicol}
+% capital Latin letters stand upright in the formulas, as in the print
+\DeclareMathSymbol{A}{\mathalpha}{operators}{`A}\DeclareMathSymbol{B}{\mathalpha}{operators}{`B}\DeclareMathSymbol{C}{\mathalpha}{operators}{`C}
+\DeclareMathSymbol{D}{\mathalpha}{operators}{`D}\DeclareMathSymbol{E}{\mathalpha}{operators}{`E}\DeclareMathSymbol{F}{\mathalpha}{operators}{`F}
+\DeclareMathSymbol{G}{\mathalpha}{operators}{`G}\DeclareMathSymbol{H}{\mathalpha}{operators}{`H}\DeclareMathSymbol{I}{\mathalpha}{operators}{`I}
+\DeclareMathSymbol{J}{\mathalpha}{operators}{`J}\DeclareMathSymbol{K}{\mathalpha}{operators}{`K}\DeclareMathSymbol{L}{\mathalpha}{operators}{`L}
+\DeclareMathSymbol{M}{\mathalpha}{operators}{`M}\DeclareMathSymbol{N}{\mathalpha}{operators}{`N}\DeclareMathSymbol{O}{\mathalpha}{operators}{`O}
+\DeclareMathSymbol{P}{\mathalpha}{operators}{`P}\DeclareMathSymbol{Q}{\mathalpha}{operators}{`Q}\DeclareMathSymbol{R}{\mathalpha}{operators}{`R}
+\DeclareMathSymbol{S}{\mathalpha}{operators}{`S}\DeclareMathSymbol{T}{\mathalpha}{operators}{`T}\DeclareMathSymbol{U}{\mathalpha}{operators}{`U}
+\DeclareMathSymbol{V}{\mathalpha}{operators}{`V}\DeclareMathSymbol{W}{\mathalpha}{operators}{`W}\DeclareMathSymbol{X}{\mathalpha}{operators}{`X}
+\DeclareMathSymbol{Y}{\mathalpha}{operators}{`Y}\DeclareMathSymbol{Z}{\mathalpha}{operators}{`Z}
+% functions with their Italian names
+\let\arc\relax
+\DeclareMathOperator{\sen}{sen}\DeclareMathOperator{\senh}{senh}\DeclareMathOperator{\tg}{tg}\DeclareMathOperator{\tgh}{tgh}
+\DeclareMathOperator{\tang}{tang}\DeclareMathOperator{\tangh}{tangh}\DeclareMathOperator{\sett}{sett}\DeclareMathOperator{\arc}{arc}
+\DeclareMathOperator{\ang}{ang}\DeclareMathOperator{\sn}{sn}\DeclareMathOperator{\cn}{cn}\DeclareMathOperator{\dn}{dn}
+% Christoffel's symbols {ik over l} and [ik over l]; the sum S over the indices from 0 to n
+\newcommand{\Cb}[2]{\genfrac\{\}{0pt}{0}{#1}{#2}}
+\newcommand{\Cq}[2]{\genfrac[]{0pt}{0}{#1}{#2}}
+\newcommand{\Somma}{\mathop{\mathchoice{\vcenter{\hbox{\fontsize{15}{17}\selectfont\upshape\mdseries S}}}{\vcenter{\hbox{\large\upshape\mdseries S}}}{\hbox{\small S}}{\hbox{\footnotesize S}}}}
+\newcommand{\dito}{\leavevmode\hbox to 1.6em{\hss\quotedblbase\hss}}
+\setcounter{MaxMatrixCols}{20}
+\allowdisplaybreaks
+\frenchspacing
+\setlength{\jot}{5pt}
+\renewcommand{\arraystretch}{1.12}
+\AtBeginDocument{\predisplaypenalty=1000\lineskiplimit=.6pt\lineskip=2.5pt
+ \abovedisplayskip=8pt plus 3pt minus 4pt\belowdisplayskip=8pt plus 3pt minus 4pt\abovedisplayshortskip=3pt plus 3pt\belowdisplayshortskip=6pt plus 3pt minus 2pt}
+\makeatletter
+% ---- targets without a label, for the many places that need no page number
+\newcommand{\Dest}[1]{\smash{\raise11pt\hbox{\pdfdest name{#1} xyz\relax}}}
+% ---- marks of the printed pages: \NFolio{volume}{page} in the text, \Folio{volume}{page} in a formula. In the Italian a mark leads to the English page, in the English to the Italian
+\renewcommand{\PlacePrint}[6]{\csgappto{StzSide@#5}{\put(192mm,\dimexpr#6sp-\paperheight\relax){\makebox[13mm][l]{\normalfont\sffamily\footnotesize\Go{#1-f-#2-#3}{#4}}}}}
+\newcommand{\SideMark}[3]{\pdfsavepos\begingroup\edef\X{\endgroup\noexpand\write\noexpand\@auxout{\string\PlacePrint{\Other}{#1}{#2}{#3}{\noexpand\number\noexpand\c@page}{\noexpand\number\noexpand\pdflastypos}}}\X}
+\renewcommand{\NFolio}[2]{\leavevmode\Dest{\Here-f-#1-#2}\SideMark{#1}{#2}{#2}}
+\newcommand{\Folio}[2]{\hbox to 0pt{\NFolio{#1}{#2}\hss}}
+\newcommand{\FolioSpan}[3]{\leavevmode\SideMark{#1}{#2}{#2--#3}}
+\newcommand{\FolioTarget}[2]{\Dest{\Here-f-#1-#2}}
+% ---- names of the parts and marks for the header
+\newcommand{\VolNo}[1]{\ifcase#1\or I\or II\or III\fi}
+\newcommand{\UnitName}[3]{\@namedef{U@#1@#2}{#3}}
+\newcommand{\UName}[1]{\@nameuse{U@\Here @#1}}
+\newcommand{\SectName}[4]{\@namedef{S@#1@#2-#3}{#4}}
+\newcommand{\SNum}[1]{\ifcsname SN@#1\endcsname\csname SN@#1\endcsname\else#1\fi}
+\@namedef{SN@136s}{136*}\@namedef{SN@67s}{67*}\@tfor\n:=123456789\do{\expandafter\edef\csname SN@N\n\endcsname{\n}}
+\newmarks\VolMarks\newmarks\SecMarks\newmarks\KeyMarks
+\newif\ifAfterTitle
+\renewcommand{\ReadHeader}{%
+ \begingroup\normalfont\sffamily\footnotesize\color{Ink}\edef\Current{\firstmarks\KeyMarks}\edef\CurU{\firstmarks\PaperMarks}\edef\CurS{\firstmarks\SecMarks}\edef\CurV{\firstmarks\VolMarks}%
+ \vbox{\hbox to\textwidth{\Go{cover}{\bfseries Luigi Bianchi}\quad\HereName\enspace\textcolor{Hairline}{/}\enspace\ifx\CurU\@empty\else\UName{\CurU}\fi\ifx\CurS\@empty\else, \S~\CurS\fi
+ \hfil\Go{list-\CurV}{\WContents}\quad\Go{\GlossaryKey}{\WGlossary}\quad\Go{\SymbolsKey}{\WNotation}\qquad\LangCodes}\kern4pt\Rule}\endgroup}
+% ---- openings: \UnitStart{key}{volume}{title for the bookmark}{line above}
+\newcommand{\UnitStart}[4]{\clearpage
+ \marks\VolMarks{#2}\marks\PaperMarks{#1}\marks\SecMarks{}\marks\KeyMarks{#1}\setcounter{footnote}{0}%
+ \noindent\AtKey{\Here-#1}\bookmark[dest=\Here-#1,level=2]{#3}%
+ \hbox to\linewidth{\sffamily\small\color{Ochre}\bfseries #4\hfil\normalfont\small\sffamily\Go{\Other-#1}{\OtherName\enspace\PageFor{\Other-#1}\enspace\(\rightarrow\)}}\par\nobreak
+ \vskip 4pt\Rule\nobreak\ignorespaces}
+\newcommand{\PartTitle}[2]{\par\nobreak\vskip 16pt{\centering\normalfont\large\color{Ink}#1\par}\nobreak\vskip 8pt\nobreak{\centering\LARGE\color{Ink}\interlinepenalty=10000 #2\par}\nobreak\vskip 9pt\nobreak\global\AfterTitletrue}
+% ---- sections: \Sect{volume}{key}{§. 8.}{title}; \SectName{language}{volume}{key}{title for the bookmarks}
+\newcommand{\Sect}[4]{\par\ifAfterTitle\global\AfterTitlefalse\nobreak\vskip 12pt\nobreak\else\addvspace{17pt plus 3pt minus 2pt}\needspace{5\baselineskip}\fi
+ \marks\SecMarks{\SNum{#2}}\marks\KeyMarks{s-#1-#2}\nobreak
+ {\centering\interlinepenalty=10000\normalfont\large\bfseries\color{Ink}\leavevmode\Dest{\Here-s-#1-#2}\bookmark[dest=\Here-s-#1-#2,level=3]{\S\ \SNum{#2}. \@nameuse{S@\Here @#1-#2}}#3\enspace #4\par}\nobreak\vskip 6pt\nobreak\@afterindentfalse\@afterheading}
+\newcommand{\NoteHead}[1]{\par\addvspace{14pt plus 3pt minus 2pt}\needspace{4\baselineskip}{\centering\normalfont\bfseries\color{Ink}#1\par}\nobreak\vskip 5pt\nobreak\global\AfterTitlefalse\@afterindentfalse\@afterheading}
+% list of the matters of a chapter, under its title
+\newcommand{\Argo}[1]{\par\nobreak\vskip 2pt{\leftskip=9mm\rightskip=9mm\parindent=0pt\small\color{Ink}#1\par}\nobreak\vskip 2pt\nobreak\global\AfterTitletrue}
+\newcommand{\HEAD}[1]{\par\addvspace{16pt plus 3pt}\needspace{5\baselineskip}{\centering\normalfont\Large\color{Ink}#1\par}\nobreak\vskip 8pt\nobreak\global\AfterTitlefalse\@afterindentfalse\@afterheading}
+\newcommand{\Mid}[1]{\par\addvspace{8pt plus 2pt}\needspace{3\baselineskip}{\centering\normalfont\color{Ink}#1\par}\nobreak\addvspace{5pt plus 1pt}\@afterheading}
+\newcommand{\Dated}[1]{\par\addvspace{8pt}\noindent #1\par}
+\newcommand{\Orn}{\par\addvspace{16pt}{\centering\color{Ochre}\rule{34mm}{.5pt}\par}\addvspace{4pt}}
+\newcommand{\Fine}[1]{\par\addvspace{18pt}{\centering\color{Ink}#1\par}}
+% ---- title pages of the print
+\newcommand{\TitleLeaf}[2]{\par\vskip 13pt{\centering\color{Ink}\NFolio{#1}{I}#2\par}\vskip 8pt}
+\newcommand{\TLa}[1]{{\Large #1\par}\vskip 3pt}\newcommand{\TLb}[1]{{\footnotesize #1\par}\vskip 10pt}\newcommand{\TLc}[1]{{\LARGE #1\par}\vskip 4pt}\newcommand{\TLd}[1]{{\small #1\par}\vskip 4pt}\newcommand{\TLe}[1]{\vskip 4pt{#1\par}\vskip 4pt}
+% ---- marks of notes in parentheses, as in the print, so that they are not read as exponents
+\def\@makefnmark{\hbox{\kern.06em\@textsuperscript{\normalfont\sffamily\color{Sea}(\@thefnmark)}}}
+% the notes of the author; \Fm is the mark alone, \Ft the note that belongs to it
+\newcommand{\Fn}[1]{\footnote{#1}}\newcommand{\Fm}{\footnotemark{}}\newcommand{\Ft}[1]{\footnotetext{#1}\ignorespaces}
+% ---- the author's own tables of contents: \IdxCap{key}{Capitolo I.}{title}, \Idx{volume}{key of the section}{number}{title}{page of the print}, \IdxNote{key}{Nota I.}{title}{volume}{page}
+\newcommand{\IdxCap}[3]{\par\addvspace{13pt}\needspace{4\baselineskip}{\centering\normalfont\bfseries\color{Ink}\Go{\Here-#1}{#2}\par\nobreak\vskip 2pt #3\par}\nobreak\vskip 5pt\nobreak}
+\newcommand{\IdxLine}[4]{\par{\noindent\hangindent=5.2em\hangafter=1\rightskip=3em plus 1fil\parfillskip=-\rightskip\relax\makebox[5.2em][l]{#1}#2\nobreak\enspace\leaders\hbox to .6em{\hss.\hss}\hfill\nobreak\makebox[2.4em][r]{\Go{\Here-f-#3-#4}{#4}}\par}}
+\newcommand{\Idx}[5]{\IdxLine{\Go{\Here-s-#1-#2}{\S.~#3.}}{#4}{#1}{#5}}
+\newcommand{\IdxNote}[5]{\IdxLine{\Go{\Here-#1}{#2}}{#3}{#4}{#5}}
+% ---- index: \IndexLine{0 or 1}{entry}
+\newenvironment{IndexColumns}{\setlength{\columnsep}{9mm}\begin{multicols}{2}\microtypesetup{protrusion=false}\small\raggedright\setlength{\parindent}{0pt}}{\end{multicols}}
+\newcommand{\IndexLetter}[1]{\par\addvspace{7pt plus 2pt}\needspace{3\baselineskip}{\normalfont\sffamily\bfseries\color{Ochre}#1}\par\nobreak\vskip 1pt\nobreak}
+\newcommand{\IndexLine}[2]{\par\noindent\ifnum#1=1 \hskip1.2em\relax\fi\hangindent=\ifnum#1=1 3.2em\else2.2em\fi\hangafter=1 #2\par}
+\newcommand{\IndexNote}[1]{{\centering\small #1\par}\vskip 6pt}
+% ---- the author's corrections: one entry
+\newcommand{\Errat}[1]{\par\noindent\hangindent=1.6em\hangafter=1 #1\par\vskip 3pt}
+% ---- references to a section or a page: \RefS{volume}{key}{text}, \RefP{volume}{page}{text}
+\newcommand{\RefS}[3]{\Go{\Here-s-#1-#2}{#3}}
+\newcommand{\RefP}[3]{\Go{\Here-f-#1-#2}{#3}}
+% ---- figures: \DefFig{name}{number}{TikZ code}, \Fig{name}{caption}, \FigLine{the figures of one line}
+\newcommand{\DefFig}[3]{\@namedef{FigN@#1}{#2}\@namedef{Fig@#1}{#3}}
+\newcommand{\Fig}[2]{\begin{tabular}[b]{@{}c@{}}\@nameuse{Fig@#1}\\[6pt]{\small\ifnum\pdfstrcmp{\@nameuse{FigN@#1}}{}=0 \strut\else\FigWord{\@nameuse{FigN@#1}}#2\fi}\end{tabular}}
+\newcommand{\FigLine}[1]{\par\addvspace{9pt}\noindent\hbox to\linewidth{\hfil#1\hfil}\par\addvspace{9pt}}
+\newcommand{\FigSep}{ --- }
+\newcommand{\FigWord}[1]{Fig.~#1}
+% ---- contents in front: \CRow{key}{number}{sections}{Italian}{English}
+\newcommand{\CHead}[1]{\noindent\hbox to\linewidth{\sffamily\footnotesize\bfseries\color{Ochre}#1\hfil\color{Ink}\@for\LC:=\Languages\do{\makebox[\PageCol][r]{\csname L@\LC @code\endcsname}}}\par\vskip 5pt\Rule}
+\newcommand{\CRow}[5]{\par\vfil
+\noindent\hbox to\linewidth{\makebox[13mm][l]{\sffamily\small\color{Ochre}\bfseries #2}\makebox[21mm][l]{\sffamily\footnotesize\color{Ink}#3}%
+\parbox[t]{\dimexpr\linewidth-34mm-2\PageCol-2mm\relax}{\raggedright\Go{it-#1}{\strut#4}\par\vskip 1pt\Go{en-#1}{\itshape\strut#5\strut}}%
+\hfil\@for\LC:=\Languages\do{\makebox[\PageCol][r]{\sffamily\small\Go{\LC-#1}{\PageFor{\LC-#1}}}}}\par\vfil\Rule}
+% ---- misprints of the print: a small circle that leads to the list; \Mis{mark}{volume}{page}{print}{read}{note}
+\newcommand{\SicMark}[1]{\hyperlink{sic-#1}{\textcolor{Ochre}{\raisebox{.72ex}{\scalebox{.62}{$\circ$}}}}}
+\newcommand{\Sic}[1]{\ifmmode\hbox{\SicMark{#1}}\else\SicMark{#1}\fi}
+\newcommand{\Mis}[6]{\par\noindent\begin{minipage}{\linewidth}\vskip 2.3pt\footnotesize\Dest{sic-#1}\parbox[t]{.065\linewidth}{\sffamily\Go{it-f-#2-#3}{\strut #3}}\parbox[t]{.30\linewidth}{\raggedright\strut #4\strut}\hspace{.012\linewidth}\parbox[t]{.29\linewidth}{\raggedright\strut #5\strut}\hfill\parbox[t]{.315\linewidth}{\raggedright\strut #6\strut}\vskip 2.3pt\end{minipage}\par\nointerlineskip\Rule}
+% a place where the mathematics is wrong and not only the print
+\newcommand{\Wrong}{{\normalfont\sffamily\bfseries\scriptsize\color{Sea}MATHEMATICS}}
+\newcommand{\MisHead}{\noindent{\small\sffamily\bfseries\color{Ochre}\makebox[.065\linewidth][l]{Page}\makebox[.312\linewidth][l]{Print}\makebox[.29\linewidth][l]{Read}\hfill\makebox[.315\linewidth][l]{Reason}}\par\smallskip\Rule}
+% ---- the notation pages: \KSym{volume}{page of the print}{sign}{explanation}
+\newcommand{\KSym}[4]{\par\addvspace{8pt}\noindent\begin{minipage}{\linewidth}\raggedright
+ \noindent{\color{Ink}\large #3}\hfill{\sffamily\small \VolNo{#1}, p.~#2\quad\Go{it-f-#1-#2}{Italian}\quad\Go{en-f-#1-#2}{English}}\par\smallskip #4\par\vskip 6pt\Rule\end{minipage}\par}
+\renewcommand{\GuideHeader}{\vbox{\hbox to\textwidth{\normalfont\sffamily\footnotesize\color{Ink}\Go{cover}{\bfseries Luigi Bianchi}\quad Editorial appendix\hfil
+ \Go{list-1}{Contents}\quad\Go{glossary}{Glossary}\quad\Go{symbols}{Notation}\quad\Go{misprints}{Misprints}\quad\Go{edition}{Edition}}\kern4pt\Rule}}
+\newcommand{\ContentsLine}{\hbox to\textwidth{\normalfont\sffamily\small\color{Ink}\Go{cover}{Title}\hfill\Go{list-1}{Volume I}\quad\Go{list-2}{Volume II}\quad\Go{list-3}{Volume III}\hfill\Go{glossary}{Glossary}\quad\Go{symbols}{Notation}\quad\Go{misprints}{Misprints}\quad\Go{edition}{Edition}\hfill\thepage}}
+\def\ps@contents{\let\@oddhead\@empty\let\@evenhead\@empty\def\@oddfoot{\ContentsLine}\let\@evenfoot\@oddfoot}
+\renewcommand{\ContentsFoot}{}
+\makeatother
+\newcommand{\VolumeMark}[2]{\bookmark[dest=#1,level=1]{#2}}
+\input{names}
+\input{figures}
