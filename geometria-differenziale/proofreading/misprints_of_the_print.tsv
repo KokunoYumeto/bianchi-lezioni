@@ -127,8 +127,8 @@ I	345	\(\sum_c\)	\(\sum_i\)	the sum of the \(b_ix_i\)	formula or statement		comp
 I	347	\(\frac{\partial x_i}{\partial x'_i}\)	\(\frac{\partial x_i}{\partial x'_r}\)	the initial values contain the derivatives with respect to \(x'_r,x'_s\)	formula or statement		comparison with the print, 22 December	yes
 I	350	\(\Cb{lt}{\mu}\)	\(\Cb{lt}{\lambda}\)	last factor of \((b^*)\)	formula or statement		comparison with the print, 22 December	yes
 I	350	\(A_{\lambda\mu}\)	\(A_{\lambda t}\)	in the first member	formula or statement		comparison with the print, 22 December	yes
-I	351	\(r\,h,\ i\,k\,l\)	\(r\,k,\ i\,h\,l\)	the five indices	formula or statement		comparison with the print, 22 December	yes
-I	351	\((rh,ik)\)	\((rk,ih)\)	in the note	formula or statement		comparison with the print, 22 December	yes
+I	351	\(r\,h,\ i\,k\,l\)	\(r\,k,\ i\,h\,l\)	corrected by the author himself on the last page of Volume II; the five indices	author's own correction		comparison with the print, 22 December	yes
+I	351	\((rh,ik)\)	\((rk,ih)\)	corrected by the author himself on the last page of Volume II; in the note	author's own correction		comparison with the print, 22 December	yes
 I	352	(a*)	the formula for \((rk,ih)\) on p. 351, which has no number	(a*), p. 349, is the formula for the derivatives of the \(A_{ik}\)	formula or statement		comparison with the print, 22 December	
 I	362	\(\frac{\partial x_k}{\partial u_i}\)	\(\frac{\partial x_k}{\partial u_\delta}\)	the right side has the free index \(\delta\)	formula or statement		comparison with the print, 22 December	yes
 I	362	\((rk,ik)_a\)	\((rk,ih)_a\)	the sum runs over \(r,k,i,h\); so in the formula before it	formula or statement		comparison with the print, 22 December	yes
@@ -180,7 +180,7 @@ I	446	\emph{piane}	\emph{piano}	“coordinate di piano”	formula or statement		
 I	446	(III)')	(III')	the number of the formula is (III')	formula or statement		comparison with the print, 22 December	
 I	454	1895	1896	the memoir is in vol. XXIV of the second series; so also on p. 460	formula or statement		comparison with the print, 22 December	
 I	455	\(\Somma(x'_i-x_i)^2\)	\(\Somma(x'_i-\overline{x}_i)^2\)	the line above has \(x'_i-\overline x_i\); the distance \(\frac{t^2}{2\rho}\) needs it	formula or statement		comparison with the print, 22 December	yes
-I	458	\(\frac{dx_i}{ds}=\frac{\xi_i}\rho+\frac{x_i}R\)	\(\frac{d\alpha_i}{ds}=\frac{\xi_i}\rho+\frac{x_i}R\)	in formula (49*)	formula or statement		comparison with the print, 22 December	yes
+I	458	\(\frac{dx_i}{ds}=\frac{\xi_i}\rho+\frac{x_i}R\)	\(\frac{d\alpha_i}{ds}=\frac{\xi_i}\rho+\frac{x_i}R\)	corrected by the author himself on the last page of Volume II; in formula (49*)	author's own correction		comparison with the print, 22 December	yes
 I	458	\(\sum\xi_i^2-\xi_i^2\)	\(\sum\xi_i^2-\xi_0^2\)	so in the relations for \(\alpha\) and \(\lambda\) beside it	formula or statement		comparison with the print, 22 December	yes
 I	458	\(S\)	\(S'\)	the surface has just been called \(S'\)	formula or statement		comparison with the print, 22 December	yes
 I	459	(48)	(49)	(49) is Frenet's table; (48) gives only the torsion	formula or statement		comparison with the print, 22 December	
@@ -243,7 +243,7 @@ I	510	\emph{dalle}	\emph{delle}	“traiettorie ortogonali delle generatrici”	f
 I	512	\(D^1:D_1:D''_1\)	\(D_1:D'_1:D''_1\)	\(D_1,D'_1,D''_1\) have just been calculated	formula or statement		comparison with the print, 22 December	yes
 I	515	\((1+p^2+q)^2\)	\((1+p^2+q^2)^2\)	in formula (58)	formula or statement		comparison with the print, 22 December	yes
 I	515	\(\frac zR\)	\(\frac z{R^2}\)	second term of the first formula (59), by (58)	formula or statement		comparison with the print, 22 December	yes
-I	515	\(\rho^2\)	\(\rho_2\)	in the second formula (59)	formula or statement		comparison with the print, 22 December	yes
+I	515	\(\rho^2\)	\(\rho_2\)	corrected by the author himself on the last page of Volume II; in the second formula (59)	author's own correction		comparison with the print, 22 December	yes
 I	516	\(\frac{dx^2+dy^2+dz^2}{z^2}\)	\(R^2\frac{dx^2+dy^2+dz^2}{z^2}\)	by (55) and (56*)	formula or statement		comparison with the print, 22 December	yes
 II	5	in the second line of (2*) the first sum is \sum\frac{\partial\overline{x}}{\partial u}\,\frac{\partial x}{\partial v}, the same as the second sum	\sum\frac{\partial\overline{x}}{\partial v}\,\frac{\partial x}{\partial u}	the first sum must be the v-derivative of the first inner sum: as printed the bracket is identically zero	formula or statement		transcription	yes
 II	7	\varphi=X	\varphi=Z	(2*) with these values gives (x_u y_v-x_v y_u)/\sqrt{EG-F^2}=Z	formula or statement		transcription	yes
@@ -258,7 +258,7 @@ II	15	\((S\ \overline{S})\) without a comma	\((S,\overline{S})\)	plain from the 
 II	16	\(\overline{y}\ \overline{z}\) without a comma	\(\overline{y},\overline{z}\)	plain from the words around it	slip		transcription	yes
 II	16	\((\overline{D}+\overline{D}'')X\)	\((\overline{D}+\overline{D}'')\overline{X}\)	\overline{X} is the normal of \overline{S}, named three lines above, and \overline{D},\overline{D}'' are its coefficients	formula or statement		transcription	yes
 II	16	soltanto superficie \(S\) a curvatura negativa	soltanto superficie \(\overline{S}\) a curvatura negativa	\overline{D}+\overline{D}''=0 gives negative curvature for \overline{S}, not for S	formula or statement		transcription	yes
-II	17	\frac{\partial x}{\partial u}= second determinant (formole di Lelieuvre)	\frac{\partial x}{\partial v}	corrected by the author himself on the last page (904); Lelieuvre's second formula is the v-derivative	author's own correction		transcription	yes
+II	17	\frac{\partial x}{\partial u}= second determinant (formole di Lelieuvre)	\frac{\partial x}{\partial v}	corrected by the author himself on the last page; Lelieuvre's second formula is the v-derivative	author's own correction		transcription	yes
 II	18	\(E,F,G;e\ f,f',g\) (footnote)	\(E,F,G;e,f,f',g\)	plain from the words around it	slip		transcription	yes
 II	18	la superficie media \(S\) secondo un sistema coniugato	la superficie media \(\overline{S}\) secondo un sistema coniugato	the middle surface of the congruence is \overline{S}, as the first sentence of the theorem says	formula or statement		transcription	yes
 II	20	\frac{\partial P}{\partial v}=\frac{\partial Q}{\partial u}	\frac{\partial P}{\partial u}=\frac{\partial Q}{\partial v}	for x_{uv}=Px_u+Qx_v the invariants are equal exactly when P_u=Q_v	formula or statement		transcription	yes
@@ -306,7 +306,7 @@ II	71	2\frac{R_2}{R_1}\frac{\partial R_1}{\partial u}\frac{\partial R_2}{\partia
 II	71	(R_1R'_1),= (comma before the equals sign in the second display)	(R_1R'_1)= [no comma]	plain from the words around it	slip		transcription	yes
 II	72	le formole (16) pag. 52	le formole (14) pag. 51	(14) are these very formulas	formula or statement		readers of the English translation	
 II	72	e le analoghe per \(\eta_2,\xi_2\)	e le analoghe per \(\eta_2,\zeta_2\)	the three coordinates are \xi_2,\eta_2,\zeta_2	formula or statement		transcription	yes
-II	73	\(x=x+\frac{1}{\lambda}\) in (49)	\(x'=x+\frac{1}{\lambda}\)	corrected by the author himself on the last page (904); the left side is the new surface S'	author's own correction		transcription	yes
+II	73	\(x=x+\frac{1}{\lambda}\) in (49)	\(x'=x+\frac{1}{\lambda}\)	corrected by the author himself on the last page; the left side is the new surface S'	author's own correction		transcription	yes
 II	74	quadrilateri sghembi \(PP_1P_2P'\)	quadrilateri sghembi \(PP_1P'P_2\)	the \(W\) congruences join \(S\) and \(S'\) to \(S_1\) and \(S_2\); \(P_1P_2\) is a diagonal	formula or statement		readers of the English translation	yes
 II	74	(50) as label of the formula on this page	a number of its own, for example (50*)	the number (50) is used twice, on pages 73 and 74	formula or statement		transcription	yes
 II	76	y=uv\qquad z=\int (no comma between the two formulas)	y=uv,\qquad z=\int	plain from the words around it	slip		transcription	yes
@@ -316,11 +316,11 @@ II	78	\((X_1,Y_1,Z_1,)\)	\((X_1,Y_1,Z_1)\)	plain from the words around it	slip		
 II	81	La nostra superficie \(S\) sarà poi definita	La nostra superficie \(S_3\) sarà poi definita	(61), which follows, defines x_3,y_3,z_3	formula or statement		transcription	yes
 II	84	teoremi di Peterson (§ 250)	teoremi di Peterson (§ 240)	Peterson's theorems are § 240	formula or statement		readers of the English translation	
 II	87	Annali di matematiche	Annali di matematica	plain from the words around it	slip		transcription	
-II	87	dei sistemi \(\infty^1\) di sfere	dei sistemi \(\infty^2\) di sfere	corrected by the author himself on the last page (904); the chapter treats a doubly infinite family of spheres	author's own correction		transcription	yes
+II	87	dei sistemi \(\infty^1\) di sfere	dei sistemi \(\infty^2\) di sfere	corrected by the author himself on the last page; the chapter treats a doubly infinite family of spheres	author's own correction		transcription	yes
 II	90	avremo due equazioni	avremmo due equazioni	plain from the words around it	slip		transcription	
-II	92	\frac{\partial X}{\partial u} at the left of the second equation of (3)	\frac{\partial X}{\partial v}	corrected by the author himself on the last page (904); the first equation of (3) is the u-derivative	author's own correction		transcription	yes
+II	92	\frac{\partial X}{\partial u} at the left of the second equation of (3)	\frac{\partial X}{\partial v}	corrected by the author himself on the last page; the first equation of (3) is the u-derivative	author's own correction		transcription	yes
 II	92	+\sen\sigma\frac{D''_0}{\sqrt{G_0}} in the value of g in (5*)	-\sen\sigma\frac{D''_0}{\sqrt{G_0}}	g is \sqrt{G_0} times the X_2-component of \partial X/\partial v, which in (3) and in G' of (5) has the minus	formula or statement		transcription	yes
-II	93	\frac{\partial\sqrt{E_0}}{\partial v}\frac{\partial\sigma}{\partial u} in the last line of (6*)	\frac{\partial\sqrt{E_0}}{\partial v}\frac{\partial\sigma}{\partial v}	corrected by the author himself on the last page (904)	author's own correction		transcription	yes
+II	93	\frac{\partial\sqrt{E_0}}{\partial v}\frac{\partial\sigma}{\partial u} in the last line of (6*)	\frac{\partial\sqrt{E_0}}{\partial v}\frac{\partial\sigma}{\partial v}	corrected by the author himself on the last page	author's own correction		transcription	yes
 II	94	\sqrt{E} in \frac{\partial T}{\partial u}, in (9) and in \frac{\partial x}{\partial u} (three places)	\sqrt{E_0} in the three places	by (7) \partial x_0/\partial u=\sqrt{E_0}X_1; formula (9) is repeated with \sqrt{E_0} on page 97, and E is defined below as a coefficient of \Sigma	formula or statement		transcription	yes
 II	94	D'_2 in the numerator of r_1r_2	D'^2	the numerator is DD''-D'^2, as everywhere	formula or statement		transcription	yes
 II	95	T\overline{z} in \overline{z}=z_0+T\overline{z}	T\overline{Z}	\overline{z}=z_0+T\overline{Z}, as in the two beside it	formula or statement		transcription	yes
@@ -329,7 +329,7 @@ II	98	\sqrt{G} without index in (14), in the two formulas after it, in the footn
 II	101	corrispondente paraboloide. il fuoco	corrispondente paraboloide, il fuoco	plain from the words around it	slip		transcription	
 II	103	(23) as label of the formula for \(\psi'^2(r)\)	(25) as label	(23) on page 102 is the equation for \sigma; the text below cites this formula as (25)	formula or statement		transcription	yes
 II	104	\(H^2z^2-cr^2=1,\) with a comma before the new paragraph "La curva meridiana"	a full stop	plain from the words around it	slip		transcription	
-II	105	iperboloide di rotazione ad una falda	iperboloide di rotazione a due falde	corrected by the author himself on the last page (904)	author's own correction		transcription	
+II	105	iperboloide di rotazione ad una falda	iperboloide di rotazione a due falde	corrected by the author himself on the last page	author's own correction		transcription	
 II	105	primo teorema di Guichard (§ 253)	primo teorema di Guichard (§ 257)	it is stated and proved in § 257	formula or statement		readers of the English translation	
 II	112	funzioni di \(D_0,D''_0\); dovranno	funzioni di \(D_0,D''_0\), dovranno	plain from the words around it	slip		transcription	
 II	112	\frac{\cos\sigma}{\sqrt{E_0}}\frac{\partial\sqrt{G_0}}{\partial u}D'_0	\frac{\cos\sigma}{E_0}\frac{\partial\sqrt{G_0}}{\partial u}D'_0	the coefficient of \(D_0\) in \(M\), as in (\(\alpha\)) of § 256; only so does the second equation below follow	formula or statement		readers of the English translation	yes
@@ -349,13 +349,13 @@ II	127	immaginarie. (full stop before the formula (51))	immaginarie [no full sto
 II	132	ortogonale alle congruenze	ortogonale alla congruenza	plain from the words around it	slip		transcription	
 II	132	una curva \(C_0\) della congruenza	una curva \(C\) della congruenza	the curves of the congruence are called C in the rest of the section; C_0 is not used again	formula or statement		transcription	yes
 II	137	z_1=z_0+AZ_1+BZ_2. (full stop, the sentence goes on with "e nelle formole")	z_1=z_0+AZ_1+BZ_2, [comma]	plain from the words around it	slip		transcription	
-II	138	\frac{\partial\sqrt{G_0}}{\partial v} in the last bracket of (I*)	\frac{\partial\sqrt{G_0}}{\partial u}	corrected by the author himself on the last page (904)	author's own correction		transcription	yes
+II	138	\frac{\partial\sqrt{G_0}}{\partial v} in the last bracket of (I*)	\frac{\partial\sqrt{G_0}}{\partial u}	corrected by the author himself on the last page	author's own correction		transcription	yes
 II	139	2A\sqrt{G_0} in the second line of (10*)	2B\sqrt{G_0}	it is (10) once more, where the second line has B\sqrt{G_0}; (11) needs B too	formula or statement		transcription	yes
 II	139	Christoffell	Christoffel	plain from the words around it	slip		transcription	
-II	140	\Delta_{22}\tau+\Delta_1\tau in (A)	\Delta_{22}\tau+\Delta_2\tau	corrected by the author himself on the last page (904)	author's own correction		transcription	yes
+II	140	\Delta_{22}\tau+\Delta_1\tau in (A)	\Delta_{22}\tau+\Delta_2\tau	corrected by the author himself on the last page	author's own correction		transcription	yes
 II	141	in una qualunque configurazione di \(M\)	in una qualunque configurazione di \(S_0\)	the coordinates of M are given for a configuration of S_0, as the next sentence says	formula or statement		transcription	
-II	141	B\frac{1}{\sqrt{E_0}}\frac{\partial\sqrt{G_0}}{\partial u} in the first of (12)	B\frac{1}{\sqrt{G_0}}\frac{\partial\sqrt{E_0}}{\partial v}	corrected by the author himself on the last page (904)	author's own correction		transcription	yes
-II	142	B\frac{1}{\sqrt{E_0}}\frac{\partial\sqrt{G_0}}{\partial u} in the first factor of (14)	B\frac{1}{\sqrt{G_0}}\frac{\partial\sqrt{E_0}}{\partial v}	corrected by the author himself on the last page (904)	author's own correction		transcription	yes
+II	141	B\frac{1}{\sqrt{E_0}}\frac{\partial\sqrt{G_0}}{\partial u} in the first of (12)	B\frac{1}{\sqrt{G_0}}\frac{\partial\sqrt{E_0}}{\partial v}	corrected by the author himself on the last page	author's own correction		transcription	yes
+II	142	B\frac{1}{\sqrt{E_0}}\frac{\partial\sqrt{G_0}}{\partial u} in the first factor of (14)	B\frac{1}{\sqrt{G_0}}\frac{\partial\sqrt{E_0}}{\partial v}	corrected by the author himself on the last page	author's own correction		transcription	yes
 II	142	C=iR. (full stop, the sentence goes on with a small letter)	C=iR, (comma)	plain from the words around it	slip		transcription	yes
 II	144	\sqrt{E} in (16)	\sqrt{E_0}	E is not defined here; the line element is that of S_0 and the condition is worked out from formulas with \sqrt{E_0}	formula or statement		transcription	yes
 II	145	dell'elemento lineare \(S_0\)	dell'elemento lineare di \(S_0\)	plain from the words around it	slip		transcription	
@@ -398,7 +398,7 @@ II	192	\eta_1v\Delta(Z_1,u) in the third line of (VI)	\eta_1v\nabla(Z_1,u)	the s
 II	195	\rho\ \rho_2 in formula (18), the index 1 of the first \rho is missing and its place is blank	\rho_1\rho_2	the three lines before have the product \rho_1\rho_2=\Delta_{22}u+\ldots	formula or statement		transcription	yes
 II	196	\frac{\partial\theta}{\partial p}=\frac{\partial\theta}{\partial u}+v^3p\frac{\partial\theta}{\partial q} (footnote)	\frac{\partial\theta}{\partial p}=\frac{\partial\theta}{\partial u}+v^3p\frac{\partial\theta}{\partial v}	from the two inverse formulas of the same note \partial\theta/\partial p=\partial\theta/\partial u-p\,\partial\theta/\partial q=\partial\theta/\partial u+v^3p\,\partial\theta/\partial v	formula or statement		transcription	yes
 II	197	Nei primi membri della (VI)	delle (VI)	plain from the words around it	slip		transcription	
-II	200	\frac{\partial\psi}{\partial p} in (26)	\frac{\partial\varphi}{\partial p}	corrected by the author himself on the last page (904); by the choice (25) u=\partial\varphi/\partial p	author's own correction		transcription	yes
+II	200	\frac{\partial\psi}{\partial p} in (26)	\frac{\partial\varphi}{\partial p}	corrected by the author himself on the last page; by the choice (25) u=\partial\varphi/\partial p	author's own correction		transcription	yes
 II	201	\frac{\partial^2\overline{x}}{\partial u\,dv}	\frac{\partial^2\overline{x}}{\partial u\,\partial v}	a partial derivative	formula or statement		transcription	yes
 II	202	\rho\left(\frac{\partial X}{\partial u}\,dv+ in the first display	\rho\left(\frac{\partial X}{\partial u}\,du+	the left side has du, and the next line, which is the same in other notation, has it too	formula or statement		transcription	yes
 II	203	D''\,\frac{\partial^2\psi}{\partial u\,\partial v}\,D-D'\,\frac{\partial^2\psi}{\partial v^2} in the last display	D''\,\frac{\partial^2\psi}{\partial u\,\partial v}-D'\,\frac{\partial^2\psi}{\partial v^2}	with the extra D the identity fails; without it the terms cancel	formula or statement		transcription	yes
