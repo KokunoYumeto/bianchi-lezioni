@@ -4,7 +4,7 @@ Two works by Luigi Bianchi, in editions made by AI, whole in Italian and English
 
 ## *Lezioni di geometria differenziale*, Volumes I to III (Pisa: Spoerri, 1902, 1903 and 1909)
 
-**Reader in Italian and English, 24 December 2026:** [PDF](geometria-differenziale/reader_italian_english/Bianchi_Lezioni_di_geometria_differenziale_I-III_Italian_English_Reader.pdf) (1,958 pages) · [LaTeX source](geometria-differenziale/reader_italian_english/source/) · [Hexagon 2612.02556](https://hexagonmath.org/2612.02556)
+**Reader in Italian and English, 24 December 2026:** [PDF](geometria-differenziale/reader_italian_english/Bianchi_Lezioni_di_geometria_differenziale_I-III_Italian_English_Reader.pdf) (1,957 pages) · [LaTeX source](geometria-differenziale/reader_italian_english/source/) · [Hexagon 2612.02556](https://hexagonmath.org/2612.02556)
 
 All three volumes in one document: title pages, prefaces, the thirty-four chapters and four notes, the 18 figures, the tables of contents, the index of Volumes I and II and Bianchi's own corrections. The letters at the head of a page and the page numbers of the print in the margin lead to the same place in the other language, and the author's references to sections and pages are links. The appendix has a glossary of 156 terms, a guide to the notation and the list of misprints.
 
