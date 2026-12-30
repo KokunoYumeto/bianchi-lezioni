@@ -99,7 +99,7 @@ I	292	without a number	(27)	page 293 refers to formula (27)	formula or statement
 I	293	\(dv\)	\(dv^2\)	the square is missing; so in (II), (III) beside it	formula or statement		comparison with the print, 22 December	yes
 I	293	\(ds_2^2\)	\(ds_1^2\)	formula (19), page 286	formula or statement		comparison with the print, 22 December	yes
 I	301	\(\cos a_2=\frac1{\sqrt E}\frac{\partial X}{\partial u}\) etc.	\(\cos a_2=-\frac1{\sqrt E}\frac{\partial X}{\partial u}\) etc.	so by (6); without effect on the theorem that follows	formula or statement	yes	comparison with the print, 22 December	yes
-I	309	\(\frac{\partial X_1}{\partial u}\)	\(\frac{\partial X_1}{\partial v}\)	the second of the two formulas	formula or statement		comparison with the print, 22 December	yes
+I	309	\(\frac{\partial X_1}{\partial u}\)	\(\frac{\partial X_1}{\partial v}\)	the second of the two formulas; D. H. Delphenich marked it as doubtful in his translation (2015)	formula or statement		comparison with the print, 22 December	yes
 I	309	\(f=\frac{\partial\sqrt{E'}}{\partial v}\)	\(f=-\frac{\partial\sqrt{E'}}{\partial v}\)	only with this sign is the middle term of (B) zero	formula or statement		comparison with the print, 22 December	yes
 I	309	\((f+f')^2\)	\(\left(\frac{f+f'}2\right)^2\)	(B) contains half the sum; the right side has the factor \(\frac14\)	formula or statement		comparison with the print, 22 December	yes
 I	316	dévéloppables	développables		slip		comparison with the print, 22 December	

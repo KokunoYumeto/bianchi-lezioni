@@ -2,7 +2,7 @@
 
 ## 24–25 December 2026: the three volumes in Italian and English
 
-*Provenance note (25 December 2026):* The low Batch API fees for raw initial drafts (about USD 23 for Volumes II–III transcription drafts and USD 9.39 for the English translation draft) do **not** by themselves produce a verified edition. Every volume received substantial additional verification — full-volume visual or connected-component scan checks, independent local GPU OCR passes (**Marker / Surya**, previously mislabeled `dots.ocr` in Volume I notes), sign-by-sign audits, symbolic/numerical math checks, and multi-reader blind tests — all recorded below.
+The machine reading of Volume I was made with **Marker (Surya)**; earlier notes called it `dots.ocr`.
 
 **The Italian**
 - **Volume I (523 numbered pages, 543 scanned pages):** read whole page by page against scans of two Internet Archive copies on 22 December by Claude Opus 5.6 at effort max (see below; following earlier July–October 2026 transcription by GPT-5.6 Sol / OpenAI ChatGPT models, 27 October § 112 scan check by Claude Opus 5.5 max, and December pdfLaTeX form by Claude Fable 5.2 max). An independent local GPU OCR reading of all 543 scanned pages using **Marker (Surya OCR)** (`run_scan_ocr.py` / `marker_worker.py`) was then compared with our text: 4,890 differences, nearly all OCR mistakes. All 247 potentially real places were visually inspected on scan crops by Claude Opus 5.6 at effort max; 0 transcription errors were found, and 1 print misprint was added (p. 30 *da* for *dà*).
