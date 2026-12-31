@@ -32,6 +32,9 @@ pdfauthor={Luigi Bianchi},pdfdisplaydoctitle=true,pdfstartview=FitH,linkcolor=Se
 \interfootnotelinepenalty=1800
 \makeatother
 \newcommand{\Go}[2]{\hyperlink{#1}{\textcolor{Sea}{#2}}}
+\makeatletter
+\newcommand{\FmKey}[1]{\mathopen{\hbox to0pt{\Hy@raisedlink{\hypertarget{#1}{}}\hss}}}
+\makeatother
 \newcommand{\Drop}[3]{\AtKey{#1}\bookmark[dest=#1,level=#2]{#3}}
 \newcommand{\Rule}{{\color{Hairline}\hrule height .48pt}}
 \newcommand{\Series}[1]{{\sffamily\small\bfseries\color{Ochre}\textls[97]{#1}}}
